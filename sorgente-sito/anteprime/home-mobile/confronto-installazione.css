@@ -1,0 +1,73 @@
+.pagina-installazione-editoriale .confronto-vano { padding: 46px 0 48px; }
+.vano-heading { display: grid; grid-template-columns: .9fr 1.1fr; align-items: start; gap: 48px; margin-bottom: 30px; }
+.pagina-installazione-editoriale .vano-heading .introduzione-vano { margin: 0; max-width: 58ch; font-size: 17px; }
+.confronto-vano .coppia-profili { gap: 38px; }
+.confronto-vano .coppia-profili h3 { font-size: 27px; margin: 0 0 10px; }
+.pagina-installazione-editoriale .confronto-vano .vano-lead { font-size: 17px; line-height: 1.55; margin: 0 0 20px; max-width: 48ch; }
+.pagina-installazione-editoriale .confronto-vano .fondo-profilo { aspect-ratio: auto; height: 240px; background: #f2f5f4; }
+.confronto-vano .profilo-moderno { width: 92%; height: 91%; stroke: #91a4aa; }
+.profilo-animato :is(path,rect) { vector-effect: non-scaling-stroke; stroke-width: 1; }
+.profilo-animato .volume { fill: #fff; stroke: #8da0a7; }
+.profilo-animato .vetrata { fill: #eef3f4; stroke: #c1ced2; }
+.profilo-animato .infissi { stroke: #bbc9cf; stroke-width: .75; }
+.profilo-animato .scale,.profilo-animato .parapetto { stroke: #97aab1; stroke-width: 1; }
+.profilo-animato .solaio { fill: #e0e8e9; stroke: #9cafb5; stroke-width: .8; }
+.profilo-animato .suolo { stroke: #acbabd; stroke-width: .8; }
+.profilo-animato .vetro-impianto { fill: #d5eeea; fill-opacity: .7; stroke: #3e8386; stroke-width: 1.5; }
+.profilo-animato .montanti-vano { stroke: #6da2a4; stroke-width: 1; }
+.profilo-animato .cabina-impianto { fill: #17666c; stroke: #145d64; stroke-width: 1.2; }
+.profilo-animato .interno-cabina { fill: #d6ebe6; stroke: none; }
+.profilo-animato .luce-cabina { stroke: #fffce8; stroke-width: 1.8; }
+.profilo-animato .anta-schema { fill: #c0d5d8; stroke: #517b83; stroke-width: .7; transform-box: fill-box; transition: transform .4s ease; }
+.profilo-animato .anta-sinistra { transform-origin: left center; }
+.profilo-animato .anta-destra { transform-origin: right center; }
+.profilo-animato .cabina-mobile { transition: transform 1.5s cubic-bezier(.45,0,.25,1); }
+.profilo-animato .soglia-cabina { stroke: #e8f2ef; stroke-width: 1.4; }
+.profilo-animato .collegamenti-facciata { stroke: #afc7c8; }
+.profilo-animato .accesso-piano { stroke: #b6ccce; stroke-width: 1; transition: stroke .25s; }
+.profilo-animato .accesso-piano.is-current { stroke: #16888a; stroke-width: 3; }
+.confronto-vano.is-at-floor .anta-schema { transform: scaleX(.12); }
+.vano-dettagli { margin: 20px 0 0; }
+.vano-dettagli > div { display: grid; grid-template-columns: 142px minmax(0,1fr); gap: 18px; padding: 13px 0; border-top: 1px solid #d9e2e3; }
+.vano-dettagli dt { font-size: 16px; line-height: 1.5; color: #193d51; font-weight: 550; }
+.vano-dettagli dd { margin: 0; font-size: 16px; line-height: 1.55; color: #455363; }
+.vano-local-controls:not([hidden]) { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 12px; }
+.vano-local-controls > span { font-size: 15px; color: #3b5c69; }
+.pagina-installazione-editoriale .vano-demo-note { font-size: 14px; line-height: 1.5; color: #536977; margin: 16px 0 0; }
+.vano-demo-buttons,.vano-demo-buttons > div { display: flex; gap: 8px; flex-wrap: wrap; }
+.vano-demo-buttons { gap: 18px; }
+.vano-demo-buttons button { min-width: 44px; min-height: 44px; border: 1px solid #b6c9cd; background: #fff; color: #22596a; border-radius: 3px; padding: 10px 14px; font-size: 15px; cursor: pointer; }
+.vano-demo-buttons button[aria-pressed="true"] { border-color: #19656e; background: #e3f0ed; }
+.vano-demo-buttons .vano-demo-play { color: #194958; border-color: #9cb8bb; background: #edf4f3; }
+.pagina-installazione-editoriale .ef-method { padding: 56px 0; }
+.pagina-installazione-editoriale .ef-method-heading { gap: 48px; }
+.pagina-installazione-editoriale .ef-method-steps { gap: 28px 48px; margin-top: 30px; }
+.pagina-installazione-editoriale .ef-installation-work { padding: 60px 0; }
+.pagina-installazione-editoriale .ef-installation-work > .wrap { gap: 48px; }
+.vano-link { margin-top: 16px; align-self: end; justify-self: start; }
+@media (min-width:761px) {
+  .confronto-vano .coppia-profili { row-gap: 0; }
+  .confronto-vano .coppia-profili > article { display: grid; grid-row: span 6; grid-template-rows: subgrid; align-items: start; }
+}
+@media(max-width:960px) {
+  .vano-heading { gap: 28px; }
+  .vano-dettagli > div { grid-template-columns: 1fr; gap: 4px; }
+  .vano-demo-controls:not([hidden]) { align-items: flex-start; }
+}
+@media(max-width:760px) {
+  .pagina-installazione-editoriale .confronto-vano { padding-top: 32px; }
+  .vano-heading { grid-template-columns: 1fr; gap: 18px; margin-bottom: 26px; }
+  .confronto-vano .coppia-profili { grid-template-columns: minmax(0,1fr); gap: 32px; }
+  .confronto-vano .coppia-profili h3 { margin: 0 0 10px; font-size: 26px; }
+  .pagina-installazione-editoriale .confronto-vano .fondo-profilo { height: auto; aspect-ratio: 1.9; }
+  .vano-dettagli > div { grid-template-columns: 1fr; gap: 4px; }
+  .vano-dettagli dd { font-size: 17px; }
+  .vano-demo-controls:not([hidden]) { margin-top: 12px; }
+  .vano-demo-buttons { gap: 8px; }
+  .vano-demo-buttons button { padding: 10px 12px; }
+  .pagina-installazione-editoriale .ef-method { padding: 40px 0; }
+  .pagina-installazione-editoriale .ef-method-heading { gap: 18px; }
+    .pagina-installazione-editoriale .ef-installation-work { padding: 44px 0; }
+  .pagina-installazione-editoriale .ef-installation-work > .wrap { gap: 28px; }
+}
+@media(prefers-reduced-motion:reduce) { .profilo-animato .cabina-mobile,.profilo-animato .anta-schema,.profilo-animato .accesso-piano { transition: none; } }

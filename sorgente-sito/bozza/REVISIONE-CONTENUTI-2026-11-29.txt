@@ -1,0 +1,25 @@
+REVISIONE LOCALE DEI CONTENUTI — 29 NOVEMBRE 2026
+
+Cartella attiva: C:/Users/Utente/OneDrive/Documenti/ChatGPT/Brasiello Ascensori
+Base recuperata dalla precedente cartella del progetto: commit 43fdde5.
+Copia del repository: pubblicazione-github, ramo codex/contenuti-cliente.
+Nessun commit, push o deploy per questa revisione. Il sito pubblico mantiene la versione precedente.
+
+Fonte: elenco servizi inviato dal cliente e precisazioni dell’utente in questa chat. Sede a Casoria, operatività a Napoli e tutta la provincia; altre zone da valutare al contatto. Nessun elenco di comuni esterni inventato. Marchi trattati, elenco non esaustivo; nessuna partnership dichiarata.
+Priorità: nuovi ascensori esterni per privati e condomini, assistenza e manutenzione condominiale, rinnovo e prima/dopo. Conservati stile, logo, fotografie preesistenti, geometria e animazione dell’ascensore.
+
+Sorgenti:
+- servizi-contenuti.cjs: nove schede servizio basate sui dati del cliente.
+- pagine-interne.cjs: componenti e testi di azienda, metodo e contatti.
+- contenuti-progetto.cjs e .css: nuovi percorsi home, catalogo servizi, fasi delle installazioni, marchi e spazi fotografici.
+- crea-pagine.cjs: genera quindici pagine nel repository e le copia nell’anteprima locale.
+Rigenerazione: node bozza/crea-pagine.cjs
+Anteprima: node bozza/preview.cjs (http://127.0.0.1:4327/)
+Verifica: node bozza/verifica-pagine.cjs
+
+Le nuove foto non sono ancora disponibili nel progetto. Segnaposto espliciti per opere preliminari, struttura, installazione/finiture, impianto completato e prima/dopo delle cabine. Nessun indirizzo, testimonianza o dato di cantiere inventato.
+Titoli, descrizioni, intestazioni e link interni aggiornati. Le parole utilizzate descrivono i servizi; non sono una graduatoria di volumi verificati. Ricerca quantitativa locale e implementazione Angular SSR/SEO tecnica definitiva restano successive. Bozza sempre noindex/nofollow.
+
+Controlli: quindici pagine con titolo e descrizione unici, un H1, navigazione fra pagine; 356 collegamenti/risorse validi; venti percorsi HTTP verificati. Tutte le pagine a 320px senza sbordi. Verificati menu mobile, FAQ, passaggio dal servizio ascensori esterni ai contatti con servizio preselezionato e oggetto email coerente, pannello telefono/WhatsApp. Ulteriore verifica visiva mobile e desktop.
+
+Prima della pubblicazione definitiva: integrare foto e dettagli dei lavori; confermare contatti prioritari, orari, dati legali ed eventuali condizioni di sopralluogo. I prezzi, la gratuità, la reperibilità 24 ore, certificazioni e disponibilità universali non sono stati aggiunti.

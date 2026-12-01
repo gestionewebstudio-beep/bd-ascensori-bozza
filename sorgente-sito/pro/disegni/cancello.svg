@@ -1,0 +1,46 @@
+<svg viewBox="0 100 440 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cancello scorrevole visto dal cortile: anta sulla guida a terra, motore accanto al pilastro, fotocellule e lampeggiante" class="sc-schema" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="104.9,191.4 153.8,166.4 424.1,265.0 375.1,290.1" fill="#d9dee6" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="15.9,236.9 104.9,191.4 375.1,290.1 286.1,335.6" fill="#e1e4e9" stroke="#919ba9" stroke-width="1.25"/>
+<polyline points="95.8,266.1 233.8,195.6" fill="none" stroke="#919ba9" stroke-width="1" stroke-dasharray="2 6"/>
+<polyline points="189.8,300.4 327.8,229.9" fill="none" stroke="#919ba9" stroke-width="1" stroke-dasharray="2 6"/>
+<polygon points="96.0,196.0 161.8,220.0 161.8,170.0 96.0,146.0" fill="#f6f7f9" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="161.8,220.0 170.7,215.5 170.7,165.5 161.8,170.0" fill="#dfe4ea" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="96.0,146.0 104.9,141.4 170.7,165.5 161.8,170.0" fill="#eef1f5" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="284.0,264.6 366.2,294.6 366.2,244.6 284.0,214.6" fill="#f6f7f9" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="366.2,294.6 375.1,290.1 375.1,240.1 366.2,244.6" fill="#dfe4ea" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="284.0,214.6 292.9,210.1 375.1,240.1 366.2,244.6" fill="#eef1f5" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="160.7,220.6 174.8,225.7 174.8,163.2 160.7,158.1" fill="#eef1f5" stroke="#263446" stroke-width="1.8"/>
+<polygon points="174.8,225.7 185.9,220.0 185.9,157.5 174.8,163.2" fill="#d3d9e2" stroke="#263446" stroke-width="1.8"/>
+<polygon points="160.7,158.1 171.8,152.4 185.9,157.5 174.8,163.2" fill="#f6f7f9" stroke="#263446" stroke-width="1.8"/>
+<polygon points="268.8,260.0 282.9,265.2 282.9,202.7 268.8,197.5" fill="#eef1f5" stroke="#263446" stroke-width="1.8"/>
+<polygon points="282.9,265.2 294.0,259.5 294.0,197.0 282.9,202.7" fill="#d3d9e2" stroke="#263446" stroke-width="1.8"/>
+<polygon points="268.8,197.5 279.9,191.8 294.0,197.0 282.9,202.7" fill="#f6f7f9" stroke="#263446" stroke-width="1.8"/>
+<polyline points="158.7,225.7 353.8,296.9" fill="none" stroke="#263446" stroke-width="2.2"/>
+<polygon points="164.2,204.9 170.1,207.0 170.1,195.8 164.2,193.6" fill="#fff" stroke="#d8431b" stroke-width="1.8"/>
+<polygon points="272.3,244.3 278.2,246.5 278.2,235.2 272.3,233.1" fill="#fff" stroke="#d8431b" stroke-width="1.8"/>
+<polyline points="170.7,201.6 271.8,238.5" fill="none" stroke="#d8431b" stroke-width="1.5" stroke-dasharray="3 5" class="dis-raggio"/>
+<g class="dis-anta">
+<polygon points="210.4,240.8 311.5,277.7 311.5,233.9 210.4,197.1" fill="#ffffff" stroke="#263446" stroke-width="2.6" fill-opacity=".4"/>
+<polyline points="217.6,243.5 217.6,199.7" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="224.8,246.1 224.8,202.3" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="232.1,248.7 232.1,205.0" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="239.3,251.4 239.3,207.6" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="246.5,254.0 246.5,210.2" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="253.7,256.6 253.7,212.9" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="260.9,259.3 260.9,215.5" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="268.2,261.9 268.2,218.1" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="275.4,264.5 275.4,220.8" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="282.6,267.2 282.6,223.4" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="289.8,269.8 289.8,226.0" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="297.0,272.4 297.0,228.7" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="304.2,275.1 304.2,231.3" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="210.4,218.4 311.5,255.3" fill="none" stroke="#263446" stroke-width="1.4"/>
+<polyline points="210.4,237.7 311.5,274.6" fill="none" stroke="#d8431b" stroke-width="2.6"/>
+</g>
+<polygon points="264.2,277.8 281.8,284.3 281.8,260.5 264.2,254.1" fill="#fff" stroke="#d8431b" stroke-width="2.2"/>
+<polygon points="281.8,284.3 294.0,278.0 294.0,254.3 281.8,260.5" fill="#f4d9d0" stroke="#d8431b" stroke-width="2.2"/>
+<polygon points="264.2,254.1 276.4,247.8 294.0,254.3 281.8,260.5" fill="#fff" stroke="#d8431b" stroke-width="2.2"/>
+<rect x="276.4" y="186.3" width="10" height="11" rx="3" fill="#d8431b" class="dis-lampo"/>
+<polyline points="164.3,259.9 227.8,283.1" fill="none" stroke="#d8431b" stroke-width="2.2"/>
+<polyline points="225.0,276.2 227.8,283.1 211.7,283.0" fill="none" stroke="#d8431b" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,7 @@
+/* Stesso fondo blu trasparente della prima bozza; cabina e misure invariate. */
+.hero-picture{background:#0b213c}
+.hero-picture:after{display:block}
+.hero-picture>img{display:block;opacity:.2;filter:saturate(.55);object-position:center;z-index:-2}
+.lift-demo{border-color:#ffffff29;background:linear-gradient(135deg,#153655db,#0b213cf0);box-shadow:0 18px 36px #0004}
+.lift-demo-heading{color:#e3edf6}.lift-demo-heading small{color:#c8d7e6}
+.lift-controls button[aria-pressed="true"]{border-color:#d4e3f0}

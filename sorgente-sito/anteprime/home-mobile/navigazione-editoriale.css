@@ -1,0 +1,96 @@
+/* Il menu distingue le famiglie, i servizi e le due opzioni di installazione. */
+.nav-services-entry { display:flex; align-items:center; gap:0; }
+.nav-services-entry > a { padding-right:2px; }
+.nav-services-entry .nav-services summary { width:32px; justify-content:center; }
+.nav-services-entry .nav-services summary::after { margin-left:0; }
+.nav-service-editorial {
+  width: min(790px, calc(100vw - 72px));
+  padding: 0;
+  background: white;
+  border: 1px solid #ced9de;
+  border-radius: 8px;
+  box-shadow: 0 16px 40px #17314a24;
+}
+.nav-service-editorial .nav-service-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0;
+}
+.nav-service-editorial .nav-service-group { padding: 0; border: 0; }
+.nav-service-groups > .nav-service-group { background: #f1f5f5; }
+.nav-service-editorial .nav-service-groups > * { padding: 28px; }
+.nav-service-other > section + section { margin-top: 24px; }
+.nav-service-editorial .nav-service-group strong {
+  display: block;
+  color: #152f48;
+  font-size: 1.31rem;
+  font-weight: 660;
+  line-height: 1.25;
+  letter-spacing: -.025em;
+  margin: 0 0 10px;
+}
+.nav-service-editorial .nav-service-group a, .nav-service-editorial .nav-overview {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 7px 8px;
+  margin-inline: -8px 0;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #21465d;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.nav-service-editorial .nav-service-group li + li { border: 0; }
+.nav-service-editorial .nav-service-group .nav-service-children {
+  margin: 0 0 7px 1px;
+  padding-left: 18px;
+  border-left: 2px solid #bdcfd1;
+}
+.nav-service-editorial .nav-service-children a {
+  color: #4a626f;
+  font-size: 1rem;
+  font-weight: 420;
+}
+.nav-service-editorial a:hover, .nav-service-editorial a:focus-visible {
+  background: #e3eded;
+  color: #112f44;
+  text-decoration: none;
+}
+.nav-service-editorial a[aria-current="page"] { background: #dceaea; color: #133d4b; font-weight: 700; }
+.nav-service-editorial .nav-service-bottom { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0 18px; border-top: 1px solid #d6e0e2; padding: 6px 28px; margin: 0; }
+.nav-service-editorial .nav-service-bottom .nav-overview { border: 0; padding: 8px; margin: 0 -8px; font-size: 1rem; }
+.catalog-elevators { grid-column: 1 / -1; }
+.catalog-elevators > ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+.catalog-elevators > ul > li { border-top: 1px solid var(--line); }
+.catalog-group .catalog-positions { display: flex; gap: 22px; padding: 0 0 14px; }
+.catalog-group .catalog-positions li { border: 0; }
+.catalog-positions a { font-size: 16px; color: #24526c; font-weight: 550; }
+.catalog-direct h2 a { text-decoration: none; padding: 0 0 8px; color: #17394e; }
+#ascensori-interni { scroll-margin-top: 110px; }
+
+@media (max-width:960px) {
+  .nav-services-entry { flex-wrap:wrap; position:relative; }
+  .nav-services-entry > a { flex:1; min-height:48px; display:flex; align-items:center; }
+  .nav-services-entry .nav-services { position:static; }
+  .nav-services-entry .nav-services summary { width:48px; }
+  .nav-services-entry .nav-service-panel { width:100%; }
+  .nav-services-entry:has(.nav-services[open]) .nav-services { flex:0 0 48px; }
+  .nav-services-entry:has(.nav-services[open]) .nav-service-panel { position:relative; left:auto; width:100%; }
+  .nav-services-entry:has(.nav-services[open]) { display:grid; grid-template-columns:1fr 48px; }
+  .nav-services-entry:has(.nav-services[open]) .nav-services { display:contents; }
+  .nav-services-entry:has(.nav-services[open]) .nav-service-panel { grid-column:1 / -1; }
+  .nav-service-editorial { width: 100%; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+  .nav-service-editorial .nav-service-groups { grid-template-columns: 1fr; }
+  .nav-service-editorial .nav-service-groups > * { padding: 18px 16px; }
+  .nav-service-editorial .nav-service-group strong { font-size: 1.2rem; }
+  .nav-service-editorial .nav-service-groups > .nav-service-other { background: #fff; padding-block: 20px; }
+  .nav-service-editorial .nav-service-bottom { padding: 6px 16px; }
+  body:has(.nav.is-open) { overflow: hidden; }
+  .nav.is-open { position: fixed; top: 64px; bottom: 0; height: calc(100dvh - 64px); max-height: none; }
+}
+@media (max-width:760px) {
+  .catalog-elevators > ul { grid-template-columns: minmax(0,1fr); }
+  #ascensori-interni { scroll-margin-top: 82px; }
+}

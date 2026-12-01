@@ -1,0 +1,115 @@
+/* Regole comuni dell'anteprima completa; gli stili delle singole pagine seguono. */
+.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro { --ef-space: clamp(56px,7vw,96px); --ef-text: #455363; --ef-rule: #d6dedf; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) :is(h1,h2,h3) { color: #142e48; font-weight: 450; letter-spacing: -.025em; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) h1 { font-size: clamp(42px,4.4vw,62px); line-height: 1.08; margin: 0; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) h2 { font-size: clamp(32px,3.1vw,44px); line-height: 1.15; margin: 0; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) h3 { font-size: 26px; line-height: 1.25; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) p { color: var(--ef-text); font-size: 18px; line-height: 1.6; }
+:is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) .ef-kicker { color: #38627a; font-size: 14px; line-height: 1.5; letter-spacing: .04em; font-weight: 600; margin: 0 0 18px; }
+.breadcrumb { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 9px; font-size: 14px; line-height: 1.5; color: #536477; }
+.breadcrumb span[aria-current] { color: inherit; }
+.breadcrumb a { color: #315b75; }
+.breadcrumb a:hover { text-decoration: underline; }
+.ef-button { max-width: 100%; }
+.catalog-opening { padding-top: 42px; padding-bottom: 48px; }
+.catalog-opening .breadcrumb { margin-bottom: 30px; }
+.catalog-opening > p:not(.ef-kicker) { max-width: 66ch; margin-top: 24px; }
+.pagina-catalogo .service-catalog { padding-bottom: 72px; }
+.pagina-catalogo .catalog-elevators h2 { margin-bottom: 28px; }
+.pagina-catalogo .catalog-elevators h3 { font-weight: 500; }
+.pagina-catalogo .catalog-group p { font-size: 17px; }
+.pagina-catalogo .catalog-direct h2 { font-size: 32px; }
+.nav-service-bottom { display: flex; flex-wrap: wrap; gap: 0 28px; border-top: 1px solid #d6dedf; margin-top: 20px; padding-top: 8px; }
+.nav-service-bottom .nav-overview { margin: 0; border: 0; padding: 12px 0; font-size: 16px; }
+.home-editoriale .guide-heading > .ef-text-link { margin-top: 14px; }
+.pagina-rinnovo .griglia-rinnovo h1 { max-width: 18ch; }
+.pagina-rinnovo .griglia-rinnovo .ef-kicker { margin-bottom: 18px; }
+.pagina-rinnovo .componenti-rinnovo { padding-top: 64px; padding-bottom: 68px; }
+.pagina-rinnovo .elenco-componenti { margin-top: 36px; }
+.pagina-rinnovo .elenco-componenti h3 { font-size: 27px; }
+.pagina-rinnovo .elenco-componenti article { display: flex; flex-direction: column; align-items: flex-start; }
+.pagina-rinnovo .elenco-componenti p { font-size: 17px; margin-bottom: 18px; }
+.pagina-rinnovo .elenco-componenti .ef-text-link { margin-top: auto; text-decoration: none; }
+.pagina-rinnovo .griglia-rinnovo { margin-top: clamp(24px, 4vw, 48px); }
+@media (max-width:760px) { .disegno-cabina .etichette-cabina { font-size: 22px; } }
+.pagina-rinnovo .prepara-intervento h2 { font-size: clamp(30px,3vw,40px); }
+.pagina-lavoro .lavoro-facciata h2 { font-size: 32px; }
+.pagina-lavoro .lavoro-facciata p { font-size: 18px; }
+.footer > .wrap:first-child { align-items: start; }
+.footer-links { max-width: 640px; line-height: 1.5; }
+.footer-links a { display: inline-flex; min-height: 44px; align-items: center; }
+:where(a,button,summary):focus-visible { outline: 3px solid #287caa; outline-offset: 4px; }
+@media(min-width:761px) and (max-width:1100px) { .ef-contact > .wrap { flex-direction: column; align-items: flex-start; gap: 28px; } }
+@media(max-width:760px) {
+  :is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) h1 { font-size: clamp(35px,9.4vw,44px); line-height: 1.12; }
+  :is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) h2 { font-size: clamp(29px,8vw,35px); }
+  :is(.pagina-editoriale,.pagina-rinnovo,.pagina-lavoro) p { font-size: 17px; line-height: 1.6; }
+  .contact-toggle { min-height: 44px; width: auto; padding: 9px 13px; flex-direction: row; gap: 6px; border-radius: 24px; }
+  .contact-toggle-icon { width: 19px; height: 19px; }
+  .contact-floating { width: auto; right: 16px; bottom: max(16px,env(safe-area-inset-bottom)); }
+  .scroll-top { left: auto; right: 16px; bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .contact-panel { max-height: calc(100dvh - 140px); overflow-y: auto; }
+  body:has(.contact-toggle[aria-expanded="true"]) .scroll-top { visibility: hidden; }
+  body:has(.nav.is-open) :is(.contact-floating,.scroll-top) { visibility: hidden; }
+  .catalog-opening { padding-top: 26px; padding-bottom: 28px; }
+  .catalog-opening .breadcrumb { margin-bottom: 22px; }
+  .pagina-catalogo .service-catalog { padding-bottom: 48px; }
+  .pagina-catalogo .catalog-direct h2 { font-size: 28px; }
+  .nav-service-bottom { display: grid; gap: 0; margin-top: 14px; }
+  .pagina-rinnovo .componenti-rinnovo { padding-top: 38px; padding-bottom: 44px; }
+  .pagina-rinnovo .elenco-componenti { margin-top: 25px; }
+  .pagina-rinnovo .elenco-componenti h3 { font-size: 25px; }
+  .pagina-lavoro .lavoro-facciata h2 { font-size: 29px; }
+  .pagina-lavoro .lavoro-facciata p { font-size: 17px; }
+  .footer { padding-bottom: 92px; }
+}
+@media (max-width:380px) {
+  .pagina-rinnovo .griglia-rinnovo h1 { font-size: clamp(31px,9.6vw,35px); }
+}
+
+.lavoro-intro { padding-block: clamp(24px, 3vw, 44px) clamp(24px, 3vw, 40px); }
+.pagina-lavoro .lavoro-intro h1 { margin-block: 22px 12px; font-weight: 570; text-wrap: balance; }
+.lavoro-intro p { max-width: 64ch; margin: 0; }
+.lavoro-intro.wrap, .lavoro-galleria.wrap { max-width: 1200px; }
+.lavoro-galleria {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.3vw, 34px); padding-bottom: clamp(40px, 5vw, 74px); scroll-margin-top: 110px;
+}
+.lavoro-galleria figure { margin: 0; }
+.lavoro-apri-foto {
+  display: block; position: relative; width: 100%; padding: 0; border: 0;
+  border-radius: 2px; overflow: hidden; background: #edf1f0; cursor: zoom-in;
+}
+.lavoro-apri-foto img { display: block; width: 100%; height: auto; object-fit: contain; }
+.lavoro-zoom {
+  position: absolute; bottom: 10px; right: 10px; display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 50%; background: #fff; color: #142e48;
+}
+.lavoro-apri-foto:hover .lavoro-zoom { background: #14344a; color: white; }
+.lavoro-apri-foto:focus-visible { outline: 3px solid #22656a; outline-offset: 4px; }
+.lavoro-galleria figcaption { padding-top: 14px; color: #435867; font-size: 17px; line-height: 1.5; }
+.lavoro-galleria figcaption strong { display: block; margin-bottom: 4px; color: #142e48; font-size: clamp(20px, 1.7vw, 26px); font-weight: 580; }
+.lavoro-visore {
+  box-sizing: border-box; padding: 14px clamp(14px, 2vw, 30px); border: 0; margin: auto;
+  width: min(100%, 1000px); height: min(94dvh, 1020px); max-width: 100%; max-height: 100dvh;
+  background: #102b3b; color: white;
+}
+.lavoro-visore[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px; }
+.lavoro-visore::backdrop { background: rgb(8 21 30 / 84%); }
+html:has(.lavoro-visore[open]) { overflow: hidden; }
+.lavoro-visore-barra, .lavoro-visore-nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.lavoro-visore-nav[hidden] { display: none; }
+.lavoro-visore .lavoro-visore-barra p { margin: 0; color: white; font-size: 17px; line-height: 1.35; }
+.lavoro-visore button {
+  min-height: 44px; padding: 6px 14px; border: 1px solid #849ba6; border-radius: 3px;
+  background: transparent; color: white; font: inherit; cursor: pointer;
+}
+.lavoro-visore button:hover { background: #254c5d; }
+.lavoro-visore button:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.lavoro-visore-immagine img { display: block; width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 760px) {
+  .lavoro-galleria { grid-template-columns: minmax(0, 1fr); gap: 30px; scroll-margin-top: 80px; }
+  .lavoro-apri-foto img { aspect-ratio: auto; }
+  .lavoro-galleria figcaption { padding-top: 9px; }
+  .lavoro-visore { height: 100dvh; padding-top: max(14px,env(safe-area-inset-top)); padding-bottom: max(14px,env(safe-area-inset-bottom)); }
+}

@@ -1,36 +1,10 @@
 'use strict';
 const menuButton=document.querySelector('.menu-button');
 const menu=document.querySelector('#menu');
-const servicePicker=menu.querySelector('.nav-services');
-function closeMenu(){
-  servicePicker.open=false;
-  menu.classList.remove('is-open');
-  menuButton.setAttribute('aria-expanded','false');
-}
-menuButton.addEventListener('click',()=>{
-  if(menu.classList.contains('is-open')) return closeMenu();
-  menu.classList.add('is-open');
-  menuButton.setAttribute('aria-expanded','true');
-});
+function closeMenu(){menu.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false')}
+menuButton.addEventListener('click',()=>{const opened=menu.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',String(opened))});
 menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
-document.addEventListener('keydown',event=>{
-  if(event.key!=='Escape') return;
-  if(servicePicker.open){
-    servicePicker.open=false;
-    servicePicker.querySelector('summary').focus();
-  }else if(menu.classList.contains('is-open')){
-    closeMenu();
-    menuButton.focus();
-  }
-});
-document.addEventListener('pointerdown',event=>{
-  if(!menu.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
-  else if(!servicePicker.contains(event.target)) servicePicker.open=false;
-});
-servicePicker.addEventListener('focusout',event=>{
-  if(event.relatedTarget && !servicePicker.contains(event.relatedTarget)) servicePicker.open=false;
-});
-window.matchMedia('(max-width:960px)').addEventListener('change',closeMenu);
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.classList.contains('is-open')){closeMenu();menuButton.focus()}});
 const lift=document.querySelector('.lift-demo');
 if(lift){
  const cabin=lift.querySelector('.lift-cabin');
@@ -89,7 +63,7 @@ if(lift){
 }
 
 
-const serviceLabels={"manutenzione-assistenza":"Manutenzione e assistenza","installazione-ascensori":"Installazione ascensori","ammodernamento-ascensori":"Ammodernamento ascensori","piattaforme-elevatrici":"Piattaforme elevatrici e miniascensori","automatismi":"Automazione cancelli e accessi","citofoni-videocitofoni":"Citofoni e videocitofoni","ascensori-esterni":"Ascensori esterni","servoscala-montascale":"Servoscala e montascale","montacarichi":"Montacarichi"};
+const serviceLabels={"manutenzione-assistenza":"Manutenzione e assistenza","installazione-ascensori":"Installazione ascensori","ammodernamento-ascensori":"Ammodernamento ascensori","piattaforme-elevatrici":"Piattaforme e pedane elevatrici","automatismi":"Automatismi","citofoni-videocitofoni":"Citofoni e videocitofoni"};
 const context=document.querySelector('.contact-context');
 if(context){
  const slug=new URLSearchParams(window.location.search).get('servizio');
@@ -105,7 +79,8 @@ const contactPanel=floatingContact.querySelector('.contact-panel');
 function closeContact(restoreFocus=false){
   contactPanel.hidden=true;
   contactToggle.setAttribute('aria-expanded','false');
-  contactToggle.setAttribute('aria-label','Mostra i numeri di telefono');
+  contactToggle.setAttribute('aria-label','Apri telefono e WhatsApp');
+  contactPanel.querySelector('details').open=false;
   if(restoreFocus)contactToggle.focus();
 }
 contactToggle.addEventListener('click',()=>{
@@ -113,7 +88,7 @@ contactToggle.addEventListener('click',()=>{
   if(opened){closeContact(true);return;}
   contactPanel.hidden=false;
   contactToggle.setAttribute('aria-expanded','true');
-  contactToggle.setAttribute('aria-label','Chiudi i numeri di telefono');
+  contactToggle.setAttribute('aria-label','Chiudi telefono e WhatsApp');
   contactPanel.querySelector('.contact-phone').focus({preventScroll:true});
 });
 floatingContact.querySelector('.contact-close').addEventListener('click',()=>closeContact(true));

@@ -1,0 +1,173 @@
+/* Azioni principali e collegamenti secondari della bozza. */
+main .ef-button, main .ef-text-link {
+  border-radius: 9px; font-weight: 650; line-height: 1.35;
+  min-height: 46px; padding: 11px 17px; text-decoration: none;
+}
+main .ef-button { background: #123154; border-color: #123154; color: #fff; }
+main .ef-button:hover { background: #214967; border-color: #214967; }
+main .ef-text-link { color: #193958; background: #f5f7f8; border-color: #becdd6; }
+main .ef-text-link:hover { color: #102b46; background: #e6edf1; border-color: #8ca4b4; }
+.ef-company .ef-text-link, .az-territory .ef-text-link { background: transparent; color: #fff; border-color: #849aaf; }
+.ef-company .ef-text-link:hover, .az-territory .ef-text-link:hover { color: white; background: #2e506b; }
+.sv-salti { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.servizi-illustrati h2[id] { scroll-margin-top: 110px; }
+.nav a.menu-chat { display: none; }
+@media (max-width: 960px) { .nav.is-open a.menu-chat { display: flex; color: #146748; font-weight: 650; } }
+
+.percorsi-home, .altri-servizi-home { padding: clamp(42px, 5vw, 78px) 0; background: #f7f6f2; }
+.home-editoriale :is(.percorsi-home,.altri-servizi-home) h2 { font-weight: 630; margin: 0 0 26px; }
+.percorsi-intro { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:28px; }
+.home-editoriale .percorsi-intro h2 { margin:0; }
+.home-editoriale .percorsi-intro .ef-kicker { margin:0 0 12px; }
+.home-editoriale .percorsi-intro > p { max-width:38ch; margin:0; font-size:16px; }
+.percorso-tutti { display:inline-flex; min-height:44px; align-items:center; gap:10px; margin-top:14px; color:#153655; font-weight:650; text-decoration:none; }
+.percorso-tutti:hover { text-decoration:underline; }
+.percorsi-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px,2vw,26px); }
+.percorso-card, .portfolio-scheda {
+  background: white; border: 1px solid #d8e0e3; border-radius: 16px; overflow: hidden;
+}
+.percorso-card { display: flex; flex-direction: column; }
+.percorso-corpo { padding: clamp(20px,2vw,32px); }
+.percorso-corpo { flex: 1; display: flex; flex-direction: column; align-items: flex-start; }
+.home-editoriale .percorso-tipo { margin: 0 0 12px; font-size: 15px; color: #3a566b; font-weight: 650; }
+.home-editoriale .percorso-corpo h3 { font-size: clamp(23px,2vw,30px); line-height: 1.18; font-weight: 620; margin: 0; }
+.home-editoriale .percorso-corpo h3 + p { font-size: 17px; margin: 14px 0 22px; }
+.percorso-azioni { display: grid; align-content: end; gap: 7px; margin-top: auto; width: 100%; }
+.percorso-assistenza { background: #153655; border-color: #153655; }
+.home-editoriale .percorso-assistenza h3 { color: #fff; font-size: clamp(25px,2vw,30px); }
+.home-editoriale .percorso-assistenza h3 + p { color: #e0eaf2; }
+.home-editoriale .percorso-assistenza .percorso-indicazioni { margin:0 0 20px; padding-left:13px; border-left:3px solid #eea487; color:#e0eaf2; font-size:16px; }
+.home-editoriale .percorso-assistenza .percorso-tipo { color: #ffc4a5; }
+.percorso-assistenza .ef-button { background: #b34025; border-color: #b34025; }
+.percorso-assistenza .ef-button:hover { background: #94321d; }
+.percorso-assistenza .ef-text-link {
+  width: 100%; justify-content: center; color: white; background: transparent; border-color: #9eb4c5; text-align: center;
+}
+.percorso-assistenza .ef-text-link:hover { color: #fff; background: #254964; }
+
+/* Ogni voce porta direttamente alla pagina del relativo impianto. */
+.impianti-indice { display:grid; grid-template-columns:minmax(0,.84fr) minmax(0,1.35fr); gap:clamp(24px,4vw,60px); align-items:stretch; }
+.impianto-principale, .impianto-riga { color:#142e48; text-decoration:none; }
+.impianto-principale { display:flex; flex-direction:column; background:#fff; border:1px solid #d5dfe0; border-radius:14px; overflow:hidden; }
+.impianto-disegno { display:grid; place-items:center; background:#e9f0ee; }
+.impianto-disegno svg { display:block; width:100%; height:100%; }
+.impianto-principale .impianto-disegno { flex:1; min-height:180px; }
+.impianto-principale .impianto-disegno svg { max-height:240px; }
+.impianto-principale .impianto-testo { padding:clamp(19px,2.1vw,30px); }
+.home-editoriale .impianto-testo h3 { font-weight:620; font-size:clamp(20px,1.7vw,25px); line-height:1.16; margin:0; }
+.home-editoriale .impianto-principale h3 { font-size:clamp(24px,2.1vw,32px); }
+.home-editoriale .impianto-testo p { margin:7px 0 0; font-size:16px; line-height:1.48; max-width:48ch; }
+.impianto-invito { margin-top:17px; display:inline-block; font-weight:650; color:#245d6b; }
+.impianto-invito::after { content:' →'; }
+.impianti-elenco { list-style:none; margin:0; padding:0; border-top:1px solid #b8caca; }
+.impianti-elenco li { margin:0; border-bottom:1px solid #cdd8d8; }
+.impianto-riga { display:grid; grid-template-columns:clamp(104px,9vw,136px) minmax(0,1fr) 12px; align-items:center; gap:clamp(14px,1.6vw,24px); padding:14px 0; }
+.impianto-riga .impianto-disegno { aspect-ratio:1.45; border-radius:6px; }
+.impianto-riga .impianto-disegno svg { width:95%; }
+.impianto-riga .impianto-disegno svg g > :is(path,rect,circle):not([stroke-width]) { vector-effect:non-scaling-stroke; stroke-width:1px; }
+.impianto-apri { width:8px; height:8px; border-right:1.5px solid #496977; border-top:1.5px solid #496977; transform:rotate(45deg); }
+.impianti-indice a:is(:hover,:focus-visible) h3 { color:#155f68; text-decoration:underline; text-underline-offset:4px; }
+.hero-ascensore { align-self:stretch; align-items:center; padding:clamp(16px,2vw,30px); background:#102a47; border-radius:16px; }
+.hero-ascensore .lift-demo { width:min(100%,320px); }
+.ef-company-copy > p:first-child:not(.ef-kicker) { margin-top:0; }
+.ef-project .ef-project-grid { grid-template-columns:minmax(0,.78fr) minmax(0,1fr); }
+.ef-project figure { justify-self:start; width:min(100%,375px); }
+.ef-project figure img { display:block; height:auto; max-height:none; }
+.prospetto-esterno { margin:0; border-radius:12px; overflow:hidden; background:#eaf0ef; }
+.prospetto-esterno svg { display:block; width:100%; height:auto; }
+.prospetto-esterno figcaption { padding:0 20px 19px; color:#3e5863; text-align:center; }
+.sv-tavola-intervento.servizio-spaccato { min-height:clamp(210px,29vw,420px); border-radius:14px; }
+.ef-installation-work .ef-service-media { width:min(100%,350px); justify-self:center; }
+.ef-installation-work .ef-service-media img { display:block; width:100%; height:auto; max-height:none; aspect-ratio:auto; object-fit:contain; }
+.percorso-schema { border-bottom:1px solid #68808b; }
+.percorso-card .percorso-schema { height:clamp(145px,12vw,180px); }
+.percorso-card .percorso-schema svg { max-width:260px; }
+.percorso-assistenza .percorso-corpo { justify-content:center; }
+.azienda-prospetto { height:380px; border-radius:22px; background:#e9f1ef; overflow:hidden; }
+.azienda-prospetto svg { width:100%; height:100%; }
+.company-page .company-opening h1, .company-page .reading-section h2, .company-page .reading-section h3 { font-weight:650; }
+.company-page .reading-head { align-items:start; }
+.company-page .reading-head > p { margin-top:0; }
+.company-page .building-links { display:flex; flex-wrap:wrap; }
+.company-page .building-links > a { flex:1 1 calc((100% - 44px) / 3); }
+.az-process-list .az-process-survey { align-items:start; }
+.az-process-survey .az-survey-figure { max-width:420px; }
+.pagina-servizio-completo .sc-section .sc-split { align-items:start; }
+.servizi-illustrati .sv-intro { align-items:start; }
+.portfolio-apertura { padding-block: 28px clamp(22px,3vw,40px); }
+.pagina-lavori .portfolio-apertura h1 { font-weight: 630; text-wrap: balance; }
+.pagina-lavori .portfolio-apertura > p { max-width: 66ch; margin: 14px 0 0; }
+.portfolio-lavori { padding-bottom: clamp(42px,5vw,76px); }
+.portfolio-lavori article[id] { scroll-margin-top: 100px; }
+.portfolio-principale { display: grid; grid-template-columns: 1.22fr 1fr; overflow: hidden; border-radius: 18px; background: #153655; }
+.portfolio-copertina { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:3px; align-self:center; }
+.portfolio-copertina img { display:block; width:100%; height:auto; align-self:center; }
+.portfolio-testo { min-width: 0; padding: clamp(22px,3vw,42px); }
+.portfolio-principale .portfolio-testo { align-self: center; }
+.pagina-lavori .portfolio-lavori h2 { font-weight: 600; font-size: clamp(26px,3vw,42px); line-height: 1.13; }
+.pagina-lavori .portfolio-testo .ef-kicker { margin: 0 0 12px; }
+.pagina-lavori .portfolio-principale h2 { color: white; }
+.pagina-lavori .portfolio-principale p { color: #dfebf1; }
+.pagina-lavori .portfolio-principale .ef-kicker { color: #ffc4a5; }
+.portfolio-principale .ef-button { background: white; border-color: white; color: #153655; }
+.portfolio-principale .ef-button:hover { background: #e8f0f3; color: #153655; }
+.portfolio-coppia { display: grid; grid-template-columns: minmax(0,.72fr) minmax(0,1.63fr); align-items:stretch; gap: clamp(16px,2vw,28px); margin-top: clamp(16px,2vw,28px); }
+.portfolio-scheda { display:flex; flex-direction:column; }
+.portfolio-scheda .portfolio-testo { flex:1; }
+.portfolio-scheda .lavoro-apri-foto img { display:block; width:100%; height:auto; aspect-ratio:auto; object-fit:contain; }
+.portfolio-scheda .lavoro-apri-foto { display: block; width: 100%; }
+.pagina-lavori .portfolio-scheda h2 { font-size: clamp(24px,2.25vw,32px); }
+.pagina-lavori .portfolio-testo > :last-child { margin-bottom: 0; }
+@media (max-width: 850px) {
+  .percorsi-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .percorso-assistenza { grid-column: 1 / -1; }
+  .percorso-assistenza .percorso-azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; }
+  .percorso-assistenza .ef-text-link { width: auto; }
+  .impianti-indice { grid-template-columns:minmax(0,.75fr) minmax(0,1fr); gap:20px; }
+}
+@media (max-width: 640px) {
+  .percorsi-intro { display:block; }
+  .home-editoriale .percorsi-intro > p { margin-top:12px; }
+  .azienda-prospetto { height:250px; }
+  .percorsi-cards, .portfolio-principale, .portfolio-coppia { grid-template-columns: minmax(0,1fr); }
+  .percorso-assistenza .percorso-azioni { display: grid; }
+  .percorso-assistenza .ef-text-link { width: 100%; }
+  .impianti-indice, .ef-project .ef-project-grid { grid-template-columns:minmax(0,1fr); }
+  .impianto-principale .impianto-disegno { flex:auto; min-height:0; height:160px; }
+  .impianto-riga { grid-template-columns:88px minmax(0,1fr) 8px; gap:12px; padding:14px 0; }
+  .impianto-riga .impianto-disegno { aspect-ratio:1.08; }
+  .home-editoriale .impianto-riga h3 { font-size:20px; }
+  .hero-ascensore { padding:14px; }
+  .hero-ascensore .lift-demo { width:min(100%,270px); }
+  .portfolio-testo { padding: 22px; }
+}
+.contatti-scheda { padding-block:clamp(20px,3vw,42px) clamp(38px,5vw,75px); }
+.contatti-intro { max-width:62ch; }
+.contatti-intro > p { margin:14px 0 0; }
+.recapiti-principali, .recapiti-dettagli { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(14px,2vw,30px); }
+.recapiti-principali { margin-top:clamp(22px,3vw,40px); }
+.recapiti-principali section { padding:clamp(21px,3vw,40px); border-radius:14px; }
+.pagina-contatti .recapiti-principali h2, .pagina-contatti .recapiti-dettagli h2 { font-size:clamp(23px,2.5vw,32px); font-weight:600; }
+.recapiti-principali p { margin:10px 0 16px; max-width:40ch; }
+.recapito-telefono { background:#153655; }
+.pagina-contatti .recapito-telefono h2 { color:#fff; }
+.pagina-contatti .recapito-telefono p { color:#dce7ed; }
+.recapito-telefono a { display:flex; gap:12px; align-items:center; justify-content:space-between; color:white; min-height:46px; border-top:1px solid #56718a; }
+.recapito-telefono a strong { font-size:clamp(19px,2vw,24px); font-weight:600; }
+.recapito-telefono a:is(:hover,:focus-visible) strong { text-decoration:underline; }
+.recapito-chat { background:#e6efeb; }
+.recapito-chat a.ef-button { color:#fff; background:#146748; border-color:#146748; }
+.recapito-chat a.ef-button:hover { background:#0c5139; }
+.recapiti-dettagli { padding-top:clamp(24px,4vw,50px); }
+.recapiti-dettagli section { border-top:1px solid #c6d3d5; padding-top:18px; }
+.recapiti-dettagli h2 { margin:0 0 7px; }
+.recapiti-dettagli address { font-size:17px; line-height:1.5; font-style:normal; }
+.recapiti-dettagli a { display:inline-flex; align-items:center; min-height:44px; max-width:100%; color:#1e576e; font-weight:600; overflow-wrap:anywhere; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
+@media (max-width:760px) {
+  .company-page .building-links > a { flex-basis:100%; }
+  .company-page .reading-head > p { margin-top:18px; }
+  .recapiti-principali, .recapiti-dettagli { grid-template-columns:minmax(0,1fr); gap:16px; }
+  .scroll-top { left:12px; right:auto; bottom:calc(10px + env(safe-area-inset-bottom)); width:44px; height:44px; }
+  .contact-floating { right:12px; bottom:calc(10px + env(safe-area-inset-bottom)); }
+  html { scroll-padding-bottom:calc(72px + env(safe-area-inset-bottom)); }
+}

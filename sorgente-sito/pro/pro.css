@@ -1,0 +1,643 @@
+/* ==========================================================================
+   B.D. Ascensori — livello grafico "pro" (quarta versione: pulita e ordinata)
+   Un solo carattere (Figtree) con pesi medi. Blu e arancio del logo. Fondi bianchi
+   alternati a un azzurro molto chiaro. Angoli appena arrotondati, nessuna freccia
+   decorativa, nessuna sfumatura. Niente icone e niente testi sottolineati: le azioni
+   sono pulsanti pieni, le schede hanno una foto vera o un fondo pieno.
+   ========================================================================== */
+:root {
+  --ink: #0d2242;        /* titoli */
+  --text: #33415a;       /* testi */
+  --muted: #5a6880;      /* testi secondari */
+  --brand: #104078;      /* blu del logo */
+  --blue: #104078;
+  --navy: #0b1d3a;       /* barra in alto e piede */
+  --orange: #f86040;     /* arancio del logo: accenti */
+  --action: #cc4119;     /* arancio dei pulsanti (testo bianco leggibile) */
+  --action-2: #a8330f;
+  --mist: #f3f6fa;       /* il fondo chiaro alternato al bianco */
+  --paper: #f3f6fa;
+  --line: #dde4ee;       /* filetti e bordi */
+  --rule: #dde4ee;
+  --ring: #c4cfdf;       /* bordo dei pulsanti chiari */
+  --r: 10px;
+  --r-lg: 18px;
+  --font: "Figtree", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* --- Base --- */
+body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+.pro :is(button, input, select, textarea) { font-family: inherit; }
+.pro :is(h1, h2, h3, h4) { font-family: var(--font); text-wrap: balance; }
+.pro :is(h1, h2) { font-weight: 650 !important; letter-spacing: -.022em !important; }
+.pro h1 { font-size: clamp(2.2rem, 4.2vw, 3.4rem) !important; line-height: 1.08 !important; }
+.pro main h2 { line-height: 1.14; }
+.pro h3 { font-weight: 650 !important; letter-spacing: -.01em; }
+.pro :is(strong, b) { font-weight: 650; }
+.pro p { text-wrap: pretty; }
+.pro a { text-underline-offset: 4px; }
+.pro :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+.pro ::selection { background: var(--brand); color: #fff; }
+.pro .wrap { width: min(1200px, calc(100% - 80px)); }
+@media (max-width: 720px) { .pro .wrap { width: calc(100% - 40px); } }
+
+/* Sopratitoli: una riga piccola in maiuscolo, senza trattini né pallini */
+.pro :where(.eyebrow, .ef-kicker), .h-over, .h-tag { font-family: var(--font); font-size: .8125rem; font-weight: 700; letter-spacing: .09em; line-height: 1.4; text-transform: uppercase; color: var(--brand); }
+.pro :is(.eyebrow, .ef-kicker)::before { content: none !important; }
+
+/* --- Barra superiore e testata --- */
+.pro-topline { background: var(--navy) !important; }
+.pro-topline .wrap { min-height: 40px; }
+.pro-topline span { color: #c3cfe0; font-size: .875rem; }
+.pro-topline-call { display: inline-flex; gap: 8px; align-items: center; color: #fff !important; text-decoration: none; font-size: .9375rem; }
+.pro-topline-call span { color: #ffb8a3; font-weight: 600; }
+.pro-topline-call strong { font-weight: 650; }
+.pro-topline-call:hover strong { text-decoration: underline; }
+.pro .site-header { border-bottom: 1px solid var(--line); background: #fff; }
+.pro .nav a { font-weight: 600; color: var(--ink); }
+.pro .nav a[aria-current="page"], .pro .nav a.in-services { color: var(--action); }
+.pro .nav-contact { background: var(--ink) !important; color: #fff !important; border: 1px solid var(--ink) !important; border-radius: var(--r) !important; padding-inline: 20px !important; }
+.pro .nav-contact:hover { background: var(--brand) !important; border-color: var(--brand) !important; }
+.pro .nav-service-panel { border-radius: 0 0 var(--r-lg) var(--r-lg); }
+@media (max-width: 960px) {
+  /* Su telefono l'elenco dei servizi è una lista semplice, senza riquadri colorati */
+  .pro .nav-service-panel, .pro .nav-service-groups > .nav-service-group { background: #fff !important; border-radius: 0; }
+}
+
+/* --- Pulsanti: tre soli tipi. Arancio = chiamare o chiedere; blu scuro = andare avanti; contorno = alternativa --- */
+.pro-btn, .pro :is(.btn, .ef-button), .pro main .ef-text-link { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 13px 24px; border-radius: var(--r) !important; font-family: var(--font); font-weight: 650 !important; font-size: 1.0625rem; line-height: 1.2; text-decoration: none; border: 1.5px solid transparent; box-shadow: none !important; transform: none !important; transition: background-color .18s, color .18s, border-color .18s; }
+.pro-btn-primary, .pro .btn-primary { background: var(--action) !important; color: #fff !important; border-color: var(--action) !important; }
+.pro-btn-primary:hover, .pro .btn-primary:hover { background: var(--action-2) !important; border-color: var(--action-2) !important; }
+.pro-btn-navy, .pro .ef-button { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
+.pro-btn-navy:hover, .pro .ef-button:hover { background: var(--brand) !important; border-color: var(--brand) !important; }
+.pro-btn-line, .pro main .ef-text-link { background: #fff; color: var(--ink); border-color: var(--ring); }
+.pro-btn-line:hover, .pro main .ef-text-link:hover { background: var(--mist); border-color: var(--ink); color: var(--ink); }
+/* Sui fondi scuri il pulsante blu scuro non si vedrebbe: diventa bianco, o arancio se segnala un guasto */
+.pro main :is(.portfolio-principale, .work-card-dark, .ef-company, .az-territory) .ef-button { background: #fff !important; color: var(--ink) !important; border-color: #fff !important; }
+.pro main :is(.portfolio-principale, .work-card-dark, .ef-company, .az-territory) .ef-button:hover { background: #e4ecf7 !important; border-color: #e4ecf7 !important; }
+.pro main .ac-urgent-strip .ef-button { background: var(--action) !important; border-color: var(--action) !important; color: #fff !important; }
+.pro main .ac-urgent-strip .ef-button:hover { background: var(--action-2) !important; border-color: var(--action-2) !important; }
+.pro-btn-white { background: #fff; color: var(--ink); border-color: #fff; }
+.pro-btn-white:hover { background: #e4ecf7; border-color: #e4ecf7; }
+.pro-btn-ghost, .pro main :is(.ef-company, .az-territory) .ef-text-link { background: transparent; color: #fff; border-color: rgb(255 255 255 / .55); }
+.pro-btn-ghost:hover, .pro main :is(.ef-company, .az-territory) .ef-text-link:hover { background: rgb(255 255 255 / .1); border-color: #fff; color: #fff; }
+/* Collegamenti di testo ereditati dalla bozza: grassetto nel blu del logo, sottolineati solo al passaggio */
+.pro main :is(.text-link, .building-links a span, .contact-email, .recapito-mappa) { color: var(--brand); font-weight: 650; text-decoration: none; }
+.pro .breadcrumb a { text-decoration: none; }
+.pro main :is(.text-link, .contact-email, .recapito-mappa):hover, .pro main .building-links a:hover span, .pro .breadcrumb a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.pro main .work-card-dark .text-link { color: #fff; }
+.pro main .ac-dial { text-decoration: none; }
+.pro main .ac-dial:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.pro a[href*="wa.me"]:is(.contact-chat, .btn, .ef-button, [class*="chat"]):not(.pro-btn, .menu-chat) { background: #0f6b34 !important; border-color: #0f6b34 !important; color: #fff !important; }
+
+/* --- Il pulsante tondo con il numero (i quattro passaggi del metodo): si accende come su una pulsantiera --- */
+.pro-tasto { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #fff; border: 1.5px solid var(--ring); color: var(--brand); }
+
+/* ==========================================================================
+   HOME
+   ========================================================================== */
+.h section { padding: clamp(56px, 7vw, 96px) 0; scroll-margin-top: 84px; }
+.h :is(h1, h2, h3) { margin: 0; color: var(--ink); }
+.h p { margin: 0; color: var(--text); }
+.h-title { font-size: clamp(1.9rem, 3.2vw, 2.7rem); line-height: 1.12; max-width: 20ch; }
+.h-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 64px; align-items: end; margin-bottom: clamp(32px, 4vw, 52px); }
+.h-head p { max-width: 52ch; font-size: 1.125rem; }
+.h-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+/* I pochi collegamenti dentro una frase: grassetto nel blu del logo, sottolineati solo al passaggio */
+.h-hero-photo figcaption a, .pro-faq-note a { color: var(--brand); font-weight: 650; text-decoration: none; white-space: nowrap; }
+.h-hero-photo figcaption a:hover, .pro-faq-note a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+/* Apertura */
+.h .h-hero { padding: clamp(28px, 4.5vw, 56px) 0 clamp(56px, 7vw, 96px); }
+.h-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 500px); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.h .h-over { margin: 0 0 18px !important; color: var(--brand); }
+.h-hero h1 { font-size: clamp(2.4rem, min(4.5vw, 8.4vh), 3.85rem) !important; line-height: 1.05 !important; letter-spacing: -.026em !important; }
+.h-lead { margin-top: 24px !important; max-width: 46ch; font-size: clamp(1.125rem, 1.45vw, 1.25rem); line-height: 1.55; }
+.h-hero-photo { margin: 0; }
+.h-doors { position: relative; overflow: hidden; aspect-ratio: 5 / 5.2; min-height: 340px; max-height: max(340px, calc(100vh - 330px)); width: 100%; border-radius: var(--r-lg); background: #dfe5ec; }
+.h-doors img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.h-hero-photo figcaption { margin-top: 12px; font-size: .9375rem; color: var(--muted); }
+/* Le due ante si aprono sulla foto, una volta sola, come le porte di un ascensore */
+.h-doors::before, .h-doors::after { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; width: 50%; background: #e1e6ec; animation: h-anta 1.1s cubic-bezier(.65, 0, .25, 1) .35s both; }
+.h-doors::before { left: 0; border-right: 1px solid #8a96a6; --verso: -101%; }
+.h-doors::after { right: 0; border-left: 1px solid #8a96a6; --verso: 101%; }
+@keyframes h-anta { to { transform: translateX(var(--verso)); } }
+/* Quattro fatti in fila sotto l'apertura */
+.h-facts { list-style: none; margin: clamp(36px, 4.5vw, 56px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.h-facts li { padding: 22px 24px 28px; border-left: 1px solid var(--line); }
+.h-facts li:first-child { padding-left: 0; border-left: 0; }
+.h-facts strong { display: block; color: var(--ink); font-size: 1.0625rem; line-height: 1.3; }
+.h-facts span { display: block; margin-top: 3px; color: var(--muted); font-size: .9375rem; line-height: 1.4; }
+
+/* Tre esigenze: tre schede con una foto vera (o un fondo pieno), un testo breve e i pulsanti */
+.h .h-needs { background: var(--mist); }
+.h-needs-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: clamp(28px, 3.5vw, 44px); }
+.h-need { display: flex; flex-direction: column; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); }
+.h-need-photo { display: block; width: 100%; height: 200px; aspect-ratio: auto; object-fit: cover; background: #dfe5ec; }
+.h-need-photo-vano { object-position: 50% 62%; }
+.h .h-need-draw { display: grid; place-items: center; padding: 14px 20px; border-radius: 0; background: #0c3463; border-bottom: 1px solid rgb(255 255 255 / .16); }
+.h .h-need-draw svg { width: 100%; height: 100%; }
+.h-need-photo-cabina { object-position: 55% 45%; }
+.h-need-body { flex: 1; display: flex; flex-direction: column; padding: 28px; }
+/* Etichetta delle schede: piccola e tenue, sotto il titolo per importanza (uguale in tutte le schede della home) */
+.h .h-card-tag { display: block; margin: 0 0 10px; font-size: .9375rem; font-weight: 600; line-height: 1.4; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.h-need h3 { font-size: clamp(1.35rem, 1.9vw, 1.6rem); line-height: 1.2; letter-spacing: -.012em; }
+/* Schede della home (bisogni e altri servizi), come nell'anteprima del 30 novembre:
+   etichetta piccola e grigia, domanda grande come titolo, testo, pulsante in fondo. */
+.h .h-eyebrow { margin: 0 0 10px; }
+.h :is(.h-need, .h-more-card) h3 { font-size: clamp(1.55rem, 2.2vw, 1.95rem); line-height: 1.15; letter-spacing: -.018em; color: var(--ink); }
+.h :is(.h-need-body, .h-more-body) h3 + p { margin: 14px 0 0; }
+.h .h-need-urgent h3 { color: #fff; }
+.h .h-need-urgent p.h-card-tag { color: #ffb596; }
+.h .h-need-urgent h3 + p { color: #dbe6f5; }
+.h .h-need-note { margin: 20px 0 0; padding-left: 14px; border-left: 2px solid #ffb596; color: #e4ecf7; font-size: 1rem; line-height: 1.5; }
+.h-need-actions { display: grid; gap: 10px; margin-top: auto; padding-top: 24px; }
+.h .h-need-urgent { background: var(--brand); border-color: var(--brand); }
+.h .h-need-urgent :is(h3, p) { color: #fff; }
+.h .h-need-urgent .h-card-tag { color: #b9cbe6; }
+.h-need-say { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid rgb(255 255 255 / .28); }
+.h-need-say li { padding: 11px 0; border-bottom: 1px solid rgb(255 255 255 / .22); color: #e4ecf7; font-weight: 400; line-height: 1.4; }
+
+/* Elenco dei servizi: due colonne con il loro titolo, righe di solo testo */
+.h-index-cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 56px; }
+.h .h-index-tit { margin: 0 0 14px; color: var(--brand); font-size: .8125rem; font-weight: 700 !important; letter-spacing: .09em; line-height: 1.4; }
+.h-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.h-list li { border-bottom: 1px solid var(--line); }
+.h-list a { display: block; margin-inline: -14px; padding: 15px 14px; border-radius: 12px; color: inherit; text-decoration: none; transition: background-color .18s; }
+.h-list strong { display: block; font-size: 1.2rem; line-height: 1.3; color: var(--ink); letter-spacing: -.008em; transition: color .18s; }
+.h-list-desc { display: block; margin-top: 2px; color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.h-list a:hover { background: var(--mist); }
+.h-list a:hover strong { color: var(--brand); }
+
+/* Dentro o fuori: due foto vere, ognuna con la sua piccola pianta */
+.h .h-where { background: var(--mist); }
+.h-figs { display: grid; grid-template-columns: minmax(0, 1.875fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.h-fig { margin: 0; }
+.h-fig-photo { position: relative; overflow: hidden; border-radius: var(--r-lg); background: #dfe5ec; }
+.h-fig-photo img { display: block; width: 100%; height: auto; object-fit: cover; }
+.h-fig-dentro img { aspect-ratio: 3 / 2; }
+.h-fig-fuori img { aspect-ratio: 4 / 5; object-position: 50% 60%; }
+.h-plan { position: absolute; left: 18px; bottom: 18px; width: 152px; height: 190px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgb(11 29 58 / .2); }
+.h-fig figcaption { margin-top: 18px; }
+.h-fig figcaption h3 { font-size: 1.35rem; line-height: 1.2; }
+.h-fig figcaption p { margin-top: 6px; max-width: 46ch; }
+.pl-wall { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: square; }
+.pl-tread { fill: none; stroke: #a9b5c6; stroke-width: 1; }
+.pl-thin { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.pl-shaft { fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.pl-lift { fill: #ffe1d8; stroke: var(--action); stroke-width: 2; }
+.pl-cross { fill: none; stroke: var(--action); stroke-width: 1; }
+.h-legend { margin-top: 22px !important; font-size: .9375rem; color: var(--muted); }
+
+/* Metodo: quattro pulsanti numerati, uniti da una linea */
+.h-steps-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; position: relative; }
+.h-steps-list::before { content: ""; position: absolute; top: 27px; left: 28px; right: calc((100% - 96px) / 4 - 28px); border-top: 1.5px solid var(--ring); }
+.h-steps-list li { position: relative; }
+.h-steps-list li:nth-child(2) { --i: 1; } .h-steps-list li:nth-child(3) { --i: 2; } .h-steps-list li:nth-child(4) { --i: 3; }
+.h-n { font-size: 1.3rem; font-weight: 650; line-height: 1; color: var(--ink); }
+.h-steps-list h3 { margin-top: 20px; font-size: 1.25rem; line-height: 1.25; }
+.h-steps-list p { margin-top: 8px; max-width: 30ch; }
+/* Quando la sezione entra nello schermo i pulsanti si accendono uno dopo l'altro */
+.h-steps.visto .h-n { animation: h-tasto 1.1s ease-out both; animation-delay: calc(var(--i, 0) * .32s + .15s); }
+@keyframes h-tasto { 0%, 100% { border-color: var(--ring); box-shadow: 0 0 0 0 rgb(248 96 64 / 0); color: var(--ink); } 30%, 62% { border-color: var(--orange); box-shadow: 0 0 0 5px rgb(248 96 64 / .18); color: var(--action); } }
+
+/* Azienda */
+.h .h-company { background: var(--brand); overflow: hidden; overflow: clip; }
+.h-company-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.h .h-company h2 { color: #fff; }
+.h .h-company p { margin-top: 18px; max-width: 48ch; color: #dbe6f5; font-size: 1.125rem; }
+.h-plate { margin: 30px 0 0; max-width: 560px; border-top: 1px solid rgb(255 255 255 / .28); }
+.h-plate div { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid rgb(255 255 255 / .28); align-items: baseline; }
+.h-plate dt { font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: #b9cbe6; }
+.h-plate dd { margin: 0; color: #fff; font-weight: 600; }
+.h-lift { display: grid; place-items: center; }
+.h-lift .lift-demo { margin: 0 !important; }
+.h-company-grid .h-plate { margin: 0; max-width: none; }
+/* L'ascensore animato in apertura: pannello verticale come nella bozza, solo più piccolo */
+.h-hero-photo { display: grid; justify-items: center; }
+.h-hero-photo .h-lift { width: 100%; }
+.h-hero-photo .lift-demo { width: 320px; max-width: 100%; padding: 22px 22px 20px; background: linear-gradient(150deg, #153655, #0b1d3a); border-color: rgb(255 255 255 / .14); box-shadow: 0 18px 40px rgb(11 29 58 / .18); }
+.h-hero-photo .lift-controls .lift-pause { margin-left: auto; }
+.h-hero-photo .lift-demo-heading { font-size: .9375rem; line-height: 1.35; margin-bottom: 16px; }
+.h-hero-photo .lift-shaft { zoom: .86; }
+.h-hero-photo .lift-controls { margin-top: 16px; }
+
+/* Altri servizi: schede con disegno, domanda e pulsante (come nella bozza su GitHub) */
+.h-more-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
+.h-more-card { grid-column: span 2; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+.h-more-card:nth-child(n+4) { grid-column: span 3; }
+.h-more-draw { height: 200px; padding: 14px; background: var(--mist); display: grid; place-items: center; }
+.h-more-draw svg { width: 100%; height: 100%; }
+.h-more-body { display: flex; flex-direction: column; flex: 1; padding: 28px; }
+.h-more-body .pro-btn { margin-top: auto; }
+.h .h-more-body h3 + p { margin: 14px 0 24px; }
+.h-more-body .pro-btn { margin-top: auto; width: 100%; }
+
+/* Guide */
+.h-guide-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.h .h-guides { background: var(--mist); }
+.h .h-contact { background: var(--mist); }
+.h-guide-list a { display: flex; flex-direction: column; height: 100%; padding: 28px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); color: inherit; text-decoration: none; transition: background-color .18s; }
+.h-guide-list a:hover { border-color: var(--ring); }
+.h-tag { margin-bottom: 14px; }
+.h-guide-list strong { font-size: 1.25rem; line-height: 1.25; color: var(--ink); letter-spacing: -.01em; }
+.h-guide-desc { margin-top: 10px; padding-bottom: 22px; }
+/* "Leggi la guida" è un pulsante a contorno, in fondo alla scheda (anche nell'indice delle guide) */
+.h-guide-go { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; min-height: 46px; margin-top: auto; padding: 10px 20px; background: #fff; border: 1.5px solid var(--ring); border-radius: var(--r); color: var(--ink); font-weight: 650; font-size: 1rem; line-height: 1.2; transition: border-color .18s; }
+.h-guide-list a:hover .h-guide-go, .pro .ge-guide-list article:hover .h-guide-go { border-color: var(--ink); }
+
+/* Contatti */
+.h-contact-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 32px 64px; align-items: center; }
+.h-contact .h-title { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.h-contact p { margin-top: 14px; font-size: 1.125rem; max-width: 36ch; }
+.h-contact-list { margin: 0; padding: 8px 32px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); }
+.h-contact-list div { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 22px 0; align-items: baseline; }
+.h-contact-list div + div { border-top: 1px solid var(--line); }
+.h-contact-list dt { font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+.h-contact-list dd { margin: 0; font-size: 1.125rem; font-weight: 600; line-height: 1.45; color: var(--ink); }
+.h-contact-list div:nth-child(-n+2) dd { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 650; letter-spacing: -.01em; line-height: 1.15; }
+.h-contact-list a { color: var(--ink); text-decoration: none; }
+.h-contact-list a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--orange); }
+
+
+/* ==========================================================================
+   PAGINE INTERNE
+   ========================================================================== */
+.pro .breadcrumb { font-size: .9rem; }
+
+/* "In due parole": la scheda che riassume la pagina (utile anche a Google e agli assistenti AI) */
+.pro-summary { padding: clamp(8px, 2vw, 24px) 0 clamp(40px, 5vw, 72px); }
+.pro .pro-summary-card { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px 56px; align-items: start; padding: clamp(24px, 3.2vw, 40px); background: var(--mist); border-radius: var(--r-lg); }
+.pro .pro-summary-label { grid-column: 1 / -1; margin: 0; font-size: .8125rem !important; font-weight: 700 !important; letter-spacing: .09em !important; line-height: 1.4 !important; text-transform: uppercase; color: var(--brand) !important; }
+.pro .pro-summary-text { margin: 0; font-size: clamp(1.15rem, 1.6vw, 1.4rem); line-height: 1.45; font-weight: 600; letter-spacing: -.008em; color: var(--ink) !important; }
+.pro-facts { margin: 0; align-self: start; }
+.pro-facts div { display: grid; grid-template-columns: 124px 1fr; gap: 12px; padding: 11px 0; border-top: 1px solid #d3dce9; }
+.pro-facts div:first-child { border-top: 0; padding-top: 4px; }
+.pro-facts dt { font-size: .9375rem; color: var(--muted); }
+.pro-facts dd { margin: 0; font-size: 1rem; line-height: 1.4; color: var(--ink); font-weight: 600; }
+.pro-summary-card:not(:has(.pro-facts)) { grid-template-columns: minmax(0, 1fr); }
+.pro-summary-card:not(:has(.pro-facts)) .pro-summary-text { max-width: 52ch; }
+
+/* Tavole scure dei servizi (disegni della bozza): fondo blu scuro, linee chiare e piene, evidenza in arancio */
+.pro .sv-tavola-intervento { --sv-evidenza: #ff9a7a; background: var(--brand); }
+.pro .sv-tavola-intervento[data-intervento="guasti-riparazioni"] { --sv-evidenza: #ff8b68; }
+.pro .sv-tavola-intervento .sv-contesto { stroke: #b9cbe6; stroke-width: 1.3; }
+.pro .sv-tavola-intervento .sv-struttura { fill: #0c3463; stroke: #fff; stroke-width: 1.6; }
+.pro .sv-tavola-intervento .sv-tratto { stroke: #dfe7f1; stroke-width: 1.3; }
+.pro .sv-tavola-intervento .sv-accento { stroke-width: 2.4; }
+.pro .sv-tavola-intervento .sv-scuro { stroke: var(--brand); }
+.pro .sv-tavola-intervento .sv-metallo { fill: #3f6699; stroke: #eef3f8; stroke-width: 1.4; }
+.pro .sv-tavola-intervento .sv-ombra { fill: #082a52; stroke: #9db4d1; }
+.pro .sv-tavola-intervento .sv-confronto-label { fill: #fff; font: 600 14px/1 var(--font); }
+.pro main svg:not(.lift-demo *) text { font-family: var(--font); }
+.pro :is(.sv-tavola, .sc-disegno) { background: var(--mist) !important; }
+
+/* Riquadri ereditati dalla bozza: tutti con lo stesso angolo dei pannelli della home, senza sfumature
+   e senza il bordo colorato su un lato. I fondi scuri sono tutti nel blu del logo. */
+.pro main :is(.sv-tavola-intervento, .sv-tavola, .azienda-prospetto, .work-card, .building-links a, .territory-mark, .recapito-telefono, .recapito-chat, .portfolio-principale, .portfolio-scheda, .lavoro-apri-foto, .ge-question, .ac-maintenance-panel, .fondo-profilo, .prospetto-esterno, .tavola-cabina, .sc-disegno, .sc-brands) { border-radius: var(--r-lg) !important; }
+.pro main :is(.sv-tavola-intervento, .sv-tavola, .lavoro-apri-foto, .tavola-cabina, .sc-disegno, .fondo-profilo, .prospetto-esterno) { overflow: hidden; }
+.pro main :is(.ef-service-media img, .az-survey-drawing) { border-radius: var(--r-lg); }
+.pro main :is(.territory-mark, .ge-question) { border-left: 0 !important; }
+.pro main .az-contact-context:not([hidden]) { border: 0 !important; border-radius: var(--r-lg) !important; background: var(--mist) !important; }
+.pro main :is(.portfolio-principale, .recapito-telefono, .work-card-dark, .ac-urgent-strip, .ac-repair-opening) { background: var(--brand) !important; }
+.pro .pagina-servizio-completo .sc-indice a { border-radius: var(--r); }
+/* Servizi: le due schede con disegno e testo sono un unico pannello bianco */
+@media (min-width: 761px) {
+  .pro .sv-accessi .sv-impianto { border-radius: var(--r-lg); overflow: hidden; }
+  .pro .sv-accessi .sv-tavola { border-radius: 0 !important; background: #fff !important; }
+}
+
+/* Titoli delle pagine interne: una sola scala (titolo di sezione, titolo di blocco) e un solo colore */
+.pro main:not(.h) > :is(.reading-section, .az-existing-method, .ac-section, .componenti-rinnovo, .prepara-intervento, .sc-section, .sc-band, .sv-ascensori, .sv-sollevamento, .sv-accessi, .sv-contatti, .ef-contact, .ef-method, .ef-case-link, .posizioni-vano, .ge-related, .pro-faq) h2:not(.sc-brands h2) { font-size: clamp(1.9rem, 3.2vw, 2.7rem) !important; line-height: 1.12 !important; }
+.pro main:not(.h) h3 { font-size: clamp(1.3rem, 1.9vw, 1.55rem) !important; line-height: 1.25 !important; }
+.pro :is(.ac-maintenance, .ac-repairs) h3, .pro main .ac-call-notes dt, .pro main .ac-esempio strong { color: var(--ink) !important; }
+.pro main :is(.card-label, .territory-mark span) { color: var(--brand) !important; font-size: .8125rem !important; font-weight: 700 !important; letter-spacing: .09em !important; }
+.pro main .work-card-dark .card-label, .pro .pagina-lavori .portfolio-principale .ef-kicker { color: #b9cbe6 !important; }
+.pro main .process-card:nth-child(2) .card-label { color: #ffbd9f !important; }
+.pro main .process-section { padding-top: 0 !important; }
+.pro .h-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.pro .h-fig-photo { display:grid; place-items:center; min-height:280px; padding:24px; }
+.pro .h-fig-photo .h-plan { position:static; width:min(100%, 200px); height:auto; box-shadow:none; }
+@media (max-width:720px) {
+  .pro .h-figs { grid-template-columns: minmax(0,1fr); }
+  .pro .h-fig-photo { min-height:240px; }
+}
+@media (max-width:360px) {
+  .pro main h1 { font-size: 2rem !important; overflow-wrap:anywhere; }
+}
+.pro main .az-process-title > span { color: var(--muted); }
+
+/* Indice delle guide: tre pannelli come quelli della home */
+.pro .ge-guide-list { gap: 24px; }
+.pro .ge-guide-list article { position: relative; display: flex; padding: 28px; border-top: 0; background: var(--mist); border-radius: var(--r-lg); transition: background-color .18s; }
+.pro .ge-guide-list article:hover { background: #e8eff8; }
+.pro .ge-guide-list article > div { display: flex; flex-direction: column; width: 100%; }
+.pro .ge-guide-list h2 { margin: 12px 0 0; font-size: clamp(1.3rem, 1.9vw, 1.55rem) !important; line-height: 1.22 !important; letter-spacing: -.012em !important; }
+.pro .ge-guide-list h2 a { color: var(--ink); text-decoration: none; }
+.pro .ge-guide-list h2 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--r-lg); }
+.pro .ge-guide-list p:not(.ef-kicker) { margin: 12px 0 0; }
+.pro .ge-guide-list .ef-kicker { margin: 0; }
+.pro .ge-guide-list p:not(.ef-kicker) { padding-bottom: 22px; }
+/* Disegni rifatti (pro/disegni): un movimento leggero che spiega come funziona l'impianto */
+.dis-anta { animation: dis-anta 9s ease-in-out infinite alternate; }
+@keyframes dis-anta { 0%, 12% { transform: translate(-40px, -14.6px); } 88%, 100% { transform: translate(42px, 15.3px); } }
+.dis-raggio { animation: dis-scorre 1.6s linear infinite; }
+@keyframes dis-scorre { to { stroke-dashoffset: -16; } }
+.dis-lampo { animation: dis-lampo 1.2s steps(2, jump-none) infinite; }
+@keyframes dis-lampo { from { opacity: 1; } to { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { .dis-anta, .dis-raggio, .dis-lampo { animation: none; } }
+/* Collegamenti in fondo alle guide: stesse righe dell'elenco dei servizi in home */
+.pro .ge-related nav { border-top: 1px solid var(--line); }
+.pro .ge-related nav a { padding: 15px 0; border-bottom-color: var(--line); color: var(--ink); font-size: 1.2rem; font-weight: 650; line-height: 1.3; letter-spacing: -.008em; text-decoration: none; transition: color .18s; }
+.pro .ge-related nav a:hover { color: var(--brand); text-decoration: none; }
+
+/* Niente freccette ereditate dalla bozza: restano solo quelle che indicano un movimento nei disegni */
+.pro .sv-scheda-testo h3 a::before, .pro .indice-guide a::after { content: none !important; }
+.pro .impianto-apri { display: none !important; }
+.pro .company-points li::before { content: "" !important; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+
+/* Contatto rapido e "torna su": pulsanti tondi, come quelli di una pulsantiera */
+.pro .contact-floating { gap: 8px; }
+.pro .contact-floating :is(.contact-toggle, .contact-chat) { min-height: 50px; border-radius: 999px !important; box-shadow: 0 4px 16px rgb(11 29 58 / .16) !important; }
+.pro .contact-floating .contact-toggle { width: 50px; background: #fff; color: var(--ink); border: 1.5px solid var(--ring); }
+.pro .contact-floating .contact-toggle:hover, .pro .contact-toggle[aria-expanded="true"] { background: var(--mist); border-color: var(--ink); }
+.pro .contact-floating .contact-chat { background: #0f6b34 !important; border: 1.5px solid #0f6b34 !important; font-weight: 650; }
+.pro .contact-floating .contact-chat:hover { background: #0a5127 !important; border-color: #0a5127 !important; }
+.pro .contact-panel { border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: 0 12px 32px rgb(11 29 58 / .18); color: var(--ink); }
+.pro .contact-close { border-radius: 50%; background: var(--mist); color: var(--ink); }
+.pro .contact-phone { color: var(--ink); font-weight: 650; text-decoration: none; }
+.pro .contact-phone span { text-decoration: none; }
+.pro .contact-phone:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.pro .scroll-top { width: 50px; height: 50px; border: 1.5px solid var(--ring); border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 4px 16px rgb(11 29 58 / .14); }
+.pro .scroll-top:hover { background: var(--mist); border-color: var(--ink); }
+/* Sul computer i due pulsanti stanno uno sopra l'altro nel margine, senza coprire i testi: la scritta compare al passaggio */
+@media (min-width: 1000px) {
+  .pro .contact-floating { flex-direction: column; align-items: flex-end; right: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); }
+  .pro .contact-floating .contact-chat { width: 50px; padding: 0; gap: 0; font-size: 0; }
+  .pro .contact-floating .contact-chat:is(:hover, :focus-visible) { width: auto; padding: 0 20px 0 16px; gap: 8px; font-size: 1rem; }
+  .pro .scroll-top { left: 20px; bottom: calc(20px + env(safe-area-inset-bottom)); }
+}
+
+/* Ritmo delle pagine interne: lo stesso spazio sopra e sotto ogni sezione, in tutte le pagine */
+.pro { --sez: clamp(44px, 5vw, 68px); }
+.pro main:not(.h) > :is(.reading-section, .az-process-section, .az-existing-method, .ac-section, .ef-method, .ef-case-link, .componenti-rinnovo, .prepara-intervento, .sc-section, .sc-band, .sv-sollevamento, .sv-accessi, .sv-contatti, .ef-contact, .ge-related, .pro-faq) { padding-block: var(--sez) !important; }
+.pro main > .pro-summary + :is(.reading-section, .az-process-section, .ac-section.wrap) { padding-top: 0 !important; }
+
+/* Domande. Il fondo è azzurro chiaro con schede bianche, oppure bianco con schede azzurre
+   quando la sezione prima è già azzurra: così due sezioni vicine non si confondono mai. */
+.pro .pro-faq { background: var(--mist); padding: clamp(56px, 7vw, 96px) 0; }
+.pro .pro-faq-bianco { background: #fff; }
+.pro .pro-faq.pro-faq-bianco .question-list details, .pro .pro-faq.pro-faq-bianco .question-list details:first-child { background: var(--mist); border-color: var(--mist); }
+.pro .pro-faq:not(.pro-faq-bianco) + :is(.ge-related, .ef-contact), .pro .pro-faq-bianco + .ge-related + .ef-contact { background: #fff; }
+.pro .pro-faq-bianco + :is(.ge-related, .ef-contact), .pro .pro-faq:not(.pro-faq-bianco) + .ge-related + .ef-contact { background: var(--mist); }
+.pro-faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 32px 64px; align-items: start; }
+.pro .pro-faq h2 { margin: 0 0 14px; font-size: clamp(1.9rem, 3.2vw, 2.7rem); line-height: 1.12; max-width: 14ch; color: var(--ink); }
+.pro-faq-note { margin: 0; color: var(--text); }
+.pro .pro-faq .question-list { display: grid; gap: 10px; border: 0; }
+.pro .pro-faq .question-list details, .pro .pro-faq .question-list details:first-child { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 0; }
+.pro .pro-faq .question-list summary { cursor: pointer; list-style: none; position: relative; margin: 0; padding: 20px 64px 20px 24px; font-size: 1.125rem; font-weight: 650; line-height: 1.35; color: var(--ink); }
+.pro-faq summary::-webkit-details-marker { display: none; }
+.pro .pro-faq summary::before, .pro .pro-faq summary::after { content: ""; position: absolute; right: 24px; top: 50%; width: 16px; height: 2px; margin-top: -1px; background: var(--brand); border-radius: 1px; transition: transform .2s; }
+.pro .pro-faq summary::after { transform: rotate(90deg); }
+.pro .pro-faq details[open] summary::after { transform: rotate(0deg); }
+.pro .pro-faq .question-list details p { margin: 0; padding: 0 24px 22px; max-width: 62ch; color: var(--text); }
+
+/* Guide: firma */
+.pro .pro-byline { margin: 18px 0 0; font-size: .9375rem !important; line-height: 1.5 !important; color: var(--muted) !important; }
+.pro-byline img { display: none; }
+.pro-byline strong { font-weight: 650; color: var(--ink); }
+
+/* Piede */
+.pro-footer { padding: clamp(48px, 6vw, 80px) 0 24px !important; background: var(--navy) !important; }
+.pro-footer .pro-footer-grid { display: grid !important; grid-template-columns: 1.4fr 1fr .8fr; gap: 48px; align-items: start; }
+.pro-footer nav { display: flex; flex-direction: column; gap: 9px; }
+.pro-footer nav strong, .pro-footer-brand strong { display: block; color: #fff; font-size: 1.0625rem; font-weight: 650; margin-bottom: 8px; }
+.pro-footer a { color: #d5deeb; text-decoration: none; }
+.pro-footer a:hover { color: #fff; text-decoration: underline; }
+.pro-footer-brand p { margin: 0 0 18px; color: #c3cfe0; max-width: 40ch; }
+.pro-footer address { font-style: normal; display: flex; flex-direction: column; gap: 5px; color: #d5deeb; }
+.pro-footer-meta { margin-top: 48px !important; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / .18); display: flex !important; justify-content: space-between; color: #a9b8cc; font-size: .875rem; }
+.pro-footer-meta p { margin: 0; color: inherit; }
+.pro-404 { padding: clamp(64px, 10vw, 140px) 0; }
+.pro-404 :is(h1, p) { color: var(--ink); }
+.pro-404 .h-actions { margin-top: 28px; }
+
+/* ==========================================================================
+   Tablet e telefono
+   ========================================================================== */
+@media (max-width: 1000px) {
+  .h-hero-grid, .h-company-grid, .h-contact-grid, .h-head, .pro-faq-grid { grid-template-columns: minmax(0, 1fr); }
+  .h-head { margin-bottom: 28px; }
+  .h-more-list { grid-template-columns: minmax(0, 1fr); }
+  .h-more-card, .h-more-card:nth-child(n+4) { grid-column: auto; }
+  .h-more-list { gap: 16px; }
+  .h-more-draw { height: 136px; padding: 10px; }
+  .h-more-body, .h-need-body { padding: 22px 22px 24px; }
+  .h :is(.h-need, .h-more-card) h3 { font-size: 1.5rem; }
+  .h-more-body .pro-btn { min-height: 44px; padding: 8px 14px; font-size: .9375rem; }
+  .h-hero-photo .lift-demo { width: 300px; padding: 18px 18px 16px; }
+  .h-hero-photo .lift-shaft { zoom: .8; }
+  .h-hero-photo .lift-controls { margin-top: 14px; }
+  .h-facts { grid-template-columns: 1fr 1fr; }
+  .h-facts li { padding: 18px 20px 20px; border-top: 1px solid var(--line); }
+  .h-facts li:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .h-facts li:nth-child(-n+2) { border-top: 0; }
+  .h-guide-list { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  /* Tablet: la scheda del guasto occupa tutta la riga, le due con la foto stanno affiancate */
+  .h-needs-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+  .h-need-urgent { grid-column: 1 / -1; }
+  .h-need-urgent .h-need-actions { grid-template-columns: 1fr 1fr; }
+  .h-index-cols { grid-template-columns: minmax(0, 1fr); row-gap: 36px; }
+  .h-figs { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .h-fig-fuori img { aspect-ratio: 3 / 2; object-position: 50% 82%; }
+  .h-steps-list { grid-template-columns: 1fr 1fr; gap: 32px 24px; }
+  .h-steps-list::before { content: none; }
+  .pro .pro-summary-card, .pro-summary-card:not(:has(.pro-facts)) { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .pro-footer .pro-footer-grid { grid-template-columns: 1fr 1fr; }
+  .pro-footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) {
+  .pro-topline .wrap { justify-content: center; }
+  .pro-topline .wrap > span { display: none; }
+  .h-actions { flex-direction: column; }
+  .h-actions .pro-btn { width: 100%; }
+  .h-needs-grid, .h-need-urgent .h-need-actions { grid-template-columns: minmax(0, 1fr); }
+  .h-need-photo { height: 170px; }
+  .pro-tasto { width: 52px; height: 52px; }
+  .h-plan { left: 12px; bottom: 12px; width: 112px; height: 140px; border-radius: 10px; }
+  .h-fig-dentro img, .h-fig-fuori img { aspect-ratio: 4 / 3.4; }
+  .h-steps-list { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .h-steps-list li { display: grid; grid-template-columns: 52px minmax(0, 1fr); column-gap: 16px; padding-bottom: 28px; }
+  .h-steps-list li:not(:last-child)::before { content: ""; position: absolute; left: 25px; top: 52px; bottom: 0; border-left: 1.5px solid var(--ring); }
+  .h-steps-list .h-n { grid-row: 1 / 3; }
+  .h-steps-list h3 { margin-top: 12px; }
+  .h-steps-list p { grid-column: 2; max-width: none; }
+  .h-plate div { grid-template-columns: 96px 1fr; }
+  .h-contact-list { padding: 4px 20px; }
+  .h-contact-list div { grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 18px 0; }
+  .pro-facts div { grid-template-columns: 108px 1fr; }
+  .pro .pro-faq .question-list summary { padding: 18px 52px 18px 18px; font-size: 1.0625rem; }
+  .pro .pro-faq summary::before, .pro .pro-faq summary::after { right: 18px; }
+  .pro .pro-faq .question-list details p { padding: 0 18px 20px; }
+  .pro-footer .pro-footer-grid { grid-template-columns: 1fr; gap: 32px; }
+  .pro-footer-meta { flex-direction: column; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pro *, .pro *::before, .pro *::after { transition: none !important; }
+  .h-doors::before, .h-doors::after { display: none; }
+  .h-steps.visto .h-n { animation: none; }
+}
+@media print {
+  .h-doors::before, .h-doors::after { display: none !important; }
+}
+.h .h-need .h-need-draw { border-radius: 0 !important; }
+
+/* Pagina azienda: il riquadro della sede riprende la versione approvata. */
+.pro main .territory-section .territory-mark {
+  background: #f8f0e5;
+  border-left: 4px solid #cd5b39 !important;
+  border-radius: 0 22px 22px 0 !important;
+}
+.pro main .territory-section .territory-mark span { color: #945037 !important; }
+.pro .territory-section .eyebrow { color: var(--ink); gap: 10px; align-items: center; }
+.pro .territory-section .eyebrow::before {
+  content: "" !important;
+  display: block;
+  width: 27px;
+  height: 2px;
+  flex: 0 0 27px;
+  background: #e85c41;
+}
+.pro main:not(.h) > .territory-section h2 {
+  font-size: clamp(1.9rem, 3vw, 2.4rem) !important;
+}
+
+/* Home: blu profondo, fondi caldi e accenti ripresi dall'identità originale. */
+.h .h-hero { background: #102a4e; }
+.h .h-hero h1 { color: #fff; }
+.h .h-hero .h-over { color: #ffb59c; }
+.h .h-hero .h-lead { color: #edf3fa; }
+.h .h-hero-photo figcaption { color: #d3deeb; }
+.h .h-hero-photo figcaption a { color: #fff; }
+.h .h-hero .pro-btn-line { background: transparent; color: #fff; border-color: #9aacc2; }
+.h .h-hero .pro-btn-line:hover { background: #fff; color: #102a4e; }
+.h .h-proof { padding: 0; background: #f3f1ed; border-bottom: 1px solid #e0dfdc; }
+.h-proof-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.h-proof-item { display: flex; align-items: center; gap: 20px; min-width: 0; padding: 22px 24px; border-left: 1px solid #dedfdf; }
+.h-proof-item:first-child { padding-left: 0; border-left: 0; }
+.h-proof-item > strong { flex: none; color: #174b84; font-size: clamp(1.25rem, 1.8vw, 1.55rem); line-height: 1.1; letter-spacing: -.03em; }
+.h-proof-item:first-child > strong { font-size: clamp(1.6rem, 2.2vw, 2rem); }
+.h-proof-item b, .h-proof-item span { display: block; }
+.h-proof-item b { font-size: 1rem; line-height: 1.35; }
+.h-proof-item span { margin-top: 4px; color: #516176; font-size: .875rem; line-height: 1.4; }
+.h .h-needs { background: #faf8f4; }
+.h .h-needs { padding-top: 64px; }
+.h .h-needs .h-head { margin-bottom: 32px; }
+.h .h-needs .h-needs-grid { margin-top: 0; }
+.h .h-needs .h-needs-subtitle { margin-top: 18px; color: var(--ink); font-size: 1.125rem; font-weight: 650; line-height: 1.35; }
+.h .h-needs .h-need-photo { height: 140px; }
+.h .h-needs .h-need-actions { padding-top: 18px; }
+.h .h-needs .h-need-note { margin-top: 18px; }
+.h :is(.h-need, .h-more-card) .h-service-title { margin: 0; color: #174b84; font-size: 20px; line-height: 1.2; letter-spacing: .01em; text-transform: uppercase; }
+.h .h-need-urgent h3.h-service-title { color: #ffb69e; }
+.h :is(.h-need, .h-more-card) .h-service-title + .h-need-question { margin: 12px 0 10px; color: var(--ink); font-size: 18px; font-weight: 650; line-height: 1.35; }
+.h .h-needs .h-service-title + .h-need-question { margin-top: 18px; }
+.h .h-more-card .h-need-question + p { margin: 0 0 24px; }
+.h .h-need-urgent .h-service-title + .h-need-question { color: #fff; }
+.h .h-need-urgent { background: #173a59; border-color: #173a59; }
+.h :is(.h-need, .h-more-card, .h-guide-list) .h-card-tag { color: #174b84; font-size: .9375rem; font-weight: 650; letter-spacing: .035em; text-transform: uppercase; }
+.h .h-need-urgent p.h-card-tag { color: #ffb69e; }
+.h .h-need-draw { background: #eaf1f0; border-bottom: 1px solid #dce5e3; }
+.h .h-eyebrow { display: flex; align-items: center; gap: 10px; color: #153252; font-size: .9375rem; font-weight: 650; letter-spacing: .035em; text-transform: uppercase; }
+.h .h-eyebrow::before { content: ""; width: 27px; height: 2px; flex: 0 0 27px; background: #e75a40; }
+.h-more-card { border-top: 3px solid #e7ae9b; box-shadow: 0 8px 24px rgb(13 34 66 / .04); }
+.h .h-more-link { display: flex; flex: 1; flex-direction: column; min-height: 150px; padding: 24px; color: var(--ink); text-decoration: none; }
+.h .h-more-link h3 { margin: 0; color: #174b84; font-size: 20px; font-weight: 650; line-height: 1.25; letter-spacing: -.01em; }
+.h .h-more-link p { max-width: 33ch; margin: 10px 0 0; color: var(--text); font-size: 16px; line-height: 1.5; }
+.h .h-more-cta { margin-top: auto; padding-top: 16px; color: #174b84; font-size: .9375rem; font-weight: 650; }
+.h .h-more-link:hover { background: #f9fbfc; }
+.h .h-more-link:hover .h-more-cta, .h .h-more-link:focus-visible .h-more-cta { text-decoration: underline; text-underline-offset: 4px; }
+.h .h-more { padding-top: 56px; }
+.h .h-more .h-head { margin-bottom: 48px; }
+.h .h-where { background: #edf2f2; }
+.h :is(.h-more, .h-where, .h-steps, .h-guides) { padding-block: clamp(48px, 5vw, 72px); }
+.pro .pro-summary { padding-bottom: clamp(36px, 4vw, 56px); }
+.pro .pagina-lavori .portfolio-apertura { background: #f7f4ee; padding: 28px 0 42px; }
+.pro .pagina-lavori .portfolio-apertura h1 { max-width: 22ch; }
+.pro .pagina-lavori .portfolio-apertura p { max-width: 58ch; }
+.pro .pagina-lavori .portfolio-lavori { padding-top: 40px; }
+/* Pagina servizi: introduzione e tre percorsi leggibili fin dall'inizio. */
+.pro .servizi-illustrati .sv-apertura { padding: 28px 0 46px; background: #f7f4ee; }
+.pro .servizi-illustrati .sv-intro { align-items: end; margin-top: 30px; }
+.pro .servizi-illustrati .sv-intro-label { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #153252; font-size: .9375rem; font-weight: 650; letter-spacing: .035em; text-transform: uppercase; }
+.pro .servizi-illustrati .sv-intro-label::before { content: ""; width: 27px; height: 2px; flex: 0 0 27px; background: #e75a40; }
+.pro .servizi-illustrati .sv-intro h1 { max-width: 17ch; }
+.pro .servizi-illustrati .sv-intro > p { max-width: 46ch; font-size: 1.125rem; line-height: 1.6; }
+.pro .servizi-illustrati .sv-salti { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
+.pro .servizi-illustrati .sv-scelta { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px 48px 20px 22px; background: #fff; border: 1px solid #dce3e7; border-top: 3px solid #e8ad99; border-radius: 12px; color: var(--ink); text-decoration: none; transition: border-color .18s, box-shadow .18s; }
+.pro .servizi-illustrati .sv-scelta::after { content: "↓"; position: absolute; top: 20px; right: 18px; color: #174b84; font-size: 1.15rem; line-height: 1.3; }
+.pro .servizi-illustrati .sv-scelta strong { font-size: 1.15rem; line-height: 1.3; }
+.pro .servizi-illustrati .sv-scelta span { color: #4a5e72; font-size: .9375rem; line-height: 1.45; }
+.pro .servizi-illustrati .sv-scelta:hover { border-color: #9aafbd; box-shadow: 0 5px 16px rgb(13 34 66 / .08); }
+.pro .servizi-illustrati .sv-ascensori { border-top: 0; }
+.pro main :is(.work-card, .process-card) .card-label { color: #174b84 !important; font-size: .9375rem !important; font-weight: 650 !important; letter-spacing: .035em !important; text-transform: uppercase; }
+.pro main .work-card-dark .card-label, .pro main .process-card:nth-child(2) .card-label { color: #ffbd9f !important; }
+/* Pagine interne: la stessa scala delle schede della home per categorie e titoli. */
+.pro main:not(.h) :is(.eyebrow, .ef-kicker, .card-label, .pro-summary-label) {
+  font-size: .9375rem !important;
+  font-weight: 650 !important;
+  letter-spacing: .035em !important;
+  line-height: 1.4 !important;
+  text-transform: uppercase;
+}
+.pro main:not(.h) h3 {
+  font-size: clamp(1.375rem, 1.9vw, 1.5rem) !important;
+  line-height: 1.2 !important;
+}
+
+/* Come lavoriamo: respiro tra etichette e titoli, sezioni più raccolte. */
+.steps-page.pro .method-opening { padding-bottom: 24px; }
+.steps-page.pro main:not(.h) > .reading-section.process-section { padding-top: 24px !important; padding-bottom: 68px !important; }
+.steps-page.pro main:not(.h) > .reading-section.preparation-section { padding-block: 68px !important; }
+.steps-page.pro .method-opening .eyebrow + h1 { margin-top: 20px; }
+.steps-page.pro .method-urgent .method-urgent-title { margin: 0 0 12px; color: #ffbd9f; font-size: 24px; font-weight: 650; letter-spacing: .01em; line-height: 1.2; text-transform: uppercase; }
+.steps-page.pro .method-urgent strong { margin: 0 0 10px; font-size: 18px; line-height: 1.35; }
+.steps-page.pro .preparation-section .eyebrow + h2 { margin-top: 20px; }
+.steps-page.pro .process-card { padding: 24px 28px; }
+.steps-page.pro .process-number { font-size: 44px; }
+.steps-page.pro main:not(.h) .process-card .process-phase { margin: 0 0 12px; color: #174b84; font-size: 24px !important; line-height: 1.2 !important; text-transform: uppercase; letter-spacing: .01em; }
+.steps-page.pro .process-card .process-caption { margin: 0 0 10px; color: var(--ink); font-size: 18px; font-weight: 650; line-height: 1.35; }
+.steps-page.pro main:not(.h) .process-card:nth-child(2) .process-phase { color: #ffbd9f; }
+.steps-page.pro .process-card:nth-child(2) .process-caption { color: #fff; }
+.steps-page.pro .process-card p:not(.process-caption) { margin-bottom: 10px; }
+.steps-page.pro .process-card .text-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0; }
+.steps-page.pro main:not(.h) > .reading-section.preparation-section h2:not(.sc-brands h2) { font-size: clamp(1.9rem, 3vw, 2.4rem) !important; }
+@media (max-width: 720px) {
+  .h .h-more-link { min-height: 0; padding: 20px; }
+  .h .h-more { padding-top: 44px; }
+  .h .h-more .h-head { margin-bottom: 36px; }
+  .pro .pagina-lavori .portfolio-apertura { padding: 22px 0 32px; }
+  .pro .pagina-lavori .portfolio-lavori { padding-top: 30px; }
+  .h .h-needs { padding-top: 44px; }
+  .h .h-needs .h-head { margin-bottom: 28px; }
+  .h .h-needs .h-need-photo { height: 150px; }
+  .pro .servizi-illustrati .sv-apertura { padding: 22px 0 34px; }
+  .pro .servizi-illustrati .sv-intro { margin-top: 24px; gap: 18px; }
+  .pro .servizi-illustrati .sv-intro > p { font-size: 1.0625rem; }
+  .pro .servizi-illustrati .sv-salti { grid-template-columns: 1fr; gap: 10px; margin-top: 26px; }
+  .pro .servizi-illustrati .sv-scelta { padding: 16px 48px 16px 18px; gap: 4px; }
+  .steps-page.pro .method-opening { padding-bottom: 24px; }
+  .steps-page.pro main:not(.h) > .reading-section.process-section { padding-top: 24px !important; padding-bottom: 44px !important; }
+  .steps-page.pro main:not(.h) > .reading-section.preparation-section { padding-block: 44px !important; }
+  .steps-page.pro .process-card { padding: 22px; }
+  .steps-page.pro .process-number { font-size: 38px; }
+  .steps-page.pro .method-urgent .method-urgent-title { font-size: 22px; }
+  .steps-page.pro main:not(.h) .process-card .process-phase { font-size: 22px !important; }
+}
+@media (max-width: 720px) {
+  .h-proof-grid { grid-template-columns: 1fr; }
+  .h-proof-item, .h-proof-item:first-child { padding: 16px 0; border-left: 0; }
+  .h-proof-item + .h-proof-item { border-top: 1px solid #dedfdf; }
+  .h-proof-item > strong { width: 110px; font-size: clamp(1rem, 5vw, 1.25rem); }
+  .h-proof-item:first-child > strong { font-size: 1.55rem; }
+}

@@ -1,0 +1,15 @@
+<svg class="h-plan" viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pianta: l’ascensore sta tra le due rampe della scala"><g stroke-linecap="butt" fill="none">
+<rect x="14" y="44" width="132" height="146" fill="#fff"/>
+<path d="M21 72H60M100 72H139M21 80H60M100 80H139M21 88H60M100 88H139M21 96H60M100 96H139M21 104H60M100 104H139M21 112H60M100 112H139M21 120H60M100 120H139M21 128H60M100 128H139M21 136H60M100 136H139M21 144H60M100 144H139M21 152H60M100 152H139" stroke="#7f8ca0" stroke-width="1.1"/>
+<path d="M60 69V155M100 69V155" stroke="#0d2242" stroke-width="1.6"/>
+<path d="M40.5 158V61.5H119.5V148" stroke="#3d5472" stroke-width="1.1" fill="none" stroke-linejoin="miter"/>
+<path d="M116.0 142L119.5 149L123.0 142" stroke="#3d5472" stroke-width="1.1" fill="none"/>
+<circle cx="40.5" cy="158" r="2" fill="#3d5472"/>
+<rect x="14" y="44" width="52" height="7" fill="#0d2242"/><rect x="94" y="44" width="52" height="7" fill="#0d2242"/><rect x="14" y="183" width="132" height="7" fill="#0d2242"/><rect x="14" y="44" width="7" height="116" fill="#0d2242"/><rect x="14" y="178" width="7" height="12" fill="#0d2242"/><rect x="139" y="44" width="7" height="116" fill="#0d2242"/><rect x="139" y="178" width="7" height="12" fill="#0d2242"/>
+<path d="M21 178H39M139 178H121" stroke="#0d2242" stroke-width="1.4"/>
+<path d="M39 178A18 18 0 0 0 21 160M121 178A18 18 0 0 1 139 160" stroke="#7f8ca0" stroke-width="1" fill="none"/>
+<path d="M66 44.7H94M66 47.5H94M66 50.3H94" stroke="#0d2242" stroke-width="1"/>
+<rect x="63" y="92" width="34" height="60" fill="#fff" stroke="#0d2242" stroke-width="1.6"/>
+<rect x="67" y="97" width="26" height="43" fill="#ffe1d8" stroke="#cc4119" stroke-width="1.8"/>
+<rect x="67" y="142.4" width="14" height="2.2" fill="#cc4119"/><rect x="79" y="146" width="14" height="2.2" fill="#cc4119"/>
+</g></svg>

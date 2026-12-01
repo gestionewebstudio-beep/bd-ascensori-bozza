@@ -1,0 +1,16 @@
+<svg viewBox="0 0 440 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Schema di un montascale a poltroncina: la guida segue la rampa, la poltroncina sale con seduta, bracciolo e poggiapiedi" class="sc-schema"><g fill="none" stroke="#1f2c44" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M24 270H84V240H128V210H172V180H216V150H260V120H304V90H416V292H24Z" fill="#e4e9f0" stroke="none"/>
+  <path d="M24 270H84V240H128V210H172V180H216V150H260V120H304V90H416" stroke-linejoin="miter" stroke-linecap="square"/>
+  <path d="M24 292H416" stroke="#9aa5b5" stroke-width="2"/>
+  <path d="M62 270V229M150 210V169M238 150V109M340 90V55" stroke="#3d5472" stroke-width="3"/>
+  <path d="M62 229L318 54.5H352" stroke="#3d5472" stroke-width="7"/>
+  <path d="M250 76L298 43" stroke="#d8431b" stroke-width="2.5"/><path d="M285 42.5L298 43L293 55" stroke="#d8431b" stroke-width="2.5"/>
+  <rect x="166" y="126" width="40" height="34" rx="7" fill="#fff"/>
+  <path d="M176 143H196" stroke="#9aa5b5" stroke-width="2"/>
+  <path d="M185 126V88" stroke-width="9" stroke="#1f2c44" stroke-linecap="butt"/>
+  <path d="M206 136H226V125"/>
+  <path d="M212 122H246" stroke="#d8431b" stroke-width="7"/>
+  <rect x="150" y="14" width="16" height="70" rx="8" fill="#d8431b" stroke="none"/>
+  <rect x="156" y="72" width="62" height="16" rx="8" fill="#d8431b" stroke="none"/>
+  <path d="M168 54H204" stroke-width="6"/>
+</g></svg>

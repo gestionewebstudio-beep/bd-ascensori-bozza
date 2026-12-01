@@ -1,0 +1,18 @@
+VARIANTE ASCENSORE — PROVA DEL 6 OTTOBRE 2026
+
+Richiesta: mostrare come apparirebbe l’ascensore più compatto e riconoscibile.
+Prova separata: proposta-ascensore.html, generata da crea-variante-ascensore.cjs usando la homepage e le risorse locali attuali. Stili in ascensore-variante.css; animazione in ascensore-variante.js. Anteprima locale: http://127.0.0.1:4327/proposta-ascensore.html.
+Cabina verticale, porte metalliche con finestre, indicatore del piano, corrimano e pulsantiera interna, luce all’arrivo. Sfondo chiaro senza foto sovrapposta. Prima si chiudono le porte, poi la cabina si muove e si illumina all’arrivo; tre piani selezionabili e pausa dell’avanzamento automatico. Movimento ridotto rispettato.
+Verifiche: script completo compilabile; selezione manuale del primo piano e arrivo coerente; cabina a 58px al piano 1; controllo di larghezza a 320px senza sbordi. Riquadro 290px per 440px a 390px; 265px di larghezza a 320px. Screenshot: ascensore-variante-porte.jpg e ascensore-variante-aperto.jpg. Viewport temporaneo ripristinato.
+La variante non è stata integrata nel generatore principale e non è stata pubblicata. Repository pubblico pulito, commit invariato b4db1909882b09c4694e2f0875dfabeee8dfc5ba. Prima di integrare una variante approvata, trasferire insieme markup, stili e controller aggiornato; poi rigenerare e verificare.
+
+AGGIORNAMENTO DOPO APPROVAZIONE
+Il cliente ha approvato la cabina compatta con il fondo blu trasparente della precedente versione. Integrati markup, controller e stili nel generatore crea-pagine.cjs; home locale rigenerata. Nessun commit, push o pubblicazione eseguito in questa fase.
+Verifica: 11 pagine e 258 collegamenti/risorse validi; 16 percorsi HTTP corretti. A 390px nessuno sbordo orizzontale, una sola cabina, fondo blu con trasparenza approvata e selezione del piano funzionante. Screenshot: ascensore-home-approvata.jpg.
+
+ULTIMA REVISIONE: RITORNO ALLA COMPOSIZIONE ORIGINALE
+Il cliente ha preferito la versione nello screenshot desktop: ripristinati fondo blu, vano scuro, titolo e didascalia originali. Applicate piccole rifiniture alla cabina (indicatore del piano, corrimano, pulsantiera, soglia e finestre delle porte) e riduzione solo mobile: riquadro da 336 a 300px, vano da 350 a 300px. Stili e controller in ascensore-rifinito.css e ascensore-rifinito.js; generatore principale aggiornato.
+Controller conserva chiusura delle porte prima del movimento, illuminazione all’arrivo e preferenza di movimento ridotto. Geometria adattata a desktop e mobile, anche al cambio del breakpoint. Verificati arrivo al piano 1 a 90px su mobile e 108px su desktop; a 320px nessuno sbordo e pulsanti almeno 44x44px. Verifica di 11 pagine, 258 collegamenti/risorse e 16 percorsi HTTP superata. Screenshot mobile: ascensore-rifinito-mobile.jpg. Solo aggiornamento locale; nessuna pubblicazione.
+
+PROPORZIONI VERTICALI DELLA CABINA
+Su richiesta del cliente, cabina più stretta e alta: 116x172px desktop e 104x150px mobile. Riquadro mobile sempre largo 300px e vano sempre alto 300px. Corsa ridotta rispettivamente a 82 e 66px per piano per mantenere la cabina dentro il vano; pulsantiera, corrimano e finestre delle porte adattati. Verificati arrivo al piano 1 mobile, larghezza senza sbordi e proporzioni desktop. Verifiche delle 11 pagine e dei 16 percorsi HTTP superate. Screenshot: ascensore-cabina-verticale-mobile.jpg. Nessuna pubblicazione eseguita.

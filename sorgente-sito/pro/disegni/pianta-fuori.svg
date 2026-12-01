@@ -1,0 +1,16 @@
+<svg class="h-plan" viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pianta: l’ascensore sta in un vano esterno, lungo la facciata"><g stroke-linecap="butt" fill="none">
+<rect x="14" y="44" width="132" height="146" fill="#fff"/>
+<path d="M21 72H76M84 72H139M21 80H76M84 80H139M21 88H76M84 88H139M21 96H76M84 96H139M21 104H76M84 104H139M21 112H76M84 112H139M21 120H76M84 120H139M21 128H76M84 128H139M21 136H76M84 136H139M21 144H76M84 144H139M21 152H76M84 152H139" stroke="#7f8ca0" stroke-width="1.1"/>
+<path d="M76 69V155M84 69V155" stroke="#0d2242" stroke-width="1.6"/>
+<path d="M76 69H84M76 155H84" stroke="#0d2242" stroke-width="1.6"/>
+<path d="M48.5 158V61.5H111.5V148" stroke="#3d5472" stroke-width="1.1" fill="none" stroke-linejoin="miter"/>
+<path d="M108.0 142L111.5 149L115.0 142" stroke="#3d5472" stroke-width="1.1" fill="none"/>
+<circle cx="48.5" cy="158" r="2" fill="#3d5472"/>
+<rect x="14" y="44" width="48" height="7" fill="#0d2242"/><rect x="98" y="44" width="48" height="7" fill="#0d2242"/><rect x="14" y="183" width="132" height="7" fill="#0d2242"/><rect x="14" y="44" width="7" height="116" fill="#0d2242"/><rect x="14" y="178" width="7" height="12" fill="#0d2242"/><rect x="139" y="44" width="7" height="116" fill="#0d2242"/><rect x="139" y="178" width="7" height="12" fill="#0d2242"/>
+<path d="M21 178H39M139 178H121" stroke="#0d2242" stroke-width="1.4"/>
+<path d="M39 178A18 18 0 0 0 21 160M121 178A18 18 0 0 1 139 160" stroke="#7f8ca0" stroke-width="1" fill="none"/>
+<path d="M59 44V9H101V44" stroke="#0d2242" stroke-width="3" fill="#fff" stroke-linejoin="miter"/>
+<rect x="65" y="14" width="30" height="24" fill="#ffe1d8" stroke="#cc4119" stroke-width="1.8"/>
+<rect x="66" y="41" width="15" height="2.2" fill="#cc4119"/><rect x="79" y="44.6" width="15" height="2.2" fill="#cc4119"/>
+<path d="M62 51H98" stroke="#0d2242" stroke-width="1"/>
+</g></svg>

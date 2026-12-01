@@ -1,0 +1,181 @@
+body { font-family: "DM Sans", system-ui, sans-serif; }
+.nav, .nav-service-group a, .footer strong { font-weight: 550; }
+.inner-page :is(h1,h2), .home-percorsi :is(.section h2,.guide-home h2) { font-weight: 500; letter-spacing: -.044em; }
+.vetrina-bd { display: grid; grid-template-columns: 1.12fr 1fr; grid-template-areas: "intro cabina" "schemi schemi"; }
+.intro-bd { grid-area: intro; background: #102a4d; color: #fff; display: flex; align-items: center; }
+.intro-bd .wrap { margin: 0; width: 100%; padding: 48px clamp(24px,4vw,72px) 48px max(40px,calc((100vw - 1200px) / 2)); }
+.intro-bd h1 { margin: 0; font-weight: 500; font-size: clamp(2.75rem,5.1vw,4.8rem); line-height: 1.03; letter-spacing: -.055em; }
+.intro-bd h1 span { color: #ffa58a; }
+.intro-bd p { margin: 24px 0 28px; max-width: 39ch; font-size: clamp(1.0625rem,1.33vw,1.25rem); color: #e4ecf3; line-height: 1.55; }
+.azioni-percorsi,.link-dopo-foto { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; }
+.azioni-percorsi .btn { min-height: 46px; font-weight: 550; padding: 12px 18px; border-radius: 5px; }
+.link-guasto { display: inline-flex; align-items: center; min-height: 44px; color: white; text-underline-offset: 4px; text-decoration: underline; }
+.vetrina-bd > .hero-picture { grid-area: cabina; min-height: 0; margin: 0; height: auto; padding: 24px 0; }
+.vetrina-bd .lift-demo { margin: 0; }
+.schemi-bd { grid-area: schemi; padding: clamp(40px,5vw,80px) 0; background: white; scroll-margin-top: 96px; }
+.schemi-testa { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: clamp(24px,2.5vw,38px); }
+.schemi-testa h2 { margin: 0; color: #152c44; font-size: clamp(1.8rem,3.25vw,3.15rem); line-height: 1.12; font-weight: 500; letter-spacing: -.05em; }
+.schemi-testa a, .scheda-link a { color: #154b79; font-weight: 550; font-size: 1rem; line-height: 1.45; text-decoration: underline; text-underline-offset: .26em; text-decoration-thickness: 1px; }
+.schemi-testa a { white-space: nowrap; }
+.scelta-intervento { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(16px,2vw,28px); }
+.scheda-intervento { min-width: 0; display: flex; flex-direction: column; position: relative; }
+.scheda-testo h3 a { text-decoration: underline; text-decoration-color: #a4b5bf; text-underline-offset: .21em; text-decoration-thickness: 1px; }
+.scheda-testo h3 a::after { content: ""; position: absolute; inset: 0; }
+.scheda-link a { position: relative; }
+.catalogo-completo { display: inline-flex; align-items: center; min-height: 44px; margin-top: 22px; color: #164971; text-decoration: underline; text-underline-offset: .24em; }
+.tavola { background: #f3f1eb; display: grid; place-items: center; aspect-ratio: 1.83; overflow: hidden; }
+.schema-sezione { display: block; width: 76%; height: 89%; fill: none; stroke-linecap: square; stroke-linejoin: miter; }
+.sezione-edificio,.cabina-schema { stroke: #576371; stroke-width: 1.25; }
+.sezione-edificio .gradini { stroke: #8b9294; stroke-width: .8; }
+.vano-base { fill: #e9e7df; }
+.cabina-schema { fill: #f3f1eb; }
+.vano-nuovo { stroke: #ab4127; fill: #f5c4aa; stroke-width: 1.6; }
+.guide-nuove { stroke: #a74126; stroke-width: 1.45; }
+.fermate { stroke: #a74126; stroke-width: 3; }
+.ispezione,.cabina-rinnovata { stroke: #a83f24; stroke-width: 1.7; }
+.ispezione rect,.cabina-rinnovata .cabina-schema rect,.cabina-rinnovata .anta { fill: #db794f; stroke: #a83f24; }
+.ispezione circle,.cabina-rinnovata circle { fill: #f3f1eb; }
+.scheda-testo { flex: 1; display: flex; flex-direction: column; }
+.scheda-testo h3 { margin: 22px 0 8px; font-size: clamp(1.4rem,2.05vw,1.95rem); font-weight: 500; line-height: 1.17; letter-spacing: -.04em; color: #142e47; }
+.scheda-testo p { margin: 0 0 10px; max-width: 39ch; font-size: 1.0625rem; line-height: 1.55; color: #3e4d59; }
+.scheda-link { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: auto; }
+.scheda-link a { display: inline-flex; align-items: center; min-height: 44px; }
+.schemi-bd a:hover { color: #a83f24; }
+.lavori-home { background: #f7f8f7; }
+.lavori-home .section-head h2 { margin: 0; max-width: none; }
+.lavori-in-foto { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.lavori-in-foto figure { margin: 0; }
+.lavori-in-foto img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.lavori-in-foto figcaption { font-size: 1rem; line-height: 1.5; margin: 10px 0 0; }
+.lavori-home .text-link { margin-top: 18px; }
+@media(max-width:760px) {
+  .vetrina-bd { grid-template-columns: minmax(0,1fr); grid-template-areas: "intro" "schemi" "cabina"; }
+  .topline { display: none; }
+  .header-inner { min-height: 64px; }
+  .nav { top: 64px; }
+  .logo { width: min(43vw,180px); }
+  .intro-bd .wrap { width: calc(100% - 40px); margin: auto; padding: 21px 0; }
+  .intro-bd h1 { font-size: clamp(2.4rem,9.2vw,3.8rem); }
+  .intro-bd p { font-size: 1.0625rem; margin: 10px 0 12px; line-height: 1.45; max-width: 45ch; }
+  .azioni-percorsi { gap: 0 14px; }
+  .azioni-percorsi .btn { padding: 9px 12px; min-height: 44px; }
+  .schemi-bd { padding: 26px 0; scroll-margin-top: 65px; }
+  .schemi-testa { align-items: baseline; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 14px; }
+  .schemi-testa h2 { font-size: clamp(1.6rem,5.6vw,2.2rem); }
+  .schemi-testa a { min-height: 44px; display: inline-flex; align-items: center; }
+  .scelta-intervento { grid-template-columns: 1fr; gap: 0; }
+  .scheda-intervento { display: grid; grid-template-columns: clamp(100px,30vw,178px) minmax(0,1fr); align-items: center; gap: clamp(12px,3.6vw,24px); padding: 10px 0; border-top: 1px solid #d9deda; }
+  .tavola { aspect-ratio: 1; }
+  .schema-sezione { width: 100%; height: 95%; }
+  .scheda-testo h3 { margin: 0 0 4px; font-size: clamp(1.185rem,4.7vw,1.55rem); }
+  .scheda-testo p { margin: 0; font-size: 1rem; line-height: 1.4; }
+  .scheda-link { gap: 0 12px; }
+  .catalogo-completo { margin-top: 5px; }
+  .lavori-in-foto { grid-template-columns: 1fr; }
+  .home-percorsi .contact-floating { width: auto; }
+  .home-percorsi .contact-toggle { min-height: 44px; width: auto; padding: 9px 13px; flex-direction: row; gap: 6px; border-radius: 24px; }
+  .home-percorsi .contact-toggle-icon { width: 19px; height: 19px; }
+}
+@media (max-width:370px) { .scheda-intervento { grid-template-columns: 90px minmax(0,1fr); } }
+
+.guide-home { background: #f5f3ee; padding: clamp(40px,6vw,76px) 0; }
+.guide-home h2 { margin: 12px 0 24px; font-size: clamp(2rem,4vw,3rem); line-height: 1.12; letter-spacing: -.035em; }
+.indice-guide { border-top: 1px solid #c8cdd0; }
+.indice-guide a { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px 2px; border-bottom: 1px solid #c8cdd0; color: var(--navy); font-weight: 650; font-size: 1.1rem; line-height: 1.4; }
+.indice-guide a::after { content: '›'; font-size: 1.5rem; color: #ac4127; }
+.testo-guida { border-top: 1px solid var(--line); background: #f8f7f4; padding: 8px 0 64px; }
+.testo-guida section { max-width: 68ch; padding: 28px 0; border-bottom: 1px solid #d8dcd9; }
+.testo-guida h2 { font-size: clamp(1.4rem,3vw,1.85rem); line-height: 1.25; margin: 0; }
+.testo-guida p { color: #394a59; margin: 10px 0 0; line-height: 1.65; font-size: 1.0625rem; }
+.guida-collegata { padding: 30px 0; background: #f5f3ee; }
+.guida-collegata span { display: block; margin-bottom: 6px; color: #5f483e; }
+.guida-collegata a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.nav-service-groups, .service-catalog { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.menu-button i { font-style: normal; }
+.menu-button .chiudi-menu, .menu-button[aria-expanded="true"] .apri-menu { display: none; }
+.menu-button[aria-expanded="true"] .chiudi-menu { display: inline; }
+.site-header:has(.nav.is-open) ~ .contact-floating, .site-header:has(.nav.is-open) ~ .scroll-top { visibility: hidden; }
+@media(max-width:960px) {
+  .nav-service-groups { grid-template-columns: 1fr; gap: 14px; }
+  .nav-service-panel { background: #f6f5f1; border-radius: 0 0 12px 12px; padding: 6px 16px 12px; }
+  .nav-service-panel .nav-overview { font-size: 1rem; color: var(--blue); }
+  .nav-service-group { border-top: 1px solid #cbd2d6; padding-top: 12px; }
+  .nav-service-group strong { color: #86503b; font-size: .9375rem; line-height: 1.5; margin-bottom: 1px; }
+  .nav-service-group a { color: var(--navy); padding: 8px 0; font-size: 1.0625rem; font-weight: 600; }
+  .nav-service-group li + li { border-top: 1px solid #e3e4df; }
+  .nav-service-group a[aria-current="page"] { color: #a73620; }
+  .nav.is-open { max-height: calc(100dvh - 108px); }
+}
+@media(max-width:760px) { .service-catalog { grid-template-columns: 1fr; } }
+
+.posizioni-vano { padding: clamp(38px,5vw,72px) 0; border-top: 1px solid #dfe6e5; scroll-margin-top: 90px; }
+.posizioni-vano h2 { color: #152e45; font-size: clamp(1.9rem,3.4vw,3.1rem); font-weight: 500; line-height: 1.12; margin: 0; }
+.introduzione-vano { max-width: 63ch; margin: 12px 0 26px; color: #405460; font-size: 1.125rem; line-height: 1.55; }
+.coppia-profili { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(18px,2.6vw,38px); }
+.coppia-profili figure { margin: 0; }
+.fondo-profilo { background: #eef2f0; display: grid; place-items: center; aspect-ratio: 2.15; }
+.profilo-moderno { display: block; width: 85%; height: 87%; fill: none; stroke: #4d5c63; stroke-width: 1.05; stroke-linejoin: miter; }
+.profilo-moderno .volume { fill: #fafbf8; }
+.profilo-moderno .vetrata { fill: #dce6e7; stroke: #73868e; stroke-width: .8; }
+.profilo-moderno .infissi,.profilo-moderno .scale,.profilo-moderno .parapetto { stroke: #708088; stroke-width: .9; }
+.profilo-moderno .solaio { fill: #a3adb0; stroke: #4a5b64; }
+.profilo-moderno .suolo { stroke: #879497; }
+.profilo-moderno .impianto,.profilo-moderno .passerella { stroke: #09636b; stroke-width: 1.45; }
+.profilo-moderno .vetro-impianto { fill: #a6d5d2; }
+.profilo-moderno .passerella,.profilo-moderno .cabina-impianto { fill: #17787c; }
+.profilo-moderno .porte { stroke: white; stroke-width: 1; }
+.coppia-profili h3 { margin: 17px 0 5px; font-weight: 450; font-size: clamp(1.5rem,2.25vw,2rem); line-height: 1.25; letter-spacing: -.025em; }
+.coppia-profili figcaption p { margin: 0; max-width: 45ch; line-height: 1.55; font-size: 1.0625rem; color: #405460; }
+@media(max-width:660px) {
+  .posizioni-vano { scroll-margin-top: 0; padding: 26px 0 34px; }
+  .coppia-profili { grid-template-columns: 1fr; gap: 20px; }
+  .fondo-profilo { aspect-ratio: 2.5; }
+  .introduzione-vano { font-size: 1.0625rem; margin: 8px 0 18px; }
+  .coppia-profili h3 { margin-top: 10px; }
+}
+
+.apertura-rinnovo { padding: clamp(24px,4vw,52px) 0 clamp(36px,5vw,68px); }
+.apertura-rinnovo .breadcrumb { color: #536477; }
+.apertura-rinnovo .breadcrumb [aria-current] { color: #243f50; }
+.griglia-rinnovo, .lavoro-facciata { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px,6vw,88px); align-items: center; }
+.griglia-rinnovo h1 { max-width: 15ch; margin: 0; color: #152e45; font-size: clamp(2.5rem,4.5vw,4.25rem); line-height: 1.06; }
+.griglia-rinnovo p, .prepara-intervento p, .lavoro-facciata p { font-size: 1.125rem; line-height: 1.58; color: #405460; margin: 16px 0 24px; max-width: 56ch; }
+.tavola-cabina, .lavoro-facciata figure { margin: 0; }
+.tavola-cabina { background: #eaf0ee; }
+.disegno-cabina { display: block; width: 100%; height: auto; max-height: 355px; }
+.tavola-cabina figcaption, .lavoro-facciata figcaption { padding: 12px 16px; font-size: 1rem; line-height: 1.45; color: #3f565b; }
+.tavola-cabina figcaption { border-top: 1px solid #d1dedb; }
+.componenti-rinnovo { background: #f6f5f1; padding: clamp(32px,5vw,72px) 0; }
+.componenti-rinnovo h2, .prepara-intervento h2, .lavoro-facciata h2 { margin: 0; font-size: clamp(1.8rem,3.1vw,2.85rem); line-height: 1.14; }
+.elenco-componenti { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(20px,3vw,42px); margin-top: 28px; }
+.elenco-componenti article { border-top: 2px solid #89aaaa; padding-top: 18px; }
+.elenco-componenti h3 { font-size: clamp(1.3rem,2vw,1.65rem); font-weight: 550; line-height: 1.2; margin: 0; }
+.elenco-componenti p { color: #394d57; line-height: 1.6; font-size: 1.0625rem; margin: 10px 0; }
+.elenco-componenti a, .letture-collegate a, .seconda-azione, .scelte-servizio a { color: #154b70; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; font-weight: 550; }
+.prepara-intervento { padding: clamp(36px,5vw,74px) 0; }
+.prepara-intervento .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(20px,6vw,90px); }
+.prepara-intervento p { margin-top: 0; }
+.lavoro-facciata { padding: 10px 0 clamp(48px,6vw,84px); align-items: start; }
+.lavoro-facciata figure { background: #f2f4f2; }
+.lavoro-facciata img { display: block; width: 100%; height: auto; }
+.lavoro-facciata .text-link { display: block; width: fit-content; }
+.letture-collegate, .azioni-guida { display: flex; flex-wrap: wrap; gap: 8px 30px; }
+.letture-collegate { border-top: 1px solid #cedad8; padding: 10px 0 22px; }
+.letture-collegate a, .seconda-azione { display: inline-flex; align-items: center; min-height: 44px; }
+.azioni-guida { margin-top: 22px; align-items: center; }
+.azioni-guida .text-link { margin: 0; }
+.scelte-servizio { display: grid; border-top: 1px solid #b9c7cb; align-self: center; }
+.scelte-servizio a { display: block; padding: 18px 0; border-bottom: 1px solid #b9c7cb; font-size: 1.125rem; }
+.work-card[id], .elenco-componenti article, #due-posizioni { scroll-margin-top: 110px; }
+.nav-letture { border-top: 1px solid #d2dbdc; padding-top: 10px; display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 14px; }
+.nav-letture strong { flex-basis: 100%; }
+.nav .nav-letture a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:760px) {
+  .griglia-rinnovo, .lavoro-facciata, .prepara-intervento .wrap, .elenco-componenti { grid-template-columns: minmax(0,1fr); }
+  .griglia-rinnovo p, .prepara-intervento p, .lavoro-facciata p { font-size: 1.0625rem; }
+  .griglia-rinnovo { gap: 22px; }
+  .disegno-cabina { max-height: 227px; }
+  .elenco-componenti { margin-top: 20px; }
+  .work-card[id], .elenco-componenti article, #due-posizioni { scroll-margin-top: 82px; }
+  .nav-letture { display: grid; gap: 0; }
+}

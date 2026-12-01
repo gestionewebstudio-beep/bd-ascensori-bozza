@@ -1,0 +1,43 @@
+/* Estensione dei componenti esistenti: fotografie dei lavori e fasi. */
+.installation-phases,.home-project-teaser{background:#edf2f5}
+.phase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:32px 0 0}
+.phase-grid li{padding:28px;background:white;border:1px solid #d8e0e7;border-radius:20px}
+.phase-index{color:#a85136;font-size:30px;font-weight:700}.phase-grid h3{font-size:23px}.phase-grid p{margin-bottom:0}
+.brand-list{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.brand-list li{padding:14px 20px;background:#edf2f5;border:1px solid #d8e0e7;border-radius:10px;color:#173e63;font-size:18px;font-weight:700}
+.project-summary{background:var(--navy);color:white;padding:34px;border-radius:22px}.project-summary>span{color:#ffbd9f;font-size:16px}.project-summary p{color:#e0e8f1}.project-summary .text-link{color:white}
+.service-work .work-card:only-child{grid-column:1/-1}
+.header-inner{position:relative}
+.nav-services summary{display:flex;align-items:center;gap:.55em;min-height:44px;cursor:pointer;list-style:none}
+.nav-services summary::-webkit-details-marker{display:none}
+.nav-services summary::after{content:"";width:.43em;height:.43em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-top:-.25em}
+.nav-services[open] summary::after{transform:rotate(225deg);margin-top:.25em}
+.nav-services[open] summary,.in-services{color:#a73620}
+.nav-service-panel{position:absolute;right:0;top:calc(100% - 4px);width:min(780px,100%);padding:18px 24px 22px;border:1px solid var(--line);border-top:3px solid var(--blue);background:white;box-shadow:0 14px 30px #102a4d20;border-radius:0 0 12px 12px;max-height:calc(100dvh - 125px);overflow:auto}
+.nav-service-panel .nav-overview{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.nav-service-groups,.service-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.nav-service-group{border-top:1px solid var(--line);padding-top:14px}
+.nav-service-group strong{display:block;color:var(--navy);margin-bottom:6px}
+.nav-service-group ul,.catalog-group ul{list-style:none;margin:0;padding:0}
+.nav-service-group a{display:flex;align-items:center;min-height:44px;padding:6px 2px;font-weight:400;line-height:1.35}
+.nav-service-group a:hover,.catalog-group a:hover h3{color:#a73620;text-decoration:underline}
+.catalog-heading{padding-bottom:28px}.catalog-heading .opening-intro{max-width:64ch;margin-bottom:0}
+.service-catalog,.works-photos{padding:8px 0 64px}
+.catalog-group,.works-photos section{border-top:3px solid var(--blue);padding-top:18px}
+.catalog-group h2,.works-photos h2{font-size:24px;line-height:1.2;margin:0 0 12px}
+.catalog-group li+li{border-top:1px solid var(--line)}
+.catalog-group a{display:block;padding:16px 0}.catalog-group h3{font-size:18px;color:var(--blue);margin:0 0 5px}.catalog-group p,.works-photos figcaption{color:var(--muted);line-height:1.55;margin:0}
+.works-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.works-photos figure{margin:20px 0 14px}.works-photos img{width:100%;height:clamp(220px,32vw,430px);object-fit:cover;border-radius:12px}.works-photos figcaption{margin-top:8px}
+.work-reference{padding:20px 0 30px}
+@media(max-width:960px){
+ .site-header:has(.nav.is-open){z-index:20}
+ .header-inner{position:static}
+ .nav.is-open{max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
+ .nav-services summary{min-height:48px;justify-content:space-between;border-bottom:1px solid var(--line);padding-right:5px}
+ .nav-service-panel{position:static;width:100%;max-height:none;overflow:visible;box-shadow:none;border:0;background:#f4f6f8;padding:6px 16px 14px}
+ .nav-service-groups{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:760px){.service-catalog,.works-photos{grid-template-columns:1fr;gap:28px}.works-photos img{height:auto}}
+@media(max-width:1000px){.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.phase-grid{grid-template-columns:minmax(0,1fr);gap:20px}.phase-grid li,.project-summary{padding:24px}.brand-list{gap:10px}.brand-list li{font-size:16px;padding:12px 16px}}

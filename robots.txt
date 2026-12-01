@@ -1,0 +1,3 @@
+# Bozza: non indicizzare. Impostare PUBBLICO = true in pro/genera-sito.cjs alla pubblicazione.
+User-agent: *
+Disallow: /

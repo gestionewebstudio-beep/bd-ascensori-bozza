@@ -1,0 +1,115 @@
+.servizi-illustrati {
+  --sv-ink: #102e47;
+  --sv-muted: #435867;
+  --sv-line: #cddbdc;
+  --sv-space: clamp(38px, 5vw, 72px);
+}
+.servizi-illustrati ul { list-style: none; margin: 0; padding: 0; }
+.servizi-illustrati :is(h1,h2,h3,p) { margin: 0; }
+.servizi-illustrati p { color: var(--sv-muted); }
+.sv-apertura { padding-block: 26px 35px; }
+.sv-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  align-items: end;
+  gap: clamp(28px, 6vw, 88px);
+  margin-top: 24px;
+}
+.sv-intro h1 { max-width: 17ch; text-wrap: balance; }
+.sv-intro p { max-width: 40ch; padding-bottom: 3px; }
+.sv-ascensori { padding-top: 18px; border-top: 1px solid var(--sv-line); }
+#sv-ascensori { scroll-margin-top: 100px; }
+.servizi-illustrati .sv-interventi {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 32px clamp(18px, 1.8vw, 26px);
+  margin-top: 22px;
+}
+.sv-destinazione { display: block; color: var(--sv-ink); text-decoration: none; }
+.sv-destinazione:focus-visible { outline: 3px solid #36768d; outline-offset: 4px; }
+.sv-tavola-intervento {
+  --sv-evidenza: #8de3d4;
+  display: grid; place-items: center; width: 100%; height: clamp(166px, 13.8vw, 198px);
+  background: #16364a;
+}
+.sv-tavola-intervento[data-intervento="guasti-riparazioni"] { --sv-evidenza: #ffc184; }
+.sv-tavola-intervento svg { width: 100%; height: 100%; }
+.sv-tavola-intervento .sv-contesto { stroke: #a3b8c1; stroke-width: 1.15; }
+.sv-tavola-intervento .sv-struttura { fill: #21475a; stroke: #c1d4dc; stroke-width: 1.3; }
+.sv-tavola-intervento .sv-tratto { stroke: #b5c9d1; stroke-width: 1.1; }
+.sv-tavola-intervento .sv-accento { color: var(--sv-evidenza); stroke: currentColor; stroke-width: 1.8; }
+.sv-tavola-intervento .sv-riempimento { fill: var(--sv-evidenza); stroke: var(--sv-evidenza); }
+.sv-tavola-intervento .sv-scuro { stroke: #16364a; stroke-width: 1.8; }
+.sv-tavola-intervento .sv-metallo { fill: #527180; stroke: #c2d0d6; stroke-width: 1.2; }
+.sv-tavola-intervento .sv-ombra { fill: #0c2330; stroke: #70909f; }
+.sv-tavola-intervento .sv-confronto-label { fill: #e1edef; font: 500 14px/1 sans-serif; }
+.sv-destinazione h3 { margin-top: 14px; font-size: clamp(22px, 1.7vw, 26px); font-weight: 550; line-height: 1.2; }
+.sv-destinazione p, .sv-scheda-testo p { margin-top: 6px; font-size: 17px; line-height: 1.45; }
+.sv-scheda-testo h3 a::before {
+  content: ''; display: block; width: 8px; height: 8px;
+  border: solid #37616e; border-width: 1.5px 1.5px 0 0;
+  transform: rotate(45deg);
+}
+.sv-destinazione:hover h3, .sv-impianto:hover h3 a { color: #0f626b; }
+.sv-destinazione:hover h3, .sv-destinazione:focus-visible h3 { text-decoration: underline; text-underline-offset: .18em; }
+.servizi-illustrati .sv-posizioni { display: flex; flex-wrap: wrap; gap: 0 16px; margin-top: 6px; }
+.sv-posizioni a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 560; color: #1a5766; }
+.sv-posizioni a:hover { text-decoration: underline; }
+.sv-sollevamento { padding-block: var(--sv-space); }
+.servizi-illustrati .sv-griglia { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: clamp(18px,2.2vw,32px); margin-top: 26px; }
+.sv-impianto { position: relative; height: 100%; }
+.sv-impianto h3 { font-size: clamp(22px, 1.8vw, 27px); line-height: 1.22; font-weight: 500; }
+.sv-impianto h3 a { display: block; color: var(--sv-ink); }
+.sv-scheda-testo h3 a::before { float: right; margin: .44em 4px 0 10px; }
+.sv-impianto h3 a::after { content: ''; position: absolute; inset: 0; }
+.sv-tavola { display: grid; place-items: center; height: clamp(160px, 14vw, 205px); background: #ecf2f0; }
+.sv-tavola svg { display: block; width: 94%; height: 94%; }
+.sv-sollevamento li:nth-child(2) .sv-tavola { background: #f5f1e9; }
+.sv-sollevamento li:nth-child(3) .sv-tavola { background: #edf2f6; }
+.sv-scheda-testo { padding: 17px 0 0; }
+.sv-impianto:focus-within { outline: 3px solid #36768d; outline-offset: 4px; }
+.sv-impianto h3 a:focus-visible { outline: 0; }
+.sv-accessi { background: #eff3f3; padding-block: var(--sv-space); }
+.sv-accessi .sv-griglia { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.sv-accessi .sv-impianto { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: center; background: #fff; }
+.sv-accessi .sv-tavola { height: 100%; min-height: 154px; background: #e2ebeb; }
+.sv-accessi .sv-scheda-testo { padding: 18px clamp(15px, 1.8vw, 26px); }
+.sv-accessi .sv-scheda-testo h3 a { padding: 0; }
+.sv-accessi h3 a::before { display: none; }
+.sv-contatti { padding-block: var(--sv-space); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.sv-contatti p { margin-top: 12px; }
+.sv-contatti .ef-button { flex-shrink: 0; }
+@media (max-width: 1099px) {
+  .servizi-illustrati .sv-interventi { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .sv-intro { align-items: center; gap: 26px; }
+  .sv-accessi .sv-impianto { grid-template-columns: minmax(0,1fr); grid-template-rows: auto 1fr; align-items: start; }
+  .sv-accessi .sv-tavola { height: 165px; }
+}
+@media (max-width: 700px) {
+  .sv-apertura { padding-block: 18px 23px; }
+  .sv-intro { grid-template-columns: minmax(0,1fr); gap: 13px; margin-top: 17px; }
+  .sv-intro p { padding: 0; }
+  #sv-ascensori { scroll-margin-top: 76px; }
+  .sv-destinazione p, .sv-scheda-testo p { font-size: 16px; }
+  .servizi-illustrati .sv-griglia { grid-template-columns: minmax(0,1fr); gap: 28px; margin-top: 22px; }
+  .sv-impianto, .sv-accessi .sv-impianto { display: grid; grid-template-columns: minmax(88px, 30%) minmax(0,1fr); align-items: start; gap: 14px; }
+  .sv-tavola, .sv-accessi .sv-tavola { width: 100%; height: auto; aspect-ratio: 1.3; min-height: 0; }
+  .sv-tavola svg { width: 100%; height: 100%; }
+  .sv-tavola svg :is(path, rect, circle):not([stroke-width]) { vector-effect: non-scaling-stroke; stroke-width: 1px; }
+  .sv-scheda-testo, .sv-accessi .sv-scheda-testo { display:block; padding:0; }
+  .sv-scheda-testo p { margin-top:6px; }
+  .sv-impianto h3 { font-size: 21px; }
+  .sv-scheda-testo h3 a { padding: 0; }
+  .sv-scheda-testo h3 a::before { display: none; }
+  .sv-accessi .sv-impianto { background: transparent; }
+  .sv-contatti { align-items: flex-start; flex-direction: column; gap: 20px; }
+}
+@media (max-width: 600px) {
+  .servizi-illustrati .sv-interventi { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 16px; }
+  .sv-tavola-intervento { height: clamp(156px, 45vw, 184px); }
+}
+@media (max-width: 380px) {
+  .sv-impianto, .sv-accessi .sv-impianto { column-gap: 12px; }
+}

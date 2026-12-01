@@ -1,0 +1,33 @@
+# B.D. Ascensori S.r.l.
+
+> Impresa di ascensori con sede a Casoria (NA), attiva da oltre 30 anni. Installazione, manutenzione, riparazione e ammodernamento di ascensori a Napoli e in tutta la provincia; anche piattaforme elevatrici, servoscala, montacarichi, automazione cancelli e citofonia.
+
+- Sede: Via Giulio Pastore, 17, 80026 Casoria (NA)
+- Telefono ufficio: 081 7588070 · Cellulari: 338 9017297
+- Email: brasiellodomenico@gmail.com
+- Zona servita: Napoli e tutta la provincia
+- Impianti: ascensori elettrici e oleodinamici di diverse marche, anche installati da altre aziende
+- P. IVA: 08388421219
+
+## Servizi
+- [Installazione ascensori](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/installazione-ascensori/): Installiamo ascensori nuovi in case, condomini e aziende: nel vano scala quando c’è spazio, in facciata quando non c’è. Seguiamo noi progetto, pratiche, opere e montaggio.
+- [Installazione ascensori esterni](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/ascensori-esterni/): Quando la scala interna non lascia posto, l’ascensore si può costruire fuori, lungo la facciata o nel cortile, con le porte sui pianerottoli. Ce ne occupiamo dal sopralluogo fino alla documentazione finale.
+- [Manutenzione ascensori](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/manutenzione-assistenza/): Seguiamo la manutenzione di ascensori elettrici e oleodinamici di marche diverse, per condomini, privati e aziende. Facciamo le visite programmate e ti assistiamo durante le verifiche periodiche.
+- [Riparazione ascensori](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/guasti-riparazioni/): Se l’ascensore è fermo, salta un piano o le porte si riaprono di continuo, chiama lo 081 7588070. Dicci comune, indirizzo e che cosa è successo. Interveniamo anche sugli ascensori installati da altre ditte.
+- [Ammodernamento ascensori](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/ammodernamento-ascensori/): Un ascensore vecchio non va per forza sostituito. Guardiamo l’impianto e ti diciamo che cosa conviene rinnovare: interni della cabina, porte automatiche, quadro di manovra.
+- [Piattaforme elevatrici e miniascensori](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/piattaforme-elevatrici/): Una piattaforma o un miniascensore servono a superare i gradini dell’ingresso o a collegare i piani di casa. Li installiamo e ne curiamo manutenzione e riparazioni.
+- [Servoscala e montascale](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/servoscala-montascale/): Con un servoscala si sale seduti su una poltroncina, o in carrozzina su una pedana, lungo la scala che c’è già. Li installiamo e li manteniamo.
+- [Montacarichi](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/montacarichi/): Per negozi, magazzini e aziende che devono spostare merci e carrelli tra i piani installiamo montacarichi e ne seguiamo manutenzione e riparazioni.
+- [Automazione cancelli e accessi](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/automatismi/): Installiamo e ripariamo motori e comandi per cancelli, porte da garage, serrande e barriere, su automazioni di diverse marche (FAAC, CAME, BFT, NICE e altre).
+- [Citofoni e videocitofoni](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/servizi/citofoni-videocitofoni/): Installiamo, ripariamo e rinnoviamo citofoni e videocitofoni di case e condomini: pulsantiere, apparecchi interni e impianti Urmet, BTicino, Comelit, Vimar e altri.
+
+## Guide
+- [Installare un ascensore in un edificio esistente](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/guide/dove-installare-un-ascensore/): In un palazzo esistente l’ascensore va nel vano scala, se tra le rampe c’è spazio, oppure in un vano esterno lungo la facciata. Decide dove si possono aprire le porte a ogni piano, e lo si verifica sul posto.
+- [Come confrontare i preventivi di manutenzione dell’ascensore condominiale](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/guide/preventivo-manutenzione-condominio/): Due canoni diversi possono coprire lavori diversi. Confronta cosa comprendono le visite, come si paga una chiamata per guasto (uscita, manodopera, ricambi) e a quali recapiti e orari si risponde.
+- [Rinnovare gli interni della cabina dell’ascensore](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/guide/rinnovare-cabina-ascensore/): Rinnovare la cabina vuol dire cambiare pavimento, pareti o luci, anche uno solo. Se invece le porte o le fermate non funzionano bene, quello è un problema tecnico da guardare a parte.
+
+## Azienda
+- [Chi siamo](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/azienda/)
+- [Come lavoriamo](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/come-lavoriamo/)
+- [Lavori realizzati](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/lavori/)
+- [Contatti](https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/contatti/)

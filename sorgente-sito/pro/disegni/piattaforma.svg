@@ -1,0 +1,55 @@
+<svg viewBox="36 0 406 336" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Miniascensore in una casa su due piani: il vano vetrato attraversa il solaio, la cabina è al piano terra e la porta del primo piano si apre sul ballatoio" class="sc-schema" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="64.0,262.0 145.9,220.1 322.6,284.6 240.7,326.5" fill="#e1e4e9" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="64.0,262.0 145.9,220.1 145.9,134.1 64.0,176.0" fill="#f3f4f6" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="145.9,134.1 238.4,86.8 238.4,8.8 145.9,56.1" fill="#f3f4f6" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="238.4,86.8 415.2,151.3 415.2,73.3 238.4,8.8" fill="#eceff3" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="343.7,99.2 388.8,115.7 388.8,79.7 343.7,63.2" fill="#dde1e7" stroke="#919ba9" stroke-width="1.25"/>
+<polyline points="366.3,107.5 366.3,71.5" fill="none" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="177.9,117.8 202.8,105.0 202.8,47.0 177.9,59.8" fill="#e2e6ec" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="145.9,134.1 238.4,86.8 415.2,151.3 322.6,198.6" fill="#eef1f5" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="145.9,220.1 322.6,284.6 322.6,207.6 145.9,143.1" fill="#f3f4f6" stroke="#919ba9" stroke-width="1.25"/>
+<polygon points="145.9,143.1 322.6,207.6 322.6,198.6 145.9,134.1" fill="#c9d0da" stroke="#263446" stroke-width="1.5"/>
+<polygon points="166.6,227.7 192.9,237.3 192.9,179.3 166.6,169.7" fill="#e2e6ec" stroke="#919ba9" stroke-width="1.25"/>
+<polyline points="188.2,205.6 190.1,206.3" fill="none" stroke="#263446" stroke-width="2"/>
+<polyline points="145.9,108.1 215.4,133.5" fill="none" stroke="#3d5472" stroke-width="2.4"/>
+<polyline points="145.9,134.1 145.9,108.1" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="159.8,139.2 159.8,113.2" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="173.7,144.3 173.7,118.3" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="187.6,149.4 187.6,123.4" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="201.5,154.4 201.5,128.4" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="215.4,159.5 215.4,133.5" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="258.7,149.3 322.6,172.6" fill="none" stroke="#3d5472" stroke-width="2.4"/>
+<polyline points="258.7,175.3 258.7,149.3" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="274.7,181.1 274.7,155.1" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="290.6,187.0 290.6,161.0" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="306.6,192.8 306.6,166.8" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<polyline points="322.6,198.6 322.6,172.6" fill="none" stroke="#3d5472" stroke-width="1.5"/>
+<g stroke="#263446" stroke-width="2">
+<polygon points="215.4,245.5 258.7,261.3 258.7,87.3 215.4,71.5" fill="#c6d0dd" />
+<polygon points="258.7,175.3 299.6,154.4 299.6,66.4 258.7,87.3" fill="#a8b6c9" />
+<polygon points="215.4,71.5 256.4,50.6 299.6,66.4 258.7,87.3" fill="#eaeef3" />
+<polyline points="215.4,168.5 258.7,184.3" fill="none" stroke-width="3"/>
+<polyline points="215.4,159.5 258.7,175.3" fill="none" stroke-width="3"/>
+<polyline points="215.4,116.6 258.7,132.4" fill="none" stroke-width="3"/>
+<polyline points="258.7,132.4 299.6,111.5" fill="none" stroke-width="3"/>
+<polyline points="215.4,245.5 215.4,71.5" fill="none" stroke="#1b2635" stroke-width="3.3"/>
+<polyline points="258.7,261.3 258.7,87.3" fill="none" stroke="#1b2635" stroke-width="3.3"/>
+<polyline points="299.6,154.4 299.6,66.4" fill="none" stroke="#1b2635" stroke-width="3.3"/>
+<polyline points="223.9,162.6 223.9,78.6" fill="none" stroke="#2f4158" stroke-width="1.5"/>
+<polyline points="250.2,172.2 250.2,88.2" fill="none" stroke="#2f4158" stroke-width="1.5"/>
+<polyline points="269.4,126.9 269.4,85.8" fill="none" stroke="#2f4158" stroke-width="1.5"/>
+<polygon points="223.0,248.3 251.2,258.6 251.2,196.6 223.0,186.3" fill="#f7f8fa" stroke="#d8431b" stroke-width="3"/>
+<polyline points="237.1,251.4 237.1,193.4" fill="none" stroke="#d8431b" stroke-width="1.6"/>
+<polygon points="225.8,182.3 248.3,190.5 248.3,183.5 225.8,175.3" fill="#263446" stroke="none"/>
+<polygon points="266.7,171.2 291.6,158.5 291.6,116.5 266.7,129.2" fill="#f7f8fa" stroke="#212d3d" stroke-width="2"/>
+<polyline points="279.2,162.8 279.2,124.8" fill="none" stroke="#212d3d" stroke-width="1.5"/>
+</g>
+<polyline points="230.5,103.0 239.9,106.4" fill="none" stroke="#fff" stroke-width="2.4"/>
+<polyline points="230.5,149.0 236.1,151.1" fill="none" stroke="#fff" stroke-width="2.4"/>
+<polygon points="265.3,233.7 270.0,235.4 270.0,221.4 265.3,219.7" fill="#fff" stroke="#263446" stroke-width="1.5"/>
+<polygon points="206.9,256.5 223.0,248.3 251.2,258.6 235.1,266.7" fill="#a5afbc" stroke="#263446" stroke-width="2"/>
+<polyline points="337.6,290.1 337.6,204.1" fill="none" stroke="#263447" stroke-width="1" opacity=".8"/>
+<polyline points="332.9,288.4 342.3,291.8" fill="none" stroke="#263447" stroke-width="1" opacity=".8"/>
+<polyline points="332.9,202.4 342.3,205.8" fill="none" stroke="#263447" stroke-width="1" opacity=".8"/>
+<path d="M184.5 279.5L220.1 261.3M208.3 263.2L220.1 261.3L219.5 266.5" stroke="#263447" stroke-width="1" opacity=".8"/>
+</svg>

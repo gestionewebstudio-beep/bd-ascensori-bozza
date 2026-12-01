@@ -1,0 +1,46 @@
+ANTEPRIMA GITHUB PAGES
+
+Pubblicazione autorizzata dall'utente il 5 ottobre 2026.
+Repository pubblico: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza
+Anteprima: https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/
+Copia locale del repository: ../pubblicazione-github/
+
+Stato al 6 ottobre 2026: pubblicazione riuscita e pagina pubblica verificata nel browser. Logo e due fotografie caricati correttamente; noindex, nofollow presente.
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37379707428
+Il primo tentativo era fallito per mancata assegnazione di un runner GitHub; il successivo rilancio era rimasto in coda. Dopo l'annuncio del recupero del servizio, una nuova richiesta Pages ha completato preparazione e deploy senza modificare le impostazioni o il contenuto.
+
+Il repository pubblico contiene solo index.html, README.md, .nojekyll e tre immagini WebP del cliente. Non contiene LEGGIMI.txt, server locali, file sources/, documenti del progetto o altri repository.
+La pagina ha noindex, nofollow. Questa impostazione non è un controllo degli accessi: l'anteprima e il codice restano pubblici.
+Tutti i 12 repository già presenti nell'account gestionewebstudio-beep risultavano privati al controllo del 5 ottobre 2026. La loro visibilità non è stata modificata.
+
+Aggiornamento del 6 ottobre 2026: leggibilità mobile corretta, cabina animata con tre piani, porte e illuminazione, pulsante Chiama fisso, ingressi leggeri dei contenuti. Animazione interrompibile e ridotta secondo la preferenza del dispositivo.
+Commit pubblicato: 90df963ffa27ef6feb9ac6909fb3aa90bc49d520
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37381693716
+Versione pubblica verificata nel browser. WhatsApp predisposto nello stile: attende la scelta del numero fra i due cellulari forniti dal cliente; nessun link WhatsApp pubblicato ancora.
+
+Revisione successiva delle card: servizi organizzati per esigenza, foto reali su installazione e ammodernamento, azioni esplicite senza frecce o icone astratte. Il servizio selezionato viene riportato nei contatti e nell'oggetto del collegamento email, senza invii automatici.
+Commit pubblicato: eb577985d70fface72c4eaa380b7101b83bceb37
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37382285016
+Verificati: sei servizi, chiamata diretta, cambio esigenza, contatti contestuali, testi e azioni a 16px e larghezze da 320 a 430px senza sbordi. Foto della versione pubblica caricate. Screenshot: servizi-aggiornati.jpg.
+
+Sito multipagina richiesto dall'utente: undici documenti separati, navigazione reale e pagina attiva. Homepage sintetica con animazione; indice servizi; sei approfondimenti; azienda; come lavoriamo; contatti. Stili e script condivisi, fotografie locali incluse. I collegamenti dai servizi conservano l'esigenza nei contatti tramite un parametro ammesso, senza moduli o invii automatici.
+Commit pubblicato: 2405e9e148cf0c7084b8aed18bed5eaa09749332
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37383308110
+Controlli: 252 collegamenti/risorse validi; undici titoli distinti, un H1 e noindex per documento; sedici percorsi locali con risposte corrette e nessun file interno esposto. Menu mobile e percorso Servizi -> Installazione -> Contatti verificati. Tutte le undici pagine pubbliche aperte direttamente con contenuti e stili corretti. Layout principali verificati a 320px senza sbordi e contatti a 390/430px. Screenshot: sito-multipagina.jpg.
+
+Contatti a scomparsa del 6 ottobre 2026: sostituita la barra Chiama con un pulsante compatto Contatti in basso a destra. Il pannello richiudibile offre il telefono aziendale e la scelta tra i due cellulari WhatsApp forniti dal cliente. Nessun messaggio o chiamata effettuati; attività degli account WhatsApp non verificata. Torna su separato a sinistra, visibile dopo lo scorrimento. Chiusura con pulsante, Escape e clic esterno; focus gestito e animazioni rispettose della preferenza di movimento ridotto.
+Commit del pannello: 05fa469564887c67c7c7ff38cf1f894728c4574e
+Commit finale pubblicato: bf8873dfd6c9965a9ba5f7b0da6dc95241054848
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37384395915
+Aggiunto versionamento di CSS e JavaScript tramite hash del contenuto per evitare riuso di vecchie risorse in cache. Verificati: undici pagine, 252 collegamenti/risorse, sedici percorsi HTTP, interazioni e layout 320/390/430px. Versione pubblica aperta e verificata a 390px: telefono, entrambi i collegamenti WhatsApp, Torna su separato e nessuno sbordo. Screenshot: contatti-mobile.jpg.
+
+Revisione delle dieci pagine interne del 6 ottobre 2026: aperture distinte per servizi, azienda, metodo e contatti; pagine servizio con sezioni separate, card di approfondimento, informazioni per il sopralluogo, domande frequenti e collegamenti pertinenti. Foto reali del cliente su azienda, installazione e ammodernamento. Contatti con telefono e WhatsApp immediatamente utilizzabili, email e sede in blocchi separati. Linguaggio riscritto con riferimenti concreti ai servizi; eliminato “pensato”; titoli e descrizioni unici e coerenti con Casoria, Napoli e provincia. Nessuna promessa di disponibilità, certificazione, garanzia o intervento tecnico non documentato aggiunta.
+Commit pubblicato: b4db1909882b09c4694e2f0875dfabeee8dfc5ba
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37387203653
+Controlli: undici pagine, titoli e descrizioni distinti, un H1 per documento e noindex; 258 collegamenti/risorse; sedici percorsi HTTP. Tutte le pagine interne verificate a 320, 430 e 1280px senza sbordi; revisione visiva a 390px. Menu su telefono, apertura FAQ e percorso Installazione -> Contatti verificati, con servizio selezionato e oggetto email su entrambi i collegamenti. Dieci pagine interne pubbliche aperte direttamente e aggiornamento confermato. Screenshot pubblici: azienda-aggiornata-mobile.jpg e sezioni-interne-mobile.jpg. Viewport ripristinato. Pannello contatti e homepage conservati; header compatto corretto a 320px.
+La modifica riguarda la bozza visiva e l’impostazione editoriale SEO. Il passaggio ad Angular SSR e la SEO tecnica definitiva restano indicati nel LEGGIMI.
+
+Ascensore approvato e pubblicato il 6 ottobre 2026, su richiesta esplicita del cliente: cabina più stretta e alta (116x172px desktop, 104x150px mobile), riquadro mobile largo 300px, dettagli interni e porte che si chiudono prima della corsa e si aprono con la luce all’arrivo. Fondo blu e composizione originale conservati.
+Commit: 43fdde5ee9ecb48bd4baafd5825049b662e2b0be
+Run riuscita: https://github.com/gestionewebstudio-beep/bd-ascensori-bozza/actions/runs/37426068873
+GitHub Pages conferma stato built sullo stesso commit. Controlli locali: 11 pagine, 258 collegamenti/risorse e 16 percorsi HTTP. Browser pubblico a 390px: CSS e JavaScript con hash aggiornati, cabina 104x150px, riquadro 300px, nessuno sbordo e arrivo al piano 1 a 66px con apertura e illuminazione. Screenshot: ascensore-pubblicato-mobile.jpg. Viewport ripristinato; repository pulito dopo il push.

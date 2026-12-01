@@ -1,0 +1,24 @@
+/* Variante di revisione: cabina verticale e sfondo distinto dal blu della hero. */
+.hero-picture{background:linear-gradient(145deg,#edf1f4,#faf8f3);min-height:0;isolation:isolate;padding:38px 0;align-self:stretch}
+.hero-picture:after{display:none}.hero-picture>img,.hero-picture>.photo-caption{display:none}
+.lift-demo{width:290px;max-width:calc(100% - 40px);margin:0;padding:20px;border:1px solid #d7e0e7;border-radius:22px;background:#fff;box-shadow:0 18px 36px #102a4d16}
+.lift-demo-heading{color:#17293f;font-size:16px;line-height:1.35;margin-bottom:18px;gap:12px;align-items:center}.lift-demo-heading>span:first-child{font-weight:700}.lift-demo-heading small{display:block;font-size:14px;color:#586575;font-weight:400;margin-top:5px}
+.lift-display{color:#9ce9b7;background:#132d38;border:1px solid #243f48;min-width:68px;letter-spacing:1px;font-size:18px;padding:13px 10px;border-radius:8px}
+.lift-shaft{height:272px;width:210px;max-width:100%;border:1px solid #c1ccd7;border-radius:12px;background:repeating-linear-gradient(0deg,transparent 0,transparent 56px,#8298a02b 57px,#8298a02b 58px),linear-gradient(90deg,#d8e2e8,#f2f5f7 50%,#d8e2e8);box-shadow:inset 0 0 18px #7b929329}
+.lift-rail{width:4px;background:linear-gradient(90deg,#a3b2be,#e3eaf0,#718693)}.lift-rail:first-child{left:24px}.lift-rail:nth-child(2){right:24px}.lift-cables{opacity:.4;background:repeating-linear-gradient(90deg,#48616c 0,#48616c 1px,transparent 1px,transparent 6px)}
+.lift-cabin{top:8px;left:42px;width:124px;height:138px;transform:translateY(116px);border:7px solid #8d9da8;border-radius:5px;background:linear-gradient(90deg,#758b96,#c1cdd2 45%,#718894);box-shadow:0 6px 12px #3e556954;transition:transform 1.6s cubic-bezier(.55,0,.2,1)}
+.lift-cabin:before{height:3px;top:16px;left:3px;right:3px;background:#ffe4b1;box-shadow:0 3px 18px 6px #ffe5bda1;opacity:.15;z-index:1}
+.lift-cabin:after{background:linear-gradient(155deg,#fff3,transparent 50%);z-index:3;pointer-events:none}
+.lift-cabin-light{top:17px;background:radial-gradient(ellipse at 50% 0,#fff0c4f0,transparent 85%);opacity:.1}
+.lift-cabin-display{position:absolute;top:0;left:36px;width:38px;height:13px;border-radius:2px;background:#142c35;color:#b4f2c4;font:700 10px/13px Arial,sans-serif;text-align:center;letter-spacing:1px;z-index:3}
+.lift-handrail{position:absolute;top:77px;left:10px;right:10px;height:4px;border:1px solid #a4b4bc;background:#d4dde0;box-shadow:0 2px 3px #24394255}
+.lift-flooring{position:absolute;bottom:0;left:0;right:0;height:14px;background:linear-gradient(180deg,#8d9a9f,#c1c9cc);border-top:2px solid #f1eece}
+.lift-cabin-panel{position:absolute;right:7px;top:42px;width:10px;height:35px;padding:4px 2px;background:#506873;border:1px solid #e0e6e8;border-radius:3px;display:grid;gap:3px;z-index:1}.lift-cabin-panel i{display:block;width:4px;height:4px;border:1px solid #dae3e8;border-radius:50%;background:#dde4e7}.lift-cabin-panel i:first-child{background:#b3ecc4;border-color:#b3ecc4}
+.lift-door{top:18px;bottom:0;border:1px solid #8599a5;background:linear-gradient(90deg,#b4c1c9,#ecf0f2 43%,#a0b1bc);box-shadow:inset -2px 0 3px #536b7b2b;z-index:2}.lift-door-right{background:linear-gradient(90deg,#a0b1bc,#eef1f3 57%,#adbcc5)}
+.lift-door:before{content:"";position:absolute;top:20px;left:12px;right:12px;height:43px;background:linear-gradient(120deg,#54717f,#b4cbd0 45%,#425e6d);border:2px solid #708c9b;border-radius:3px;box-shadow:inset 0 0 5px #29435055}
+.lift-arrived .lift-door-left{transform:translateX(-84%)}.lift-arrived .lift-door-right{transform:translateX(84%)}
+.lift-door{transition:transform .65s cubic-bezier(.2,.7,.3,1)}.lift-moving .lift-cabin-display{color:#ffd49d}
+.lift-floor{left:8px;width:7px;height:7px;background:#9aaab5;border:1px solid #607d8a}.lift-floor[data-floor="0"]{top:193px}.lift-floor[data-floor="1"]{top:135px}.lift-floor[data-floor="2"]{top:77px}.lift-floor.is-current{background:#be572e;border-color:#914222;box-shadow:0 0 8px 2px #e1a17c66}
+.lift-controls{gap:7px;margin-top:18px}.lift-controls button{background:#f1f4f6;color:#17293f;border:1px solid #c6d1db;border-radius:9px;min-width:44px;min-height:44px;font-size:16px}.lift-controls button:hover,.lift-controls button[aria-pressed="true"]{background:#102a4d;color:white;border-color:#102a4d}.lift-controls .lift-pause{background:white;color:#17293f;min-width:65px;padding:0 8px;margin-left:auto;font-size:14px}.lift-controls .lift-pause:hover{background:#eaf0f4;color:#17293f;border-color:#8296a6}
+@media(max-width:760px){.hero-picture{height:auto;min-height:0;margin:0 -20px;padding:28px 0}.lift-demo{width:290px;max-width:calc(100% - 40px);margin:0;padding:20px}.lift-demo-heading{font-size:16px}.hero-picture .lift-demo{margin-bottom:0}}
+@media(prefers-reduced-motion:reduce){.lift-cabin,.lift-door,.lift-cabin-light,.lift-cabin:before{transition:none}}

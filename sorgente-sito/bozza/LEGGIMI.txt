@@ -1,0 +1,31 @@
+BOZZA DEL SITO — B.D. ASCENSORI
+
+Anteprima locale: eseguire node preview.cjs da questa cartella e aprire http://127.0.0.1:4327/.
+Anteprima pubblica autorizzata: https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/.
+Quindici pagine HTML separate: homepage, servizi, azienda, come lavoriamo, contatti, lavori e nove approfondimenti dei servizi. Il menu naviga fra documenti e indica la sezione attiva. La homepage presenta tre percorsi: ascensori esterni, assistenza e ammodernamento, con l’ascensore animato approvato.
+Nessuna modifica a WordPress o ai file sincronizzati in sources/.
+
+IMPOSTAZIONE
+- Logo e due fotografie reali del cliente sono inclusi nella cartella assets/.
+- Blu e arancio del logo, gerarchia centrata sugli ascensori, con accessibilità, movimentazione merci, automazioni e citofonia.
+- Tre percorsi: nuove installazioni esterne, assistenza tecnica e rinnovo dell’impianto.
+- Link a pagine reali; telefono ed email reali, nessun modulo che simula un invio. Dal servizio ai contatti si mantiene l'esigenza scelta e si prepara l'oggetto del collegamento email.
+- Layout adattabile al telefono, menu mobile, navigazione da tastiera.
+- noindex su tutte le pagine della bozza; nessuna analitica. Il pannello contatti richiudibile include telefono e link WhatsApp ai due cellulari del cliente. Il torna su è separato sulla sinistra.
+- Stili e script condivisi in assets/site.css e assets/site.js. crea-pagine.cjs genera le due copie; verifica-pagine.cjs controlla collegamenti, titoli, intestazioni e risposte locali.
+- Pagine interne con aperture distinte, sezioni separate per servizio, foto reali, fasi del lavoro e contatti diretti. pagine-interne.cjs e pagine-interne.css contengono testi e impaginazione delle pagine interne.
+- Linguaggio concreto e professionale: vietati “pensato” e formule promozionali generiche. Titoli e descrizioni specifici per pagina, servizi e area operativa, senza ripetizioni geografiche artificiali.
+
+DATI
+Testi aziendali, oltre 30 anni di esperienza, servizi e fotografie provengono dalla bozza WordPress e sono stati confermati dall'utente come informazioni del cliente.
+Telefono 081 7588070, cellulari 338 7724607 / 338 9017297, email brasiellodomenico@gmail.com e indirizzo Via Giulio Pastore 17, Casoria sono stati recuperati dal vecchio sito pubblico. Confermare l'attualità prima della pubblicazione.
+I testi di raccordo e il percorso contatto/sopralluogo/valutazione sono proposte editoriali da rivedere con il cliente.
+Nessuna disponibilità 24h, certificazione, partner, testimonianza o garanzia temporale aggiunta.
+
+PASSAGGIO AL SITO DEFINITIVO
+Questa resta una bozza visiva; il sito Angular SSR definitivo va implementato separatamente.
+Architettura attuale: homepage; servizi; azienda; come lavoriamo; manutenzione/assistenza; installazione; ammodernamento; piattaforme; automatismi; citofoni/videocitofoni; contatti. Una sezione lavori reali richiede prima i dettagli dei lavori fotografati.
+Non creare pagine geografiche ripetitive: Casoria, Napoli e provincia compaiono dove descrivono realmente l'operatività.
+Prima del sito definitivo servono: dominio e migrazione/redirect dal vecchio sito; contatti attuali e dati legali; priorità commerciali; eventuali orari e disponibilità dell'assistenza; descrizioni dei lavori fotografati; eventuali certificazioni e marchi documentati; scelta concreta di moduli e misurazione dei contatti.
+SEO tecnica da implementare e verificare nell'app Angular: HTML SSR, title/description e canonical per pagina, grafo JSON-LD coerente con dati confermati, sitemap, robots, status 404 e redirect, Open Graph, immagini e prestazioni, Search Console, Bing Webmaster Tools e IndexNow. Analytics/consenso solo in relazione agli strumenti realmente scelti.
+I risultati del Keyword Planner già esaminati sono intervalli, non previsioni di traffico o una graduatoria di redditività. La bozza non introduce volumi o promesse di posizionamento.

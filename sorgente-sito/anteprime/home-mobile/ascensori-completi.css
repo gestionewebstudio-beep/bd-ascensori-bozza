@@ -1,0 +1,143 @@
+.ac-page{--ac-ink:#142e48;--ac-muted:#455363;--ac-rule:#d6dedf;color:var(--ac-ink);font-family:'DM Sans',sans-serif}
+.ac-page :is(h1,h2,h3){color:var(--ac-ink);font-weight:450;letter-spacing:-.025em}
+.ac-page h1{font-size:clamp(38px,4.4vw,60px);line-height:1.08;margin:0 0 26px;max-width:15ch}
+.ac-page h2{font-size:clamp(30px,3.1vw,44px);line-height:1.15;margin:0;max-width:20ch}
+.ac-page h3{font-size:24px;line-height:1.25;margin:0 0 12px}
+.ac-page p,.ac-page dd{font-size:18px;line-height:1.65;color:var(--ac-muted);margin:0 0 20px}
+.ac-page .ac-lead{font-size:21px;line-height:1.5;color:var(--ac-ink)}
+.ac-page .ef-kicker{font-size:14px;line-height:1.5;font-weight:600;letter-spacing:.045em;color:#38627a;margin:0 0 19px}
+.ac-page .breadcrumb{display:flex;flex-wrap:wrap;gap:7px 10px;align-items:baseline;margin:0 0 36px;font-size:14px;line-height:1.5;color:#455363}
+.ac-page .breadcrumb a{color:#164b75;text-decoration:none}
+.ac-page .breadcrumb a:hover{text-decoration:underline}
+.ac-page .ef-button{margin-top:10px;max-width:100%;text-wrap:balance}
+.ac-page :is(a,button):focus-visible{outline:3px solid #2572a4;outline-offset:5px}
+.ac-opening{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,90px);padding-top:48px;padding-bottom:88px;align-items:center}
+.ac-opening>div>p{max-width:55ch}
+.ac-maintenance-panel{padding:clamp(24px,3vw,42px);background:#e9f2ef}
+.ac-maintenance-panel h2{font-size:clamp(26px,2.35vw,34px);max-width:19ch;margin-bottom:16px}
+.ac-maintenance-panel dl{margin:0}
+.ac-maintenance-panel dl>div{padding:11px 0}
+.ac-maintenance-panel dl>div:last-child{padding-bottom:0}
+.ac-maintenance-panel dt{font-size:18px;line-height:1.35;font-weight:660;color:#165d5b;margin-bottom:2px}
+.ac-maintenance-panel dd{font-size:17px;line-height:1.55;margin:0}
+.ac-section{padding-top:88px;padding-bottom:88px}
+.ac-tinted{background:#f2f4f2}
+.ac-split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,7vw,108px)}
+.ac-split>div>h2+p{margin-top:26px}
+.ac-split>div>p:last-child{margin-bottom:0}
+.ac-lined-list article{padding:28px 0;border-top:1px solid var(--ac-rule)}
+.ac-lined-list article:first-child{padding-top:0;border:0}
+.ac-lined-list article:last-child{padding-bottom:0}
+.ac-lined-list article p{margin-bottom:0}
+.ac-urgent-strip{background:#102a4d;padding:36px 0}
+.ac-urgent-strip>.wrap{display:flex;align-items:center;justify-content:space-between;gap:36px}
+.ac-urgent-strip h2{color:#fff;font-size:28px;max-width:none}
+.ac-urgent-strip p{color:#d9e4ed;margin:10px 0 0;max-width:60ch;font-size:17px}
+.ac-urgent-strip .ef-button{flex-shrink:0;margin:0;background:white;color:#102a4d;border-color:white}
+.ac-section-heading{max-width:700px;margin-bottom:44px}
+.ac-section-heading h2{max-width:23ch}
+.ac-section-heading>p:last-child:not(.ef-kicker){margin-top:24px;margin-bottom:0}
+.ac-repair-opening{padding:42px 0 64px;background:#102a4d}
+.ac-repair-opening .breadcrumb,.ac-repair-opening .breadcrumb a{color:#d0e0ed}
+.ac-repair-heading{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(48px,8vw,110px);align-items:center}
+.ac-repair-heading h1,.ac-repair-heading .ac-lead{color:white}
+.ac-repair-heading .ef-kicker{color:#adcbdc}
+.ac-repair-heading .ac-lead{margin-bottom:0;max-width:49ch}
+.ac-call-panel { border-left: 2px solid #93d4ca; padding: 6px 0 6px clamp(22px,3vw,42px); }
+.ac-repair-heading .ac-call-panel h2 { color: #b8e1d9; font-size: 20px; font-weight: 600; margin: 0 0 5px; }
+.ac-call-panel .ac-dial { display: inline-flex; align-items: center; min-height: 50px; color: white; font-size: clamp(28px,3vw,44px); letter-spacing: -.025em; line-height: 1.25; font-weight: 650; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; text-decoration-color: #98b9c9; }
+.ac-call-panel .ac-dial:hover { text-decoration-color: #fff; }
+.ac-call-panel .ac-dial:focus-visible { outline-color: #b8e1d9; }
+.ac-repair-heading .ac-call-panel p { color: #e3edf2; font-size: 17px; line-height: 1.5; max-width: 34ch; margin: 14px 0 0; }
+.ac-call-notes { display: grid; margin: 0; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(24px,4vw,56px); }
+.ac-call-notes dt { font-size: 20px; line-height: 1.35; font-weight: 650; color: #165d5b; margin-bottom: 8px; }
+.ac-page .ac-call-notes dd { margin: 0; font-size: 17px; }
+.ac-maintenance-panel .ef-text-link { margin-top: 20px; }
+.ac-repairs .ac-lined-list .ef-text-link { margin-top: 16px; }
+.ac-opening-photo{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}
+.ac-external-photo{margin:0;align-self:stretch}
+.ac-external-photo img{display:block;width:100%;height:clamp(450px,43vw,600px);object-fit:cover;object-position:50% 49%}
+.ac-external-photo figcaption{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;font-size:14px;line-height:1.5;margin-top:14px;color:var(--ac-muted)}
+.ac-external-photo figcaption a{color:#164b75;text-underline-offset:4px}
+.ac-project-steps{display:grid;grid-template-columns:1fr 1fr;list-style:none;margin:0 0 28px;padding:0;gap:36px 60px}
+.ac-project-steps li{display:flex;gap:24px;border-top:1px solid var(--ac-rule);padding-top:28px}
+.ac-project-steps li>span{font-size:17px;line-height:1.5;color:#38627a;padding-top:3px}
+.ac-project-steps p{font-size:17px;margin:0}
+.ac-external-note{border-top:1px solid var(--ac-rule);padding:46px 0}
+.ac-external-note h2{font-size:29px;max-width:none}
+.ac-external-note p{margin:16px 0 8px;max-width:68ch}
+.ac-page .ef-contact{padding:58px 0}
+.ac-page .ef-contact h2{max-width:24ch}
+.ac-page .ef-contact p{max-width:55ch;margin:20px 0 0}
+@media(min-width:761px) and (max-width:1000px){.ac-opening{gap:36px}.ac-maintenance-panel{padding:28px}.ac-call-panel{padding-left:24px}.ac-repair-heading{gap:40px}.ac-split{gap:40px}.ac-page .ef-contact>.wrap{flex-direction:column;align-items:flex-start}.ac-project-steps{gap:30px}}
+@media(max-width:760px){
+ .ac-page h1{font-size:clamp(35px,9vw,43px);line-height:1.11;max-width:17ch;margin-bottom:24px}
+ .ac-page h2{font-size:31px;line-height:1.17;max-width:22ch}
+ .ac-page h3{font-size:23px;line-height:1.25}
+ .ac-page p,.ac-page dd{font-size:17px;line-height:1.6;margin-bottom:18px}
+ .ac-page .ac-lead{font-size:19px;line-height:1.55}
+ .ac-page .ef-kicker{font-size:14px;margin-bottom:16px;letter-spacing:.025em}
+ .ac-page .breadcrumb{font-size:13px;margin-bottom:28px;gap:5px 8px}
+ .ac-page .ef-button{font-size:16px;padding:14px 18px;min-height:52px}
+ .ac-opening,.ac-opening-photo{grid-template-columns:1fr;gap:36px;padding-top:28px;padding-bottom:54px}
+ .ac-maintenance-panel{padding:28px 24px}
+ .ac-maintenance-panel h2{font-size:27px;max-width:20ch;margin-bottom:13px}
+ .ac-maintenance-panel dt{font-size:18px}
+ .ac-maintenance-panel dl>div{padding:9px 0}
+ .ac-section{padding-top:56px;padding-bottom:56px}
+ .ac-split{grid-template-columns:1fr;gap:30px}
+ .ac-lined-list article{padding:24px 0}
+ .ac-urgent-strip{padding:30px 0}
+ .ac-urgent-strip>.wrap{flex-direction:column;align-items:flex-start;gap:22px}
+ .ac-urgent-strip h2{font-size:27px}
+ .ac-urgent-strip p{margin:12px 0 0}
+ .ac-section-heading{margin-bottom:32px}
+ .ac-repair-opening{padding:28px 0 40px}
+ .ac-repair-heading{grid-template-columns:1fr;gap:30px}
+ .ac-call-panel{padding:0 0 0 18px}
+ .ac-call-notes { grid-template-columns: 1fr; gap: 20px; }
+ .ac-external-photo img{height:380px;max-height:108vw;object-position:50% 48%}
+ .ac-external-photo figcaption{font-size:14px;margin-top:12px}
+ .ac-project-steps{grid-template-columns:1fr;gap:28px;margin-bottom:24px}
+ .ac-project-steps li{gap:20px;padding-top:24px}
+ .ac-project-steps li>span{font-size:15px}
+ .ac-project-steps h3{font-size:23px}
+ .ac-project-steps p{font-size:17px;margin:0}
+ .ac-external-note{padding:34px 0}
+ .ac-external-note h2{font-size:27px}
+ .ac-external-note p{margin:16px 0 8px}
+ .ac-page .ef-contact{padding:42px 0}
+ .ac-page .ef-contact>.wrap{flex-direction:column;align-items:flex-start;gap:26px}
+ .ac-page .ef-contact p{margin:18px 0 0}
+ .ac-page .ef-contact-actions{align-items:flex-start;width:100%;gap:12px}
+}
+
+/* Due percorsi di lettura distinti: confronto del canone e richiesta di assistenza. */
+:is(.ac-maintenance,.ac-repairs) h1 {
+  max-width: 18ch; font-size: clamp(37px,4.5vw,64px); font-weight: 650;
+  letter-spacing: -.045em; line-height: 1.06; text-wrap: balance;
+}
+:is(.ac-maintenance,.ac-repairs) h2 { font-weight: 580; letter-spacing: -.035em; text-wrap: balance; }
+:is(.ac-maintenance,.ac-repairs) h3 { font-size: clamp(21px,1.7vw,25px); font-weight: 630; color: #165d5b; margin-bottom: 7px; }
+:is(.ac-maintenance,.ac-repairs) :is(p,dd) { text-wrap: pretty; }
+:is(.ac-maintenance,.ac-repairs) p strong { font-weight: 640; }
+:is(.ac-maintenance,.ac-repairs) .ac-section { padding-block: clamp(38px,4.6vw,66px); }
+:is(.ac-maintenance,.ac-repairs) .ac-lined-list p { max-width: 51ch; font-size: clamp(17px,1.35vw,19px); line-height: 1.52; }
+:is(.ac-maintenance,.ac-repairs) .ac-lined-list article { padding-block: 17px; }
+:is(.ac-maintenance,.ac-repairs) .ac-lined-list article:first-child { padding-top: 0; }
+:is(.ac-maintenance,.ac-repairs) .ac-lined-list article:last-child { padding-bottom: 0; }
+.ac-maintenance .ac-opening { padding-block: clamp(24px,3.6vw,52px); }
+.ac-maintenance .ac-luogo { display: block; margin-top: .24em; color: #216866; font-size: .65em; font-weight: 480; letter-spacing: -.028em; }
+.ac-maintenance .ac-lead { max-width: 39ch; }
+.ac-maintenance .ac-aiuto-preventivo { max-width: 38ch; margin: 12px 0 0; font-size: 16px; line-height: 1.45; }
+.ac-dettaglio-porta { max-width: 340px; margin: 20px 0 0; }
+.ac-dettaglio-porta figcaption { max-width: 40ch; margin-top: 9px; color: var(--ac-muted); font-size: 16px; line-height: 1.4; }
+.ac-repairs .ac-call-notes { margin-top: 24px; }
+.ac-repairs .ac-call-notes dd { line-height: 1.5; max-width: 33ch; }
+.ac-repairs .ac-esempio { max-width: 37ch; padding-left: 16px; border-left: 2px solid #8bb9b1; font-size: 17px; line-height: 1.5; }
+.ac-esempio strong { display: block; margin-bottom: 4px; color: #165d5b; }
+@media (max-width: 760px) {
+  .ac-dettaglio-porta { max-width: 315px; }
+  .ac-repairs .ac-call-notes { margin-top: 18px; }
+  .ac-call-notes dt { margin-bottom: 3px; }
+}

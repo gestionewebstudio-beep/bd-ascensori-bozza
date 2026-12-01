@@ -1,0 +1,50 @@
+/* Guide: titoli leggibili, indice breve e una colonna per la lettura. */
+.ge-opening { padding-top: 40px; padding-bottom: 48px; }
+.ge-opening h1 { max-width: 23ch; }
+.ge-opening .ge-lead { max-width: 66ch; margin: 24px 0 0; }
+.ge-opening .breadcrumb { margin-bottom: 30px; }
+.ge-layout { display: grid; grid-template-columns: 250px minmax(0,740px); gap: clamp(40px,7vw,100px); padding-bottom: 72px; align-items: start; }
+.ge-index { border-top: 2px solid #386879; padding-top: 14px; }
+.ge-index > p { font-size: 15px; font-weight: 600; margin: 0 0 12px; }
+.ge-index ol { padding-left: 18px; margin: 0 0 14px; }
+.ge-index li { margin: 0; padding-left: 2px; }
+.ge-index li a { display: inline-block; padding: 9px 0; font-size: 16px; line-height: 1.45; color: #315569; text-decoration: none; }
+.ge-index .ef-text-link { font-size: 16px; }
+.ge-article > section { padding-top: 44px; scroll-margin-top: 110px; }
+.ge-article h2 { font-size: clamp(27px,2.4vw,34px); max-width: 30ch; }
+.ge-article p { margin: 17px 0 0; }
+.ge-question { padding: 30px 34px; background: #eef3f1; border-left: 3px solid #3e7877; }
+.ge-question h2 { font-size: 25px; }
+.ge-article .ge-checklist { margin-top: 40px; border-top: 1px solid #cdd9dc; padding-top: 30px; }
+.ge-checklist ul { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 0; }
+.ge-checklist li { padding: 12px 0 12px 24px; border-top: 1px solid #dce4e4; position: relative; font-size: 17px; color: #455363; }
+.ge-checklist li::before { content: ''; position: absolute; width: 7px; height: 7px; background: #447d7d; left: 0; top: 22px; border-radius: 50%; }
+.ge-related { padding: 44px 0; background: #f4f4ef; }
+.ge-related > .wrap { display: grid; grid-template-columns: 1fr 1.3fr; gap: 40px; }
+.ge-related nav { display: grid; gap: 0; }
+.ge-related nav a { display: block; padding: 12px 0; border-bottom: 1px solid #d8dfdd; font-size: 18px; font-weight: 550; color: #164b75; }
+.ge-guide-list { padding-bottom: 72px; }
+.ge-guide-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 32px; }
+.ge-guide-list article { border-top: 2px solid #9cb8bb; padding-top: 24px; }
+.ge-guide-list h2 a { color: #164b75; }
+.ge-index nav a:hover, .ge-index li a:hover, .ge-related nav a:hover { text-decoration: underline; }
+.ge-guide-list h2 { font-size: clamp(27px,2.8vw,36px); max-width: 32ch; }
+.ge-guide-list h2 a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.ge-guide-list p:not(.ef-kicker) { max-width: 60ch; margin: 18px 0 8px; }
+@media(max-width:760px) {
+  .ge-opening { padding-top: 26px; padding-bottom: 30px; }
+  .ge-opening .breadcrumb { margin-bottom: 22px; }
+  .ge-layout { grid-template-columns: minmax(0,1fr); gap: 28px; padding-bottom: 48px; }
+  .ge-index { padding-top: 12px; }
+  .ge-index li a { font-size: 16px; padding: 10px 0; }
+  .ge-question { padding: 25px 22px; }
+  .ge-question h2 { font-size: 25px; }
+  .ge-article > section { padding-top: 32px; scroll-margin-top: 88px; }
+  .ge-related { padding: 34px 0; }
+  .ge-related > .wrap { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .ge-related nav a { font-size: 17px; }
+  .ge-guide-list { padding-bottom: 44px; }
+  .ge-guide-list { grid-template-columns: 1fr; gap: 22px; }
+  .ge-guide-list article { padding: 20px 0 0; }
+  .ge-guide-list h2 { font-size: 27px; }
+}

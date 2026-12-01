@@ -1,9 +1,10 @@
-# B.D. Ascensori — bozza del sito
+# B.D. Ascensori — sito in lavorazione
 
-Anteprima grafica per la revisione su computer e cellulare. Il sito comprende quindici pagine: homepage, servizi, nove approfondimenti, lavori, azienda, metodo di lavoro e contatti. Ogni pagina ha un proprio indirizzo e la navigazione apre documenti separati.
+L'anteprima condivisibile è https://gestionewebstudio-beep.github.io/bd-ascensori-bozza/.
+Le pagine sono una bozza e hanno `noindex`; l'indirizzo del sito definitivo è ancora da configurare.
 
-Non è il sito definitivo. Tutte le pagine contengono l'impostazione `noindex, nofollow` e non includono strumenti di analisi o moduli di invio.
+I file pubblicati si trovano nella cartella principale. I sorgenti per modificarli e rigenerarli sono in `sorgente-sito/`.
+Per rigenerare il sito: `node sorgente-sito/pro/genera-sito.cjs`.
+Per visualizzarlo sul proprio computer: `node anteprima.cjs`, poi aprire http://127.0.0.1:4329/.
 
-Logo e fotografie sono materiali del cliente. La pagina Lavori realizzati mostra le due fotografie disponibili. Le sequenze di cantiere e i confronti prima/dopo verranno aggiunti quando saranno disponibili le nuove immagini.
-
-Il progetto definitivo Angular SSR sarà sviluppato separatamente.
+Prima della pubblicazione sul dominio definitivo, aggiornare l'indirizzo e la configurazione di indicizzazione in `sorgente-sito/pro/genera-sito.cjs`, quindi rigenerare e verificare il sito.
