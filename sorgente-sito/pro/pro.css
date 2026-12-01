@@ -636,8 +636,13 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 }
 @media (max-width: 720px) {
   .h-proof-grid { grid-template-columns: 1fr; }
-  .h-proof-item, .h-proof-item:first-child { padding: 16px 0; border-left: 0; }
+  .h-proof-item, .h-proof-item:first-child { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; padding: 16px 0; border-left: 0; }
   .h-proof-item + .h-proof-item { border-top: 1px solid #dedfdf; }
-  .h-proof-item > strong { width: 110px; font-size: clamp(1rem, 5vw, 1.25rem); }
-  .h-proof-item:first-child > strong { font-size: 1.55rem; }
+  .h-proof-item > strong, .h-proof-item:first-child > strong { width: auto; font-size: 1.5rem; }
+  .h-proof-item span { font-size: .9375rem; }
+  .h .h-hero .h-over, .h .h-contact-list dt { font-size: .875rem; }
+  .h .h-more-cta, .h .h-legend { font-size: 1rem; }
+  .h .h-hero-photo { grid-template-columns: minmax(0, 1fr); }
+  .h .h-hero-photo .h-lift { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .h .h-hero-photo .lift-demo { width: 100%; min-width: 0; max-width: 300px; }
 }
