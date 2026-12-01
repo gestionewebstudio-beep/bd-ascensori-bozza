@@ -189,27 +189,38 @@
 }
 @media(max-width:380px){.logo{width:155px}.header-inner{gap:12px}.menu-button{white-space:nowrap;padding:9px 10px}.inner-opening h1{font-size:31px}.service-topics{grid-template-columns:minmax(0,1fr);gap:22px}.service-topics>div+div{border-top:1px solid #d8e0e7;padding-top:22px}.direct-chats a{font-size:16px;padding:14px}.direct-number{font-size:28px}.inner-page .btn{max-width:100%;white-space:normal}}
 @media(prefers-reduced-motion:reduce){.related-cards a{transition:none}.related-cards a:hover{transform:none}}
-/* Contatti richiudibili, con il centro dello schermo libero. */
-.contact-floating{position:fixed;right:24px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:12;width:88px}
-.contact-toggle{width:88px;min-height:68px;padding:10px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--navy);color:white;border:2px solid white;border-radius:22px;box-shadow:0 5px 24px #102a4d30;cursor:pointer;transition:background .2s,box-shadow .2s}
-.contact-toggle:hover,.contact-toggle[aria-expanded="true"]{background:var(--blue);box-shadow:0 8px 28px #102a4d38}
-.contact-toggle span{font-size:14px;font-weight:700;line-height:1.2}.contact-toggle-icon{width:24px;height:24px}
-.contact-panel{position:absolute;right:0;bottom:82px;width:min(336px,calc(100vw - 48px));padding:22px;background:white;color:var(--ink);border:1px solid #dce3eb;border-radius:20px;box-shadow:0 16px 48px #102a4d2b;max-height:calc(100dvh - 180px);overflow:auto;animation:contact-appear .2s ease-out}
-.contact-panel[hidden],.scroll-top[hidden]{display:none}
-.contact-panel-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
-.contact-panel-heading span{font-size:14px;color:var(--muted)}.contact-panel-heading h2{font-size:25px;line-height:1.2;letter-spacing:-.5px;margin:3px 0 0}
-.contact-close{min-width:44px;height:44px;border:0;border-radius:50%;color:var(--navy);background:#f2f5f8;cursor:pointer;display:grid;place-items:center}.contact-close svg{width:20px;height:20px}
-.contact-phone,.contact-whatsapp summary{display:flex;gap:14px;align-items:center;padding:14px;border:1px solid #dfe6ee;border-radius:12px;min-height:72px;cursor:pointer;text-decoration:none;font-size:16px}
-.contact-phone{background:#f0f4f9;margin-bottom:10px}.contact-phone:hover{background:#e5edf7}
-.contact-action-icon{display:grid;place-items:center;width:36px;height:36px;flex-shrink:0}.contact-action-icon svg{width:26px;height:26px}
-.contact-phone strong,.contact-whatsapp strong{display:block;font-size:16px;line-height:1.4}.contact-phone small,.contact-whatsapp small{display:block;font-size:14px;font-weight:400;line-height:1.5;margin-top:2px;color:#4b627a}
-.contact-whatsapp{border:0}.contact-whatsapp summary{list-style:none;background:#ebf7ef;border-color:#d2e8d9;color:#106637}.contact-whatsapp summary::-webkit-details-marker{display:none}.contact-whatsapp summary:hover{background:#dff0e5}.contact-whatsapp small{color:#376b4b}
-.whatsapp-numbers{padding-top:6px}.whatsapp-numbers a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:50px;padding:12px 4px;font-size:16px;color:#106637;border-bottom:1px solid #e2ece5}.whatsapp-numbers a:last-child{border:0}.whatsapp-numbers a:hover{text-decoration:underline}.whatsapp-numbers a span{font-size:14px}
+.contact-floating {
+  position: fixed;
+  right: 24px;
+  bottom: calc(18px + env(safe-area-inset-bottom));
+  z-index: 12;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.contact-floating .contact-toggle, .contact-floating .contact-chat {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 46px; gap: 7px; border: 1px solid #fff; border-radius: 24px;
+  box-shadow: 0 3px 14px #102a4d26; cursor: pointer;
+}
+.contact-floating .contact-toggle { width: 46px; padding: 0; color: #173753; background: white; border-color: #b6c8d2; }
+.contact-toggle:hover, .contact-toggle[aria-expanded="true"] { background: #e8eff4; }
+.contact-floating .contact-chat { padding: 0 16px; color: white; background: #146748; font-size: 16px; font-weight: 650; text-decoration: none; }
+.contact-floating .contact-chat:hover { background: #0c5139; }
+.contact-toggle-icon, .contact-chat svg { width: 22px; height: 22px; }
+.contact-panel { position: absolute; right: 0; bottom: calc(100% + 10px); width: min(320px,calc(100vw - 32px)); padding: 18px; background: white; color: #102a4d; border: 1px solid #d5dfe6; border-radius: 16px; box-shadow: 0 12px 40px #102a4d26; max-height: calc(100dvh - 120px); overflow: auto; }
+.contact-panel[hidden],.scroll-top[hidden] { display: none; }
+.contact-panel-heading, .contact-phone { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.contact-panel-heading h2 { font-size: 20px; margin: 0; }
+.contact-close { width:44px; height:44px; border:0; border-radius:50%; background:#f2f5f8; cursor:pointer; font-size:24px; color:#102a4d; }
+.contact-phone { min-height:50px; border-top:1px solid #dce5eb; font-size:16px; color:#163957; }
+.contact-phone span { text-decoration:underline; text-underline-offset:3px; }
+.contact-floating :focus-visible { outline: 3px solid #e7764f; outline-offset: 3px; }
 .scroll-top{position:fixed;left:24px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:11;width:48px;height:48px;padding:0;border:1px solid #d1dce6;border-radius:50%;background:#fffffff5;color:var(--navy);box-shadow:0 4px 16px #102a4d19;cursor:pointer;display:grid;place-items:center;animation:contact-appear .2s ease-out}.scroll-top svg{width:23px;height:23px}.scroll-top:hover{background:#eef3f8}
 @keyframes contact-appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 .footer{padding-bottom:116px}
 @media(max-width:760px){.contact-floating{right:16px;bottom:calc(14px + env(safe-area-inset-bottom))}.scroll-top{left:16px;bottom:calc(22px + env(safe-area-inset-bottom))}.contact-panel{padding:20px}.footer{padding-bottom:calc(116px + env(safe-area-inset-bottom))}}
-@media(prefers-reduced-motion:reduce){.contact-panel,.scroll-top{animation:none}.contact-toggle{transition:none}}
+@media(prefers-reduced-motion:reduce){.contact-panel,.scroll-top{animation:none}.contact-chat{transition:none}}
 /* Composizione originale: piccoli dettagli della cabina e riduzione su telefono. */
 .lift-cabin{--lift-step:82;left:52px;top:10px;width:116px;height:172px;transform:translateY(164px)}
 .lift-cabin-display{position:absolute;top:0;left:50%;transform:translateX(-50%);width:36px;height:12px;border-radius:2px;background:#07182d;color:#ffb085;font:700 9px/12px Arial,sans-serif;text-align:center;letter-spacing:1px;z-index:3}
@@ -233,3 +244,46 @@
  .lift-floor[data-floor="0"]{top:215px}.lift-floor[data-floor="1"]{top:149px}.lift-floor[data-floor="2"]{top:83px}
  .lift-controls{gap:7px}.lift-pause{padding:0 10px}
 }
+/* Estensione dei componenti esistenti: fotografie dei lavori e fasi. */
+.installation-phases,.home-project-teaser{background:#edf2f5}
+.phase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:32px 0 0}
+.phase-grid li{padding:28px;background:white;border:1px solid #d8e0e7;border-radius:20px}
+.phase-index{color:#a85136;font-size:30px;font-weight:700}.phase-grid h3{font-size:23px}.phase-grid p{margin-bottom:0}
+.brand-list{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.brand-list li{padding:14px 20px;background:#edf2f5;border:1px solid #d8e0e7;border-radius:10px;color:#173e63;font-size:18px;font-weight:700}
+.project-summary{background:var(--navy);color:white;padding:34px;border-radius:22px}.project-summary>span{color:#ffbd9f;font-size:16px}.project-summary p{color:#e0e8f1}.project-summary .text-link{color:white}
+.service-work .work-card:only-child{grid-column:1/-1}
+.header-inner{position:relative}
+.nav-services summary{display:flex;align-items:center;gap:.55em;min-height:44px;cursor:pointer;list-style:none}
+.nav-services summary::-webkit-details-marker{display:none}
+.nav-services summary::after{content:"";width:.43em;height:.43em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-top:-.25em}
+.nav-services[open] summary::after{transform:rotate(225deg);margin-top:.25em}
+.nav-services[open] summary,.in-services{color:#a73620}
+.nav-service-panel{position:absolute;right:0;top:calc(100% - 4px);width:min(780px,100%);padding:18px 24px 22px;border:1px solid var(--line);border-top:3px solid var(--blue);background:white;box-shadow:0 14px 30px #102a4d20;border-radius:0 0 12px 12px;max-height:calc(100dvh - 125px);overflow:auto}
+.nav-service-panel .nav-overview{display:inline-flex;align-items:center;min-height:44px;color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.nav-service-groups,.service-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.nav-service-group{border-top:1px solid var(--line);padding-top:14px}
+.nav-service-group strong{display:block;color:var(--navy);margin-bottom:6px}
+.nav-service-group ul,.catalog-group ul{list-style:none;margin:0;padding:0}
+.nav-service-group a{display:flex;align-items:center;min-height:44px;padding:6px 2px;font-weight:400;line-height:1.35}
+.nav-service-group a:hover,.catalog-group a:hover h3{color:#a73620;text-decoration:underline}
+.catalog-heading{padding-bottom:28px}.catalog-heading .opening-intro{max-width:64ch;margin-bottom:0}
+.service-catalog,.works-photos{padding:8px 0 64px}
+.catalog-group,.works-photos section{border-top:3px solid var(--blue);padding-top:18px}
+.catalog-group h2,.works-photos h2{font-size:24px;line-height:1.2;margin:0 0 12px}
+.catalog-group li+li{border-top:1px solid var(--line)}
+.catalog-group a{display:block;padding:16px 0}.catalog-group h3{font-size:18px;color:var(--blue);margin:0 0 5px}.catalog-group p,.works-photos figcaption{color:var(--muted);line-height:1.55;margin:0}
+.works-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.works-photos figure{margin:20px 0 14px}.works-photos img{width:100%;height:clamp(220px,32vw,430px);object-fit:cover;border-radius:12px}.works-photos figcaption{margin-top:8px}
+.work-reference{padding:20px 0 30px}
+@media(max-width:960px){
+ .site-header:has(.nav.is-open){z-index:20}
+ .header-inner{position:static}
+ .nav.is-open{max-height:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
+ .nav-services summary{min-height:48px;justify-content:space-between;border-bottom:1px solid var(--line);padding-right:5px}
+ .nav-service-panel{position:static;width:100%;max-height:none;overflow:visible;box-shadow:none;border:0;background:#f4f6f8;padding:6px 16px 14px}
+ .nav-service-groups{grid-template-columns:1fr;gap:10px}
+}
+@media(max-width:760px){.service-catalog,.works-photos{grid-template-columns:1fr;gap:28px}.works-photos img{height:auto}}
+@media(max-width:1000px){.phase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.phase-grid{grid-template-columns:minmax(0,1fr);gap:20px}.phase-grid li,.project-summary{padding:24px}.brand-list{gap:10px}.brand-list li{font-size:16px;padding:12px 16px}}
