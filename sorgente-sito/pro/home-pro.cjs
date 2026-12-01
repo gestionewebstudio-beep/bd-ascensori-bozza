@@ -24,7 +24,7 @@ const serviziEdificio = [
 const elenco = voci => `<ul class="h-list">${voci.map(([id, t, d]) => `<li><a href="${R}servizi/${id}/"><strong>${t}</strong><span class="h-list-desc">${d}</span></a></li>`).join('')}</ul>`;
 
 const faqHome = [
-  ['In quale zona lavorate?', 'A Napoli e in tutta la provincia. La sede è a Casoria, in Via Giulio Pastore 17. Se l’edificio è fuori provincia, chiamaci e vediamo.'],
+  ['In quale zona lavorate?', 'A Napoli e in tutta la provincia. Il nostro ufficio è a Casoria, in Via J. F. Kennedy 64. Se l’edificio è fuori provincia, chiamaci e vediamo.'],
   ['Seguite anche ascensori installati da altre ditte?', 'Sì. Lavoriamo su ascensori elettrici e oleodinamici di marche diverse, compresi quelli che non abbiamo installato noi.'],
   ['Nel mio palazzo non c’è l’ascensore: si può mettere?', 'Possiamo valutare un’installazione nel vano scala oppure all’esterno, in base agli spazi e agli accessi disponibili. La fattibilità si verifica durante il sopralluogo.'],
   ['L’ascensore è fermo: che cosa devo fare?', 'Chiama lo 081 7588070 e dicci comune, indirizzo, quale ascensore (se ce n’è più di uno) e che cosa è successo.'],
@@ -194,7 +194,7 @@ function homePro(cabina) {
       <dl class="h-contact-list">
         <div><dt>Ufficio</dt><dd><a href="tel:${TEL}">${NUM}</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">338 9017297</a></dd></div>
-        <div><dt>Sede</dt><dd>Via Giulio Pastore, 17<br>80026 Casoria (NA)</dd></div>
+        <div><dt>Ufficio</dt><dd>Via J. F. Kennedy, 64<br>80026 Casoria (NA)</dd></div>
       </dl>
     </div>
   </section>

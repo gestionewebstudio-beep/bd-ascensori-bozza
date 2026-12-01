@@ -119,7 +119,7 @@ const topline = `<div class="topline pro-topline"><div class="wrap"><span>Casori
 
 const footer = R => `<footer class="footer pro-footer"><div class="wrap pro-footer-grid">
   <div class="pro-footer-brand"><strong>${azienda.nome}</strong><p>Installiamo ascensori e teniamo in funzione quelli che ci sono già. A Napoli e in provincia, da più di trent’anni.</p>
-    <address><span>${azienda.via}</span><span>${azienda.cap} ${azienda.comune} (${azienda.provincia})</span><a href="tel:${azienda.telefono}">Ufficio ${azienda.telefonoLeggibile}</a>${azienda.cellulari.map(([t, l]) => `<a href="tel:${t}">Cell. ${l}</a>`).join('')}<a href="mailto:${azienda.email}">${azienda.email}</a></address></div>
+    <address><span>Ufficio: ${azienda.viaUfficio}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})</span><span>Sede legale: ${azienda.via}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})</span><a href="tel:${azienda.telefono}">Ufficio ${azienda.telefonoLeggibile}</a>${azienda.cellulari.map(([t, l]) => `<a href="tel:${t}">Cell. ${l}</a>`).join('')}<a href="mailto:${azienda.email}">${azienda.email}</a></address></div>
   <nav aria-label="Servizi"><strong>Servizi</strong>${Object.entries(servizi).map(([id, n]) => `<a href="${R}servizi/${id}/">${n}</a>`).join('')}</nav>
   <nav aria-label="Azienda"><strong>Azienda</strong><a href="${R}azienda/">Chi siamo</a><a href="${R}come-lavoriamo/">Come lavoriamo</a><a href="${R}lavori/">Lavori realizzati</a><a href="${R}guide/">Guide</a><a href="${R}contatti/">Contatti</a></nav>
 </div><div class="wrap footer-meta pro-footer-meta"><p>© ${new Date().getFullYear()} ${azienda.nome} · P. IVA ${azienda.piva}</p><a class="back-top" href="#inizio">Torna in alto</a></div></footer>`;
@@ -164,7 +164,7 @@ const organizzazione = {
   logo: SITO + '/assets/img/logo.webp', image: SITO + '/assets/img/struttura-ascensore-esterno-napoli-intera.webp',
   description: 'Installazione, manutenzione, riparazione e ammodernamento di ascensori a Napoli e provincia. Piattaforme elevatrici, servoscala, montacarichi, automazione cancelli e citofonia.',
   telephone: '+39 081 7588070', email: azienda.email, vatID: 'IT' + azienda.piva,
-  address: { '@type': 'PostalAddress', streetAddress: azienda.via, postalCode: azienda.cap, addressLocality: azienda.comune, addressRegion: azienda.provincia, addressCountry: 'IT' },
+  address: { '@type': 'PostalAddress', streetAddress: azienda.viaUfficio, postalCode: azienda.cap, addressLocality: azienda.comune, addressRegion: azienda.provincia, addressCountry: 'IT' },
   areaServed: [{ '@type': 'City', name: 'Napoli' }, { '@type': 'AdministrativeArea', name: 'Città metropolitana di Napoli' }],
   contactPoint: [{ '@type': 'ContactPoint', telephone: '+39 081 7588070', contactType: 'customer service', areaServed: 'IT', availableLanguage: 'it' }],
   knowsAbout: ['Installazione ascensori', 'Ascensori esterni', 'Manutenzione ascensori', 'Riparazione ascensori', 'Ammodernamento ascensori', 'Piattaforme elevatrici', 'Servoscala', 'Montacarichi', 'Automazione cancelli', 'Videocitofoni'],

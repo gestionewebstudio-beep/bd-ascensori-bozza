@@ -191,8 +191,8 @@ const pagineAzienda = {
       </div>
       <div class="recapiti-dettagli" id="sede-email">
         <section><h2>Email</h2><a class="contact-email" href="mailto:brasiellodomenico@gmail.com">brasiellodomenico@gmail.com</a></section>
-        <section><h2>Sede di Casoria</h2><address>Via Giulio Pastore 17<br>80026 Casoria (NA)</address>
-          <a class="recapito-mappa" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Giulio%20Pastore%2017%2C%2080026%20Casoria%20NA" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
+        <section><h2>Ufficio di Casoria</h2><address>Via J. F. Kennedy 64<br>80026 Casoria (NA)</address>
+          <a class="recapito-mappa" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
         </section>
       </div>
     </div>
@@ -203,7 +203,7 @@ const descrizioniAzienda = {
   'azienda/': 'B.D. Ascensori S.r.l., con sede a Casoria e oltre trent’anni di attività nel settore. Ascensori, automazioni e citofonia a Napoli e provincia.',
   'come-lavoriamo/': 'Come lavora B.D. Ascensori: sopralluogo, progetto, preventivo, installazione e documentazione dell’impianto. Manutenzione e assistenza a Napoli e provincia.',
   'lavori/': 'Le foto degli ascensori realizzati da B.D. Ascensori. Due impianti esterni con vano vetrato o rivestito in pannelli grigi e un ascensore interno accanto alla scala.',
-  'contatti/': 'Contatta B.D. Ascensori: 081 7588070, WhatsApp ed email. Sede in Via Giulio Pastore 17 a Casoria. Sopralluoghi, installazioni e assistenza a Napoli e provincia.'
+  'contatti/': 'Contatta B.D. Ascensori: 081 7588070, WhatsApp ed email. Ufficio in Via J. F. Kennedy 64 a Casoria. Sopralluoghi, installazioni e assistenza a Napoli e provincia.'
 };
 
 module.exports = { pagineAzienda, descrizioniAzienda };

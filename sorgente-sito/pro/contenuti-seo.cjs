@@ -7,6 +7,7 @@ const azienda = {
   nomeBreve: 'B.D. Ascensori',
   alternativi: ['BD Ascensori', 'B.D. Ascensori'],
   via: 'Via Giulio Pastore, 17',
+  viaUfficio: 'Via J. F. Kennedy, 64',
   cap: '80026',
   comune: 'Casoria',
   provincia: 'NA',
@@ -29,7 +30,7 @@ const inBreve = {
   },
   'azienda/': {
     testo: 'Siamo un’impresa di Casoria e lavoriamo sugli ascensori da più di trent’anni. Seguiamo impianti elettrici e oleodinamici di marche diverse, anche quelli installati da altre ditte.',
-    punti: [['Esperienza', 'Oltre 30 anni nel settore'], ['Sede', 'Via Giulio Pastore 17, Casoria'], ['Impianti', 'Elettrici e oleodinamici, multimarca'], ['Telefono', '081 7588070']]
+    punti: [['Esperienza', 'Oltre 30 anni nel settore'], ['Ufficio', 'Via J. F. Kennedy 64, Casoria'], ['Impianti', 'Elettrici e oleodinamici, multimarca'], ['Telefono', '081 7588070']]
   },
   'come-lavoriamo/': {
     testo: 'Si comincia con una telefonata: ci dici dove si trova l’edificio e che cosa serve. Poi veniamo a vedere, ti proponiamo l’intervento e lo eseguiamo, consegnando la documentazione.',
@@ -37,7 +38,7 @@ const inBreve = {
   },
   'contatti/': {
     testo: 'Per contattare B.D. Ascensori chiama l’ufficio di Casoria allo 081 7588070, scrivi su WhatsApp al 338 9017297 o invia un’email. Indica comune, indirizzo e il lavoro da svolgere.',
-    punti: [['Ufficio', '081 7588070'], ['Cellulare', '338 9017297'], ['Sede', 'Via Giulio Pastore 17, 80026 Casoria (NA)'], ['Zona', 'Napoli e provincia']]
+    punti: [['Ufficio', '081 7588070'], ['Cellulare', '338 9017297'], ['Ufficio', 'Via J. F. Kennedy 64, 80026 Casoria (NA)'], ['Zona', 'Napoli e provincia']]
   },
   'lavori/': {
     testo: 'Qui mostriamo alcuni ascensori che abbiamo realizzato in edifici esistenti: com’era la situazione e che cosa abbiamo costruito.',
