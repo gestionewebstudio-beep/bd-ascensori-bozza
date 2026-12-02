@@ -13,7 +13,7 @@ const { pagineAzienda, descrizioniAzienda } = require('../anteprime/home-mobile/
 const { paginaGuida, paginaIndiceGuide, approfondimenti } = require('../anteprime/home-mobile/guide-complete.cjs');
 const bozza = path.resolve(__dirname, '../bozza');
 const leggi = nome => fs.readFileSync(path.join(bozza, nome), 'utf8');
-const percorsi = [...JSON.parse(leggi('pagine.json')), 'servizi/guasti-riparazioni/', percorsoCantiere, 'guide/', ...Object.keys(guide).map(id => 'guide/' + id + '/')];
+const percorsi = [...JSON.parse(leggi('pagine.json')).filter(r => r !== 'servizi/servoscala-montascale/'), 'servizi/guasti-riparazioni/', percorsoCantiere, 'guide/', ...Object.keys(guide).map(id => 'guide/' + id + '/')];
 const immagini = new Map();
 const nuoviServizi = { ...pagineServizi, ...pagineAscensori };
 const titoliPagina = {
@@ -26,11 +26,11 @@ const titoliPagina = {
 };
 const descrizioni = {
   ...descrizioniAzienda,
-  '': 'Installazione, manutenzione, riparazione e ammodernamento ascensori a Napoli e provincia. BD Ascensori, con sede a Casoria. Impianti interni ed esterni.',
-  'servizi/': 'Ascensori, piattaforme elevatrici, montascale, montacarichi, automazioni e citofonia: consulta i servizi di BD Ascensori a Napoli e provincia.',
+  '': 'Installazione, manutenzione e riparazione ascensori in Campania. B.D. Ascensori ha sede a Casoria e opera nelle aree di Napoli, Caserta e Avellino.',
+  'servizi/': 'Ascensori, piattaforme elevatrici, montacarichi, automazioni e citofonia: scopri i servizi di B.D. Ascensori in Campania.',
   'servizi/installazione-ascensori/': 'Installazione di ascensori interni ed esterni per case, condomini e aziende a Napoli e provincia. Sopralluogo, progetto, opere e documentazione.',
   'servizi/manutenzione-assistenza/': 'Manutenzione ascensori a Napoli e provincia per condomini, privati e aziende. Richiedi un preventivo per il tuo impianto elettrico o oleodinamico.',
-  'servizi/guasti-riparazioni/': 'Ascensore fermo o porte bloccate? Chiama lo 081 7588070 per segnalare il guasto. Riparazioni multimarca a Napoli e provincia, con sede a Casoria.',
+  'servizi/guasti-riparazioni/': 'Assistenza ascensori 24 ore su 24 per guasti ed emergenze. Dalla sede di Casoria interveniamo in Campania anche su impianti installati da altre aziende.',
   'servizi/ammodernamento-ascensori/': 'Ammodernamento di ascensori a Napoli e in provincia. Rinnovo degli interni della cabina, sostituzione delle porte automatiche e del quadro di manovra.',
   'servizi/ascensori-esterni/': 'Installazione di ascensori esterni per case e condomini a Napoli e in provincia. Dal sopralluogo al montaggio del vano e della cabina, fino alla documentazione dell’impianto.',
   'guide/': 'Guide per chi deve installare un ascensore, confrontare due preventivi di manutenzione o rinnovare gli interni della cabina.',
@@ -62,7 +62,14 @@ function pagina(percorso) {
     nuovoMain = corpo.match(/<main\b[\s\S]*?<\/main>/)[0].replace(
       'alt="Ascensore in un ambiente interno: fotografia di B.D. Ascensori"',
       'alt="Ascensore con struttura vetrata all’interno di un edificio"'
-    );
+    ).replace(
+      'La nostra sede è a Casoria; operiamo a Napoli e in tutta la provincia, dal centro città ai comuni del territorio.',
+      'La nostra sede è a Casoria e operiamo in Campania.'
+    ).replace(
+      '<h2>Napoli e tutta la provincia</h2><p>Seguiamo richieste da Napoli centro e dai comuni della provincia. Per interventi in altre zone, indica il comune quando ci contatti: valuteremo la richiesta.</p>',
+      '<h2>La nostra area di intervento</h2><p>Dalla sede di Casoria seguiamo installazioni, manutenzioni e riparazioni in Campania, nelle aree di Napoli, Caserta e Avellino.</p>'
+    ).replace('miniascensori, montascale, montacarichi', 'miniascensori, montacarichi')
+      .replace('<a href="../servizi/servoscala-montascale/"><strong>Servoscala e montascale</strong><span>Vedi il servizio</span></a>', '');
   }
   if (percorso === 'come-lavoriamo/') {
     nuovoMain = corpo.match(/<main\b[\s\S]*?<\/main>/)[0].replace(
@@ -102,7 +109,7 @@ function pagina(percorso) {
   return { titolo, descrizione, classe: percorso ? classe : 'home-percorsi', html };
 }
 
-const interazioni = leggi('assets/site.js').replace('paused=true;syncPause();goToFloor', 'started=true;paused=true;syncPause();goToFloor')
+const interazioni = leggi('assets/site.js').replace('"servoscala-montascale":"Servoscala e montascale",', '').replace('paused=true;syncPause();goToFloor', 'started=true;paused=true;syncPause();goToFloor')
   .replace('const serviceLabels={', 'const serviceLabels={"guasti-riparazioni":"Guasti e riparazioni ascensori",');
 const font = path.join(__dirname, '../anteprime/home-mobile/dm-sans-latin.woff2');
 const cssBase = leggi('assets/site.css') + ['variante.css', 'composizione.css', 'pagine-complete.css', 'navigazione-editoriale.css', 'ascensori-completi.css', 'servizi-completi.css', 'pagine-azienda.css', 'guide-complete.css', 'confronto-installazione.css', 'indice-servizi.css', 'schede-e-pulsanti.css'].map(nome => fs.readFileSync(path.join(__dirname, '../anteprime/home-mobile', nome), 'utf8')).join('\n');

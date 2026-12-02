@@ -10,9 +10,6 @@ const famiglie = {
   'Piattaforme elevatrici e miniascensori': [
     ['piattaforme-elevatrici', 'Piattaforme elevatrici e miniascensori', 'Per superare i gradini all’ingresso o collegare in verticale i piani di casa.']
   ],
-  'Servoscala e montascale': [
-    ['servoscala-montascale', 'Servoscala e montascale', 'La poltroncina o la pedana segue la rampa e permette di salire da seduti o in carrozzina.']
-  ],
   'Montacarichi': [['montacarichi', 'Montacarichi', 'Per spostare merci e carrelli tra i piani di un magazzino, di un negozio o di un’azienda.']],
   'Automazione cancelli e accessi': [
     ['automatismi', 'Automazione cancelli e accessi', 'Motori, comandi e dispositivi di sicurezza per cancelli, porte da garage e serrande.']
@@ -29,7 +26,7 @@ const posizioniAscensore = [
 
 const gruppiServizi = {
   ascensori: famiglie.Ascensori.filter(([id]) => id !== 'ascensori-esterni'),
-  sollevamento: [...famiglie['Piattaforme elevatrici e miniascensori'], ...famiglie['Servoscala e montascale'], ...famiglie.Montacarichi],
+  sollevamento: [...famiglie['Piattaforme elevatrici e miniascensori'], ...famiglie.Montacarichi],
   accessi: [...famiglie['Automazione cancelli e accessi'], ...famiglie['Citofoni e videocitofoni']]
 };
 

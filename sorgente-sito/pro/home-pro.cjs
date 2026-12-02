@@ -4,7 +4,7 @@
 'use strict';
 const R = '@@ROOT@@';
 const TEL = '+390817588070';
-const NUM = '081 7588070';
+const NUM = '+39 081 758 8070';
 
 // I servizi in due colonne: a sinistra gli ascensori, a destra gli altri impianti.
 const serviziAscensori = [
@@ -16,7 +16,6 @@ const serviziAscensori = [
 ];
 const serviziEdificio = [
   ['piattaforme-elevatrici', 'Piattaforme e miniascensori', 'Per i gradini dell’ingresso o i piani di casa.'],
-  ['servoscala-montascale', 'Servoscala e montascale', 'Salire le scale seduti o in carrozzina.'],
   ['montacarichi', 'Montacarichi', 'Merci e carrelli da un piano all’altro.'],
   ['automatismi', 'Cancelli e automazioni', 'Motori e comandi per cancelli, garage e serrande.'],
   ['citofoni-videocitofoni', 'Citofoni e videocitofoni', 'Impianti nuovi, riparazioni, pulsantiere.']
@@ -24,10 +23,10 @@ const serviziEdificio = [
 const elenco = voci => `<ul class="h-list">${voci.map(([id, t, d]) => `<li><a href="${R}servizi/${id}/"><strong>${t}</strong><span class="h-list-desc">${d}</span></a></li>`).join('')}</ul>`;
 
 const faqHome = [
-  ['In quale zona lavorate?', 'A Napoli e in tutta la provincia. Il nostro ufficio è a Casoria, in Via J. F. Kennedy 64. Se l’edificio è fuori provincia, chiamaci e vediamo.'],
+  ['In quale zona lavorate?', 'La nostra sede è a Casoria. Operiamo in Campania, nelle aree di Napoli, Caserta e Avellino.'],
   ['Seguite anche ascensori installati da altre ditte?', 'Sì. Lavoriamo su ascensori elettrici e oleodinamici di marche diverse, compresi quelli che non abbiamo installato noi.'],
   ['Nel mio palazzo non c’è l’ascensore: si può mettere?', 'Possiamo valutare un’installazione nel vano scala oppure all’esterno, in base agli spazi e agli accessi disponibili. La fattibilità si verifica durante il sopralluogo.'],
-  ['L’ascensore è fermo: che cosa devo fare?', 'Chiama lo 081 7588070 e dicci comune, indirizzo, quale ascensore (se ce n’è più di uno) e che cosa è successo.'],
+  ['L’ascensore è fermo: che cosa devo fare?', 'Puoi chiamarci 24 ore su 24 al +39 081 758 8070. Indicaci l’indirizzo dell’impianto e dicci se ci sono persone in cabina.'],
   ['Quanto costa un ascensore esterno?', 'Dipende da quante fermate servono, dal tipo di impianto, dalla struttura del vano, dalle finiture e dalle opere sull’edificio. Per questo il preventivo si fa dopo aver visto il posto.']
 ];
 
@@ -48,7 +47,7 @@ function homePro(cabina) {
         <div class="h-hero-text">
           <p class="h-over">Impresa di ascensori · Casoria (NA)</p>
           <h1 id="hero-title">Installazione e manutenzione ascensori a Napoli e provincia.</h1>
-          <p class="h-lead">Realizziamo ascensori interni ed esterni per abitazioni, condomini e aziende. Seguiamo anche la manutenzione, le riparazioni e l’ammodernamento degli impianti esistenti.</p>
+          <p class="h-lead">Realizziamo ascensori interni ed esterni per abitazioni, condomini e aziende. Dalla sede di Casoria operiamo in Campania, occupandoci anche di manutenzione, riparazioni e ammodernamento.</p>
           <div class="h-actions">
             <a class="pro-btn pro-btn-primary" href="tel:${TEL}">Chiama ${NUM}</a>
             <a class="pro-btn pro-btn-line" href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>
@@ -62,7 +61,7 @@ function homePro(cabina) {
   <section class="h-proof" aria-label="B.D. Ascensori in breve">
     <div class="wrap h-proof-grid">
       <div class="h-proof-item"><strong>30+</strong><div><b>Anni di esperienza</b><span>Nel settore degli impianti elevatori</span></div></div>
-      <div class="h-proof-item"><strong>24h</strong><div><b>Assistenza telefonica</b><span>Per segnalare guasti</span></div></div>
+      <div class="h-proof-item"><strong>24h</strong><div><b>Assistenza</b><span>Anche per le emergenze</span></div></div>
       <div class="h-proof-item"><strong>Gratuito</strong><div><b>Sopralluogo</b><span>Per valutare spazi e interventi</span></div></div>
     </div>
   </section>
@@ -113,10 +112,9 @@ function homePro(cabina) {
   <section class="h-more" id="cosa-facciamo" data-piano="Servizi" aria-labelledby="titolo-servizi">
     <div class="wrap">
       <div class="h-head"><div><h2 id="titolo-servizi" class="h-title">Altri servizi per il tuo edificio</h2></div>
-        <p>Piattaforme elevatrici, servoscala, montacarichi, automazioni e citofonia.</p></div>
+        <p>Piattaforme elevatrici, montacarichi, automazioni e citofonia.</p></div>
       <ul class="h-more-list">
         <li class="h-more-card"><a class="h-more-link" href="${R}servizi/piattaforme-elevatrici/"><h3>Piattaforme elevatrici e miniascensori</h3><p>Per superare dislivelli e collegare i piani.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
-        <li class="h-more-card"><a class="h-more-link" href="${R}servizi/servoscala-montascale/"><h3>Servoscala e montascale</h3><p>Soluzioni a seduta o a pedana per le scale.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
         <li class="h-more-card"><a class="h-more-link" href="${R}servizi/montacarichi/"><h3>Montacarichi</h3><p>Per spostare carichi tra piani diversi.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
         <li class="h-more-card"><a class="h-more-link" href="${R}servizi/automatismi/"><h3>Automazione cancelli e accessi</h3><p>Cancelli, serrande, porte e barriere automatiche.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
         <li class="h-more-card"><a class="h-more-link" href="${R}servizi/citofoni-videocitofoni/"><h3>Citofoni e videocitofoni</h3><p>Impianti citofonici e videocitofonici, nuovi o da rinnovare.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
@@ -176,25 +174,25 @@ function homePro(cabina) {
 
   <section class="pro-faq pro-faq-bianco" id="domande" data-piano="Domande" aria-labelledby="faq-titolo">
     <div class="wrap pro-faq-grid">
-      <div><h2 id="faq-titolo" class="h-title">Domande che ci fanno spesso</h2><p class="pro-faq-note">Se la tua non c’è, chiama lo <a href="tel:${TEL}">${NUM}</a>.</p></div>
-      <div class="question-list">${faqHome.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div>
+      <div><h2 id="faq-titolo" class="h-title">Domande frequenti</h2><p class="pro-faq-note">Per altre informazioni puoi chiamarci al <a href="tel:${TEL}">${NUM}</a>.</p></div>
+      <div class="question-list">${faqHome.map(([q, a]) => `<details><summary>${q}</summary><p>${a.replace(NUM, `<a href="tel:${TEL}">${NUM}</a>`)}</p></details>`).join('')}</div>
     </div>
   </section>
 
   <section class="h-contact" id="parliamone" data-piano="Contatti" aria-labelledby="titolo-contatto">
     <div class="wrap h-contact-grid">
-      <div>
+      <div class="h-contact-intro">
         <h2 id="titolo-contatto" class="h-title">Parliamone.</h2>
-        <p>Dicci dove si trova l’edificio e che cosa ti serve.</p>
+        <p>Per informazioni, assistenza o un sopralluogo gratuito, chiamaci o scrivici.</p>
         <div class="h-actions">
           <a class="pro-btn pro-btn-primary" href="tel:${TEL}">Chiama ${NUM}</a>
           <a class="pro-btn pro-btn-line" href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>
         </div>
       </div>
       <dl class="h-contact-list">
-        <div><dt>Ufficio</dt><dd><a href="tel:${TEL}">${NUM}</a></dd></div>
+        <div><dt>Telefono</dt><dd><a href="tel:${TEL}">${NUM}</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">338 9017297</a></dd></div>
-        <div><dt>Ufficio</dt><dd>Via J. F. Kennedy, 64<br>80026 Casoria (NA)</dd></div>
+        <div><dt>Ufficio</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA">Via J. F. Kennedy, 64<br>80026 Casoria (NA)<span class="h-map-note">Apri in Google Maps</span></a></dd></div>
       </dl>
     </div>
   </section>

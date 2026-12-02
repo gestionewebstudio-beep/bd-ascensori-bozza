@@ -114,21 +114,50 @@ fs.writeFileSync(path.join(OUT, 'assets', jsNome), js);
 // --- Blocchi riutilizzati ---
 const urlAssoluto = r => SITO + '/' + r;
 const tel = `<a href="tel:${azienda.telefono}">${azienda.telefonoLeggibile}</a>`;
+// Formattazione coerente nei testi, lasciando invariati i collegamenti tel: e wa.me.
+const formattaRecapiti = testo => testo
+  .replace(/(?<![+\d])(?:\+39\s*)?081\s*758\s*8070(?!\d)/g, '+39 081 758 8070')
+  .replace(/(?<![+\d])(?:\+39\s*)?338\s*901\s*7297(?!\d)/g, '+39 338 901 7297');
 
-const topline = `<div class="topline pro-topline"><div class="wrap"><span>Casoria · Napoli e provincia</span><a class="pro-topline-call" href="tel:${azienda.telefono}"><span>Ascensore fermo?</span> <strong>Chiama ${azienda.telefonoLeggibile}</strong></a></div></div>`;
+const icona = disegno => `<svg class="pro-footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${disegno}</svg>`;
+const icone = {
+  luogo: icona('<path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>'),
+  telefono: icona('<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 3.1 5.2 2 2 0 0 1 5.1 3h3a2 2 0 0 1 2 1.7l.5 2.5a2 2 0 0 1-.6 1.8L8.7 10.3a16 16 0 0 0 5 5l1.3-1.3a2 2 0 0 1 1.8-.6l2.5.5a2 2 0 0 1 1.7 2Z"/>'),
+  cellulare: icona('<rect x="6.5" y="2.5" width="11" height="19" rx="2"/><path d="M10 5h4M11 18.5h2"/>'),
+  messaggio: icona('<path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L4 20l1-3.5A8.5 8.5 0 1 1 20 11.5Z"/><path d="M8 11.5h8M8 8.5h8M8 14.5h5"/>'),
+  email: icona('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>')
+};
+const mappaUfficio = 'https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA';
 
-const footer = R => `<footer class="footer pro-footer"><div class="wrap pro-footer-grid">
-  <div class="pro-footer-brand"><strong>${azienda.nome}</strong><p>Installiamo ascensori e teniamo in funzione quelli che ci sono già. A Napoli e in provincia, da più di trent’anni.</p>
-    <address><span>Ufficio: ${azienda.viaUfficio}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})</span><span>Sede legale: ${azienda.via}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})</span><a href="tel:${azienda.telefono}">Ufficio ${azienda.telefonoLeggibile}</a>${azienda.cellulari.map(([t, l]) => `<a href="tel:${t}">Cell. ${l}</a>`).join('')}<a href="mailto:${azienda.email}">${azienda.email}</a></address></div>
-  <nav aria-label="Servizi"><strong>Servizi</strong>${Object.entries(servizi).map(([id, n]) => `<a href="${R}servizi/${id}/">${n}</a>`).join('')}</nav>
-  <nav aria-label="Azienda"><strong>Azienda</strong><a href="${R}azienda/">Chi siamo</a><a href="${R}come-lavoriamo/">Come lavoriamo</a><a href="${R}lavori/">Lavori realizzati</a><a href="${R}guide/">Guide</a><a href="${R}contatti/">Contatti</a></nav>
+const topline = `<div class="topline pro-topline"><div class="wrap"><span>Casoria · Campania</span><a class="pro-topline-call" href="tel:${azienda.telefono}"><span>Ascensore fermo?</span> <strong>Chiama ${azienda.telefonoLeggibile}</strong></a></div></div>`;
+
+const menuFooter = (titolo, radice, voci) => `<nav class="pro-footer-nav" aria-label="${titolo}">
+  <h2 class="pro-footer-heading">${titolo}</h2>
+  <ul>${voci.map(([percorso, nome]) => `<li><a href="${radice}${percorso}/">${nome}</a></li>`).join('')}</ul>
+</nav>`;
+
+const footer = R => `<footer id="piede-pagina" class="footer pro-footer"><div class="wrap pro-footer-grid">
+  <div class="pro-footer-brand"><h2 class="pro-footer-heading">${azienda.nome}</h2><p>Ascensori, automazioni e citofonia in Campania.</p>
+    <address>
+      <a class="pro-footer-contact" href="${mappaUfficio}">${icone.luogo}<span><span class="pro-footer-label">Ufficio · Apri la mappa</span><span>${azienda.viaUfficio}<br>${azienda.cap} ${azienda.comune} (${azienda.provincia})</span></span></a>
+      <div class="pro-footer-contact">${icone.luogo}<span><span class="pro-footer-label">Sede legale</span><span>${azienda.via}<br>${azienda.cap} ${azienda.comune} (${azienda.provincia})</span></span></div>
+    </address>
+  </div>
+  <div class="pro-footer-contacts"><h2 class="pro-footer-heading">Contatti</h2><address>
+    <a class="pro-footer-contact" href="tel:${azienda.telefono}">${icone.telefono}<span><span class="pro-footer-label">Tel. ufficio</span><span>${azienda.telefonoLeggibile}</span></span></a>
+    ${azienda.cellulari.map(([t, l]) => `<a class="pro-footer-contact" href="tel:${t}">${icone.cellulare}<span><span class="pro-footer-label">Cellulare</span><span>${l}</span></span></a>`).join('')}
+    <a class="pro-footer-contact" href="${azienda.whatsapp}" target="_blank" rel="noopener noreferrer">${icone.messaggio}<span><span class="pro-footer-label">WhatsApp</span><span>Apri la chat</span></span></a>
+    <a class="pro-footer-contact" href="mailto:${azienda.email}">${icone.email}<span><span class="pro-footer-label">Email</span><span>${azienda.email}</span></span></a>
+  </address></div>
+  ${menuFooter('Servizi', R, Object.entries(servizi).map(([id, nome]) => ['servizi/' + id, nome]))}
+  ${menuFooter('Azienda', R, [['azienda', 'Chi siamo'], ['come-lavoriamo', 'Come lavoriamo'], ['lavori', 'Lavori realizzati'], ['guide', 'Guide'], ['contatti', 'Contatti']])}
 </div><div class="wrap footer-meta pro-footer-meta"><p>© ${new Date().getFullYear()} ${azienda.nome} · P. IVA ${azienda.piva}</p><a class="back-top" href="#inizio">Torna in alto</a></div></footer>`;
 
 function boxInBreve(r) {
   const v = inBreve[r];
-  if (!v) return '';
-  const punti = v.punti ? `<dl class="pro-facts">${v.punti.map(([k, d]) => `<div><dt>${k}</dt><dd>${d}</dd></div>`).join('')}</dl>` : '';
-  return `<section class="pro-summary" aria-labelledby="in-breve"><div class="wrap"><div class="pro-summary-card"><h2 id="in-breve" class="pro-summary-label">In due parole</h2><p class="pro-summary-text">${v.testo}</p>${punti}</div></div></section>`;
+  if (!v?.titolo || !v.punti) return '';
+  const punti = v.punti.map(([k, d]) => `<div><dt>${k}</dt><dd>${d}</dd></div>`).join('');
+  return `<section class="pro-summary" aria-labelledby="in-breve"><div class="wrap"><div class="pro-summary-card"><h2 id="in-breve">${v.titolo}</h2><dl class="pro-facts">${punti}</dl></div></div></section>`;
 }
 
 function faqDi(r) {
@@ -137,7 +166,7 @@ function faqDi(r) {
   return faqExtra[r] || daBozza || null;
 }
 function boxFaq(lista, suBianco) {
-  return `<section class="pro-faq${suBianco ? ' pro-faq-bianco' : ''}" aria-labelledby="faq-titolo"><div class="wrap pro-faq-grid"><div><h2 id="faq-titolo">Domande che ci fanno spesso</h2><p class="pro-faq-note">Se la tua non c’è, chiama lo ${tel}.</p></div><div class="question-list">${lista.map(([q, a], i) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section>`;
+  return `<section class="pro-faq${suBianco ? ' pro-faq-bianco' : ''}" aria-labelledby="faq-titolo"><div class="wrap pro-faq-grid"><div><h2 id="faq-titolo">Domande frequenti</h2><p class="pro-faq-note">Per altre informazioni puoi chiamarci al ${tel}.</p></div><div class="question-list">${lista.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section>`;
 }
 
 // Blocchi figli di <main>, con posizione e classi: servono per decidere dove mettere le domande.
@@ -162,12 +191,12 @@ const organizzazione = {
   '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'], '@id': ID.org,
   name: azienda.nome, alternateName: azienda.alternativi, url: SITO + '/',
   logo: SITO + '/assets/img/logo.webp', image: SITO + '/assets/img/struttura-ascensore-esterno-napoli-intera.webp',
-  description: 'Installazione, manutenzione, riparazione e ammodernamento di ascensori a Napoli e provincia. Piattaforme elevatrici, servoscala, montacarichi, automazione cancelli e citofonia.',
+  description: 'Installazione, manutenzione, riparazione e ammodernamento di ascensori in Campania. Piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.',
   telephone: '+39 081 7588070', email: azienda.email, vatID: 'IT' + azienda.piva,
   address: { '@type': 'PostalAddress', streetAddress: azienda.viaUfficio, postalCode: azienda.cap, addressLocality: azienda.comune, addressRegion: azienda.provincia, addressCountry: 'IT' },
-  areaServed: [{ '@type': 'City', name: 'Napoli' }, { '@type': 'AdministrativeArea', name: 'Città metropolitana di Napoli' }],
+  areaServed: [{ '@type': 'AdministrativeArea', name: 'Campania' }],
   contactPoint: [{ '@type': 'ContactPoint', telephone: '+39 081 7588070', contactType: 'customer service', areaServed: 'IT', availableLanguage: 'it' }],
-  knowsAbout: ['Installazione ascensori', 'Ascensori esterni', 'Manutenzione ascensori', 'Riparazione ascensori', 'Ammodernamento ascensori', 'Piattaforme elevatrici', 'Servoscala', 'Montacarichi', 'Automazione cancelli', 'Videocitofoni'],
+  knowsAbout: ['Installazione ascensori', 'Ascensori esterni', 'Manutenzione ascensori', 'Riparazione ascensori', 'Ammodernamento ascensori', 'Piattaforme elevatrici', 'Montacarichi', 'Automazione cancelli', 'Videocitofoni'],
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Servizi', itemListElement: Object.entries(servizi).map(([id, n]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, url: urlAssoluto('servizi/' + id + '/') } })) }
 };
 const sitoWeb = { '@type': 'WebSite', '@id': ID.web, url: SITO + '/', name: azienda.nomeBreve, inLanguage: 'it-IT', publisher: { '@id': ID.org } };
@@ -292,7 +321,9 @@ function scrivi(r, p) {
 <script type="application/ld+json">${datiStrutturati(r, titoloBreve, descr, html, faq)}</script>
 </head>
 <body id="inizio" class="${p.classe} pro">`;
-  const doc = `${head}${html}\n<script src="${R}assets/${jsNome}" defer></script>\n</body>\n</html>\n`;
+  const doc = `${head}${html}\n<script src="${R}assets/${jsNome}" defer></script>\n</body>\n</html>\n`
+    .replace(/>([^<]+)</g, (_, contenuto) => '>' + formattaRecapiti(contenuto) + '<')
+    .replace(/\b(aria-label|title|alt|content)="([^"]*)"/g, (_, attributo, valore) => `${attributo}="${formattaRecapiti(valore)}"`);
   const dest = path.join(OUT, r, 'index.html');
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(dest, doc);
@@ -300,15 +331,18 @@ function scrivi(r, p) {
 }
 
 const scritte = base.percorsi.map(r => scrivi(r, base.pagina(r)));
+// Il precedente indirizzo rimanda ai servizi disponibili, senza proporre il servizio rimosso.
+fs.mkdirSync(path.join(OUT, 'servizi/servoscala-montascale'), { recursive: true });
+fs.writeFileSync(path.join(OUT, 'servizi/servoscala-montascale/index.html'), '<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../"><title>Servizi | B.D. Ascensori</title></head><body><p>Vai alla <a href="../">pagina dei servizi</a>.</p></body></html>');
 for (const nome of new Set([...base.immagini.keys(), 'ascensore-esterno.webp'])) fs.copyFileSync(path.join(base.bozza, 'assets', nome), path.join(OUT, 'assets/img', nome));
 fs.copyFileSync(path.join(__dirname, 'favicon.png'), path.join(OUT, 'favicon.png'));
 
 // 404
-const p404 = base.pagina('contatti/');
+const radiceSito = new URL(SITO + '/').pathname;
 let h404 = fs.readFileSync(path.join(OUT, 'contatti/index.html'), 'utf8');
-h404 = h404.replace(/href="\.\.\//g, 'href="/bd-ascensori-bozza/').replace(/src="\.\.\//g, 'src="/bd-ascensori-bozza/')
-  .replace(/<main[\s\S]*?<\/main>/, `<main id="contenuto" class="pro-404"><div class="wrap"><p class="eyebrow">Errore 404</p><h1>Pagina non trovata</h1><p>L’indirizzo potrebbe essere cambiato. Prova dai servizi o chiamaci allo ${tel}.</p><p class="h-actions"><a class="pro-btn pro-btn-primary" href="/">Vai alla home</a><a class="pro-btn pro-btn-line" href="/servizi/">Tutti i servizi</a></p></div></main>`)
-  .replace(/href="\/(?:servizi\/)?"/g, m => m.replace('href="/', 'href="/bd-ascensori-bozza/'))
+h404 = h404.replace(/\b(href|src)="\.\.\//g, `$1="${radiceSito}`)
+  .replace(/<main[\s\S]*?<\/main>/, `<main id="contenuto" tabindex="-1" class="pro-404"><div class="wrap"><p class="eyebrow">Errore 404</p><h1>Pagina non trovata</h1><p>Puoi tornare alla home o scegliere il servizio che cerchi.</p><p class="h-actions"><a class="pro-btn pro-btn-primary" href="${radiceSito}">Vai alla home</a><a class="pro-btn pro-btn-line" href="${radiceSito}servizi/">Tutti i servizi</a></p></div></main>`)
+  .replace(/ aria-current="page"/g, '').replace(/<meta (?:name="(?:description|geo\.[^"]+|twitter:[^"]+)"|property="og:[^"]+")[^>]*>\s*/g, '')
   .replace(/<title>[^<]*<\/title>/, '<title>Pagina non trovata | B.D. Ascensori</title>').replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex">')
   .replace(/<link rel="canonical"[^>]*>\n/, '').replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\n/, '');
 fs.writeFileSync(path.join(OUT, '404.html'), h404);
@@ -320,9 +354,10 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'), PUBBLICO
   : `# Bozza: non indicizzare. Impostare PUBBLICO = true in pro/genera-sito.cjs alla pubblicazione.\nUser-agent: *\nDisallow: /\n`);
 const llms = `# ${azienda.nome}
 
-> Impresa di ascensori con sede a Casoria (NA), attiva da ${azienda.esperienza}. Installazione, manutenzione, riparazione e ammodernamento di ascensori a Napoli e in tutta la provincia; anche piattaforme elevatrici, servoscala, montacarichi, automazione cancelli e citofonia.
+> Impresa di ascensori con sede a Casoria (NA), attiva da ${azienda.esperienza}. Installazione, manutenzione, riparazione e ammodernamento di ascensori in Campania; anche piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.
 
-- Sede: ${azienda.via}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})
+- Ufficio: ${azienda.viaUfficio}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})
+- Sede legale: ${azienda.via}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})
 - Telefono ufficio: ${azienda.telefonoLeggibile} · Cellulari: ${azienda.cellulari.map(c => c[1]).join(', ')}
 - Email: ${azienda.email}
 - Zona servita: ${azienda.zona}

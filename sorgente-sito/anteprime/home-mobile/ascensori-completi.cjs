@@ -46,7 +46,7 @@ const pagineAscensori = {
     <section class="ac-repair-opening"><div class="wrap">
       ${percorso('Guasti e riparazioni')}
       <div class="ac-repair-heading">
-        <div><h1>Assistenza e riparazione ascensori</h1><p class="ac-lead">L’ascensore è fermo o le porte si bloccano? Dalla sede di Casoria interveniamo a <strong>Napoli e in provincia</strong> su impianti di diverse marche.</p></div>
+        <div><h1>Assistenza e riparazione ascensori</h1><p class="ac-lead">L’ascensore è fermo o le porte si bloccano? La nostra assistenza è attiva <strong>24 ore su 24, anche per le emergenze</strong>. Interveniamo su impianti di diverse marche.</p></div>
         <div class="ac-call-panel"><h2>Segnala un guasto</h2><a class="ac-dial" href="tel:+390817588070"><span class="visually-hidden">Chiama </span>081 7588070</a><p>Se ci sono <strong>persone in cabina</strong>, diccelo subito.</p></div>
       </div>
     </div></section>

@@ -177,13 +177,13 @@ const pagineAzienda = {
   'contatti/': `<main id="contenuto" tabindex="-1" class="pagina-editoriale pagina-contatti">
     <div class="wrap contatti-scheda">
       <header class="contatti-intro">${percorso('Contatti')}<h1>Contatti</h1>
-        <p>Per un sopralluogo gratuito o un’informazione, chiamaci o scrivici su WhatsApp. Lavoriamo a Napoli e nei comuni della provincia.</p>
+        <p>Per un sopralluogo gratuito o un’informazione, chiamaci o scrivici su WhatsApp. La nostra sede è a Casoria e operiamo in Campania.</p>
         <div class="contact-context az-contact-context" hidden><span>La tua richiesta</span><strong class="selected-service"></strong><a class="ef-text-link" href="/servizi/">Cambia servizio</a></div>
       </header>
       <div class="recapiti-principali">
-        <section class="recapito-telefono"><h2>Telefono</h2><p>Per le segnalazioni di guasto rispondiamo 24 ore su 24.</p>
-          <a href="tel:+390817588070"><span>Ufficio</span><strong>081 7588070</strong></a>
-          <a href="tel:+393389017297"><span>Cellulare</span><strong>338 9017297</strong></a>
+        <section class="recapito-telefono"><h2>Telefono</h2><p>L’assistenza per guasti ed emergenze è attiva 24 ore su 24.</p>
+          <a href="tel:+390817588070"><span>Ufficio</span><strong>+39 081 758 8070</strong></a>
+          <a href="tel:+393389017297"><span>Cellulare</span><strong>+39 338 901 7297</strong></a>
         </section>
         <section class="recapito-chat"><h2>WhatsApp</h2><p>Hai una domanda sull’impianto? Puoi mandarci un messaggio, anche con una foto.</p>
           <a class="ef-button" href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">Scrivi su WhatsApp</a>
@@ -191,8 +191,7 @@ const pagineAzienda = {
       </div>
       <div class="recapiti-dettagli" id="sede-email">
         <section><h2>Email</h2><a class="contact-email" href="mailto:brasiellodomenico@gmail.com">brasiellodomenico@gmail.com</a></section>
-        <section><h2>Ufficio di Casoria</h2><address>Via J. F. Kennedy 64<br>80026 Casoria (NA)</address>
-          <a class="recapito-mappa" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA" target="_blank" rel="noopener noreferrer">Apri in Google Maps</a>
+        <section><h2>Ufficio di Casoria</h2><address><a class="recapito-mappa" href="https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA">Via J. F. Kennedy, 64<br>80026 Casoria (NA)</a></address>
         </section>
       </div>
     </div>

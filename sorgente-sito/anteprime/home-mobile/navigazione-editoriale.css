@@ -76,11 +76,9 @@
   .nav-services-entry .nav-services { position:static; }
   .nav-services-entry .nav-services summary { width:48px; }
   .nav-services-entry .nav-service-panel { width:100%; }
-  .nav-services-entry:has(.nav-services[open]) .nav-services { flex:0 0 48px; }
-  .nav-services-entry:has(.nav-services[open]) .nav-service-panel { position:relative; left:auto; width:100%; }
-  .nav-services-entry:has(.nav-services[open]) { display:grid; grid-template-columns:1fr 48px; }
-  .nav-services-entry:has(.nav-services[open]) .nav-services { display:contents; }
-  .nav-services-entry:has(.nav-services[open]) .nav-service-panel { grid-column:1 / -1; }
+  .nav-services-entry:has(.nav-services[open]) { display:block; }
+  .nav-services-entry:has(.nav-services[open]) > a { margin-right:48px; }
+  .nav-services-entry .nav-services[open] > summary { position:absolute; top:0; right:0; }
   .nav-service-editorial { width: 100%; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
   .nav-service-editorial .nav-service-groups { grid-template-columns: 1fr; }
   .nav-service-editorial .nav-service-groups > * { padding: 18px 16px; }

@@ -47,7 +47,7 @@ const paginaRinnovo = `<main id="contenuto" tabindex="-1" class="pagina-rinnovo"
     <div class="griglia-rinnovo">
       <div><h1>Ammodernamento dell’ascensore</h1>
         <p>L’ammodernamento può riguardare gli interni della cabina, le porte automatiche o il quadro di manovra. Durante il sopralluogo verifichiamo lo stato dell’ascensore e quali componenti si possono conservare.</p>
-        <p>Interveniamo a Napoli e in provincia. In base alle condizioni dell’ascensore valutiamo anche gli interventi di adeguamento alle norme applicabili.</p>
+        <p>In base alle condizioni dell’ascensore valutiamo anche gli interventi di adeguamento alle norme applicabili.</p>
         <a class="ef-button" href="${contattoRinnovo}">Richiedi un sopralluogo</a>
       </div>
       <figure class="tavola-cabina">${prospettoCabina}<figcaption>La cabina vista dal pianerottolo, con le porte aperte.</figcaption></figure>

@@ -32,11 +32,11 @@ const indiceServizi = `<main id="contenuto" tabindex="-1" class="pagina-editoria
     <nav class="breadcrumb" aria-label="Percorso della pagina"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Servizi</span></nav>
     <div class="sv-intro">
       <div><p class="sv-intro-label">I servizi</p><h1>Ascensori e servizi per gli edifici</h1></div>
-      <p>Installazione, manutenzione, riparazione e ammodernamento a Napoli e provincia. Ci occupiamo anche di piattaforme elevatrici, automazioni e citofonia.</p>
+      <p>Installazione, manutenzione, riparazione e ammodernamento in Campania. Ci occupiamo anche di piattaforme elevatrici, automazioni e citofonia.</p>
     </div>
     <nav class="sv-salti" aria-label="Categorie dei servizi">
       <a class="sv-scelta" href="#sv-ascensori"><strong>Ascensori</strong><span>Installazione, manutenzione e rinnovo</span></a>
-      <a class="sv-scelta" href="#sv-sollevamento"><strong>Altri impianti di sollevamento</strong><span>Piattaforme, servoscala e montacarichi</span></a>
+      <a class="sv-scelta" href="#sv-sollevamento"><strong>Altri impianti di sollevamento</strong><span>Piattaforme e montacarichi</span></a>
       <a class="sv-scelta" href="#sv-accessi"><strong>Automazioni e citofonia</strong><span>Cancelli, citofoni e videocitofoni</span></a>
     </nav>
   </div></header>

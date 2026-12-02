@@ -58,7 +58,7 @@ function paginaGuida(id) {
       </article>
     </div>
     <section class="ge-related"><div class="wrap"><h2>Per approfondire</h2><nav aria-label="Servizi e lavori collegati">${extra.collegati.map(([url, titolo]) => `<a href="${url}">${titolo}</a>`).join('')}<a href="/guide/">Tutte le guide</a></nav></div></section>
-    <section class="ef-contact"><div class="wrap"><div><h2>Contatti e zona di intervento</h2><p>B.D. Ascensori ha sede a Casoria e interviene a Napoli e in tutta la provincia. Per richiedere un sopralluogo o un preventivo, indica l’indirizzo dell’edificio e il lavoro che ti occorre.</p></div><div class="ef-contact-actions"><a class="ef-button" href="/contatti/?servizio=${voce.servizio}">Scrivici per il tuo impianto</a><a class="ef-text-link" href="tel:+390817588070">Chiama 081 7588070</a></div></div></section>
+    <section class="ef-contact"><div class="wrap"><div><h2>Contatti e zona di intervento</h2><p>B.D. Ascensori ha sede a Casoria e opera in Campania. Per richiedere un sopralluogo o un preventivo, indica l’indirizzo dell’edificio e il lavoro che ti occorre.</p></div><div class="ef-contact-actions"><a class="ef-button" href="/contatti/?servizio=${voce.servizio}">Scrivici per il tuo impianto</a><a class="ef-text-link" href="tel:+390817588070">Chiama 081 7588070</a></div></div></section>
   </main>`;
 }
 
