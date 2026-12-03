@@ -2,6 +2,7 @@
 // Niente icone e niente testi sottolineati: le azioni sono sempre pulsanti.
 // @@ROOT@@ viene sostituito con il percorso relativo alla radice.
 'use strict';
+const { schemiCatalogo } = require('../anteprime/home-mobile/servizi-completi.cjs');
 const R = '@@ROOT@@';
 const TEL = '+390817588070';
 const NUM = '+39 081 758 8070';
@@ -15,10 +16,10 @@ const serviziAscensori = [
   ['ammodernamento-ascensori', 'Ammodernamento', 'Cabina, porte e quadro: si rinnova quello che serve.']
 ];
 const serviziEdificio = [
-  ['piattaforme-elevatrici', 'Piattaforme e miniascensori', 'Per i gradini dell’ingresso o i piani di casa.'],
-  ['montacarichi', 'Montacarichi', 'Merci e carrelli da un piano all’altro.'],
-  ['automatismi', 'Cancelli e automazioni', 'Motori e comandi per cancelli, garage e serrande.'],
-  ['citofoni-videocitofoni', 'Citofoni e videocitofoni', 'Impianti nuovi, riparazioni, pulsantiere.']
+  ['piattaforme-elevatrici', 'Piattaforme elevatrici e miniascensori', 'Per superare i gradini all’ingresso o collegare i piani di casa.'],
+  ['montacarichi', 'Montacarichi', 'Per trasportare merci e carrelli da un piano all’altro.'],
+  ['automatismi', 'Automazione cancelli e accessi', 'Motori e comandi per cancelli, serrande e porte da garage.'],
+  ['citofoni-videocitofoni', 'Citofoni e videocitofoni', 'Per rispondere a chi suona e aprire il portone da casa.']
 ];
 const elenco = voci => `<ul class="h-list">${voci.map(([id, t, d]) => `<li><a href="${R}servizi/${id}/"><strong>${t}</strong><span class="h-list-desc">${d}</span></a></li>`).join('')}</ul>`;
 
@@ -111,15 +112,14 @@ function homePro(cabina) {
 
   <section class="h-more" id="cosa-facciamo" data-piano="Servizi" aria-labelledby="titolo-servizi">
     <div class="wrap">
-      <div class="h-head"><div><h2 id="titolo-servizi" class="h-title">Altri servizi per il tuo edificio</h2></div>
-        <p>Piattaforme elevatrici, montacarichi, automazioni e citofonia.</p></div>
+      <h2 id="titolo-servizi" class="h-title">Altri servizi per il tuo edificio</h2>
       <ul class="h-more-list">
-        <li class="h-more-card"><a class="h-more-link" href="${R}servizi/piattaforme-elevatrici/"><h3>Piattaforme elevatrici e miniascensori</h3><p>Per superare dislivelli e collegare i piani.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
-        <li class="h-more-card"><a class="h-more-link" href="${R}servizi/montacarichi/"><h3>Montacarichi</h3><p>Per spostare carichi tra piani diversi.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
-        <li class="h-more-card"><a class="h-more-link" href="${R}servizi/automatismi/"><h3>Automazione cancelli e accessi</h3><p>Cancelli, serrande, porte e barriere automatiche.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
-        <li class="h-more-card"><a class="h-more-link" href="${R}servizi/citofoni-videocitofoni/"><h3>Citofoni e videocitofoni</h3><p>Impianti citofonici e videocitofonici, nuovi o da rinnovare.</p><span class="h-more-cta" aria-hidden="true">Vedi il servizio</span></a></li>
+        ${serviziEdificio.map(([id, titolo, descrizione]) => `<li><a class="h-more-link" href="${R}servizi/${id}/" aria-labelledby="home-${id}">
+          <span class="h-more-draw" aria-hidden="true">${schemiCatalogo[id]}</span>
+          <div class="h-more-copy"><h3 id="home-${id}">${titolo}</h3><p>${descrizione}</p></div>
+        </a></li>`).join('')}
       </ul>
-      <div class="h-actions"><a class="pro-btn pro-btn-navy" href="${R}servizi/">Tutti i servizi</a></div>
+      <a class="h-more-all" href="${R}servizi/">Tutti i servizi</a>
     </div>
   </section>
 
