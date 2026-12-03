@@ -171,18 +171,19 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .h-list a:hover { background: var(--mist); }
 .h-list a:hover strong { color: var(--brand); }
 
-/* Dentro o fuori: due foto vere, ognuna con la sua piccola pianta */
+/* Dentro o fuori: lo stesso edificio, con il vano interno oppure in facciata. */
 .h .h-where { background: var(--mist); }
-.h-figs { display: grid; grid-template-columns: minmax(0, 1.875fr) minmax(0, 1fr); gap: 24px; align-items: start; }
-.h-fig { margin: 0; }
-.h-fig-photo { position: relative; overflow: hidden; border-radius: var(--r-lg); background: #dfe5ec; }
-.h-fig-photo img { display: block; width: 100%; height: auto; object-fit: cover; }
-.h-fig-dentro img { aspect-ratio: 3 / 2; }
-.h-fig-fuori img { aspect-ratio: 4 / 5; object-position: 50% 60%; }
+.h .h-where .h-head { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: clamp(32px, 3.5vw, 44px); }
+.h .h-where .h-title { max-width: none; }
+.h .h-where .h-head p { max-width: 65ch; }
+.pro .h-figs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+.h-fig { margin: 0; min-width: 0; overflow: hidden; border: 1px solid #cfdce1; border-radius: 16px; background: #fff; }
+.h-fig-visual { overflow: hidden; padding: 12px; border-bottom: 1px solid #cfdce1; background: #e0e9ed; }
+.h-fig-visual svg { display: block; width: 100%; height: auto; }
 .h-plan { position: absolute; left: 18px; bottom: 18px; width: 152px; height: 190px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgb(11 29 58 / .2); }
-.h-fig figcaption { margin-top: 18px; }
-.h-fig figcaption h3 { font-size: 1.35rem; line-height: 1.2; }
-.h-fig figcaption p { margin-top: 6px; max-width: 46ch; }
+.h-fig figcaption { margin: 0; padding: 24px; }
+.h-fig figcaption h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.2; }
+.h-fig figcaption p { margin-top: 9px; max-width: 46ch; }
 .pl-wall { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: square; }
 .pl-tread { fill: none; stroke: #a9b5c6; stroke-width: 1; }
 .pl-thin { fill: none; stroke: var(--ink); stroke-width: 1.5; }
@@ -329,12 +330,10 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro main .work-card-dark .card-label, .pro .pagina-lavori .portfolio-principale .ef-kicker { color: #b9cbe6 !important; }
 .pro main .process-card:nth-child(2) .card-label { color: #ffbd9f !important; }
 .pro main .process-section { padding-top: 0 !important; }
-.pro .h-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.pro .h-fig-photo { display:grid; place-items:center; min-height:280px; padding:24px; }
-.pro .h-fig-photo .h-plan { position:static; width:min(100%, 200px); height:auto; box-shadow:none; }
 @media (max-width:720px) {
   .pro .h-figs { grid-template-columns: minmax(0,1fr); }
-  .pro .h-fig-photo { min-height:240px; }
+  .h-fig figcaption { padding: 20px; }
+  .h-fig-visual { padding: 8px; }
 }
 @media (max-width:360px) {
   .pro main h1 { font-size: 2rem !important; overflow-wrap:anywhere; }
@@ -616,11 +615,10 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro .pagina-lavori .portfolio-lavori { padding-top: 40px; }
 /* Pagina servizi: introduzione e tre percorsi leggibili fin dall'inizio. */
 .pro .servizi-illustrati .sv-apertura { padding: 28px 0 46px; background: #f7f4ee; }
-.pro .servizi-illustrati .sv-intro { align-items: end; margin-top: 30px; }
-.pro .servizi-illustrati .sv-intro-label { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: #153252; font-size: .9375rem; font-weight: 650; letter-spacing: .035em; text-transform: uppercase; }
-.pro .servizi-illustrati .sv-intro-label::before { content: ""; width: 27px; height: 2px; flex: 0 0 27px; background: #e75a40; }
-.pro .servizi-illustrati .sv-intro h1 { max-width: 17ch; }
-.pro .servizi-illustrati .sv-intro > p { max-width: 46ch; font-size: 1.125rem; line-height: 1.6; }
+.pro .servizi-illustrati .sv-intro { align-items: center; margin-top: 30px; }
+.pro .servizi-illustrati .sv-intro h1 { max-width: 18ch; }
+.pro .servizi-illustrati .sv-intro-copy p { margin-top: 20px; max-width: 48ch; padding: 0; font-size: 1.125rem; line-height: 1.6; }
+.sv-illustrazione { display: block; width: 100%; height: auto; border-radius: 14px; background: #e9f1f0; }
 .pro .servizi-illustrati .sv-salti { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
 .pro .servizi-illustrati .sv-scelta { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 20px 48px 20px 22px; background: #fff; border: 1px solid #dce3e7; border-top: 3px solid #e8ad99; border-radius: 12px; color: var(--ink); text-decoration: none; transition: border-color .18s, box-shadow .18s; }
 .pro .servizi-illustrati .sv-scelta::after { content: "↓"; position: absolute; top: 20px; right: 18px; color: #174b84; font-size: 1.15rem; line-height: 1.3; }
@@ -683,8 +681,9 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
   .h .h-needs .h-head { margin-bottom: 28px; }
   .h .h-needs .h-need-photo { height: 150px; }
   .pro .servizi-illustrati .sv-apertura { padding: 22px 0 34px; }
-  .pro .servizi-illustrati .sv-intro { margin-top: 24px; gap: 18px; }
-  .pro .servizi-illustrati .sv-intro > p { font-size: 1.0625rem; }
+  .pro .servizi-illustrati .sv-intro { grid-template-columns: minmax(0, 1fr); margin-top: 24px; gap: 24px; }
+  .pro .servizi-illustrati .sv-intro-copy p { font-size: 1.0625rem; }
+  .sv-illustrazione { height: 190px; }
   .pro .servizi-illustrati .sv-salti { grid-template-columns: 1fr; gap: 10px; margin-top: 26px; }
   .pro .servizi-illustrati .sv-scelta { padding: 16px 48px 16px 18px; gap: 4px; }
   .steps-page.pro .method-opening { padding-bottom: 24px; }

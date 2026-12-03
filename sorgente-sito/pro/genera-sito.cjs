@@ -68,6 +68,8 @@ const cssArmonizzato = base.cssBase
   .replace(/(['"])DM Sans\1/g, '"Figtree"');
 function ritoccaDisegni(html) {
   return html.replace(/<svg\b[\s\S]*?<\/svg>/g, svg => {
+    // I nuovi disegni riprendono già i colori delle illustrazioni della home.
+    if (svg.includes('data-palette="home"')) return svg;
     if (!/#[0-9a-fA-F]{3,6}\b/.test(svg)) return svg;
     const colore = (hex, tratto) => {
       const [h, s, l] = hsl(hex);

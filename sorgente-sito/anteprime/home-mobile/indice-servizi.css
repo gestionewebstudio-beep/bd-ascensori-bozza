@@ -10,9 +10,9 @@
 .sv-apertura { padding-block: 26px 35px; }
 .sv-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
-  align-items: end;
-  gap: clamp(28px, 6vw, 88px);
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 60px);
   margin-top: 24px;
 }
 .sv-intro h1 { max-width: 17ch; text-wrap: balance; }

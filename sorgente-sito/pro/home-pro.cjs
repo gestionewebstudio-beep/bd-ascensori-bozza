@@ -31,13 +31,8 @@ const faqHome = [
   ['Quanto costa un ascensore esterno?', 'Dipende da quante fermate servono, dal tipo di impianto, dalla struttura del vano, dalle finiture e dalle opere sull’edificio. Per questo il preventivo si fa dopo aver visto il posto.']
 ];
 
-// Piccola pianta del vano scala (vista dall'alto) che accompagna le due foto, disegnata come una pianta
-// da architetto: muri pieni, porte degli alloggi, gradini, senso di salita, cabina con le ante in arancio.
-// I due disegni stanno in pro/disegni/pianta-dentro.svg e pianta-fuori.svg.
+// Illustrazioni vettoriali nello stesso tratto leggero delle schede della home.
 const leggiDisegno = nome => require('node:fs').readFileSync(require('node:path').join(__dirname, 'disegni', nome), 'utf8').trim().replace(' xmlns="http://www.w3.org/2000/svg"', '');
-function pianta(tipo) {
-  return leggiDisegno(tipo === 'dentro' ? 'pianta-dentro.svg' : 'pianta-fuori.svg');
-}
 
 function homePro(cabina) {
   return `<main id="contenuto" tabindex="-1" class="h">
@@ -126,21 +121,20 @@ function homePro(cabina) {
   <section class="h-where" id="dentro-o-fuori" data-piano="Dentro o fuori" aria-labelledby="titolo-dove">
     <div class="wrap">
       <div class="h-head"><h2 id="titolo-dove" class="h-title">Ascensori interni ed esterni</h2>
-        <p>La posizione dell’ascensore dipende dagli spazi, dagli accessi ai piani e dalle caratteristiche dell’edificio. Il sopralluogo permette di valutare le soluzioni disponibili.</p></div>
+        <p>Durante il sopralluogo valutiamo lo spazio nel vano scala, la facciata e gli accessi ai piani per individuare la posizione dell’ascensore.</p></div>
       <div class="h-figs">
         <figure class="h-fig h-fig-dentro">
-          <div class="h-fig-photo">${pianta('dentro')}</div>
-          <figcaption><h3>Dentro</h3><p>Tra le due rampe, se la scala lascia abbastanza spazio. Si entra dal pianerottolo.</p></figcaption>
+          <div class="h-fig-visual">${leggiDisegno('home-interno.svg')}</div>
+          <figcaption><h3>Nel vano scala</h3><p>Il vano dell’ascensore si inserisce all’interno dell’edificio, con accesso dai pianerottoli.</p></figcaption>
         </figure>
         <figure class="h-fig h-fig-fuori">
-          <div class="h-fig-photo">${pianta('fuori')}</div>
-          <figcaption><h3>Fuori</h3><p>In un vano lungo la facciata, con le porte all’altezza dei piani.</p></figcaption>
+          <div class="h-fig-visual">${leggiDisegno('home-esterno.svg')}</div>
+          <figcaption><h3>Lungo la facciata</h3><p>Una struttura esterna ospita la cabina e collega l’ascensore agli accessi dei diversi piani.</p></figcaption>
         </figure>
       </div>
-      <p class="h-legend">Nelle due piante la scala è vista dall’alto: in arancio, il posto dell’ascensore.</p>
       <div class="h-actions">
         <a class="pro-btn pro-btn-navy" href="${R}lavori/">Guarda i lavori realizzati</a>
-        <a class="pro-btn pro-btn-line" href="${R}guide/dove-installare-un-ascensore/">Dove si può installare un ascensore</a>
+        <a class="pro-btn pro-btn-line" href="${R}guide/dove-installare-un-ascensore/">Leggi la guida all’installazione</a>
       </div>
     </div>
   </section>

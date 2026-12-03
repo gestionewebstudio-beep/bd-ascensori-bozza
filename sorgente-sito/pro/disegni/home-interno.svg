@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 247" role="img" aria-label="Sezione dell’edificio con ascensore nel vano scala. I pianerottoli conducono alle porte dell’impianto interno.">
+<defs>
+      <g id="home-interno-edificio" fill="none" stroke="#718b9b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M37 219h348M70 218V29h216v189M62 29h232"/>
+        <path d="M70 90h76m64 0h76M70 154h76m64 0h76M136 29v189"/>
+        <path d="M87 49h32v33H87zM87 113h32v33H87zM87 218v-42h32v42"/>
+        <path d="M103 49v33m0 31v33" stroke="#a2b7bd" stroke-width="1"/>
+        <path d="M146 218h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h26M146 154h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h8v-8h26"/>
+        <path d="m146 222 64-64h26m-90 0 64-64h26" stroke="#b1c2c6" stroke-width="1.1"/>
+        <path d="M148 204v-7l62-62h26M148 140v-7l62-62h26m-70 108v-19m24-5v-19m-24-21V96m24-5V72" stroke="#9eb4bc" stroke-width="1.1"/>
+      </g>
+      <g id="home-interno-vano" stroke-linejoin="round">
+        <path d="M0 218V34h43v184" fill="#d5e8e7" stroke="#1c686f" stroke-width="1.9"/>
+        <path d="M4 39h35v175H4zM0 90h43M0 154h43M8 39v175m27-175v175" fill="none" stroke="#7aa9aa" stroke-width="1.1"/>
+        <path d="M8 89V57h27v32M8 153v-32h27v32" fill="#eaf3f1" stroke="#7aa9aa" stroke-width="1"/>
+        <path d="M21.5 58v31m0 33v30" stroke="#7aa9aa" stroke-width="1"/>
+        <rect x="7" y="170" width="29" height="44" rx="1" fill="#f7faf8" stroke="#1c686f" stroke-width="1.7"/>
+        <path d="M21.5 173v39m-9.5-37h19" fill="none" stroke="#1c686f" stroke-width="1"/>
+        <path d="M5 216h33" stroke="#c65a3f" stroke-width="1.5"/>
+      </g>
+    </defs>
+        <use href="#home-interno-edificio"/>
+        <use href="#home-interno-vano" x="236"/>
+      </svg>

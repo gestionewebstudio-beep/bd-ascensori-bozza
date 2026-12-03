@@ -1,6 +1,7 @@
 const { gruppiServizi, posizioniAscensore } = require('./percorsi.cjs');
 const { schemiCatalogo } = require('./servizi-completi.cjs');
 const schemiInterventi = require('./schemi-interventi.cjs');
+const pulsantiera = require('node:fs').readFileSync(require('node:path').join(__dirname, '../../pro/disegni/servizi-pulsantiera.svg'), 'utf8').trim();
 
 function voceAscensore([id, titolo, descrizione]) {
   const posizioni = id === 'installazione-ascensori'
@@ -31,8 +32,11 @@ const indiceServizi = `<main id="contenuto" tabindex="-1" class="pagina-editoria
   <header class="sv-apertura"><div class="wrap">
     <nav class="breadcrumb" aria-label="Percorso della pagina"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Servizi</span></nav>
     <div class="sv-intro">
-      <div><p class="sv-intro-label">I servizi</p><h1>Ascensori e servizi per gli edifici</h1></div>
-      <p>Installazione, manutenzione, riparazione e ammodernamento in Campania. Ci occupiamo anche di piattaforme elevatrici, automazioni e citofonia.</p>
+      <div class="sv-intro-copy">
+        <h1>Ascensori e servizi per gli edifici</h1>
+        <p>Installiamo nuovi ascensori e curiamo manutenzione, riparazioni e ammodernamento. Ci occupiamo anche di piattaforme, montacarichi, cancelli automatici e citofoni.</p>
+      </div>
+      ${pulsantiera}
     </div>
     <nav class="sv-salti" aria-label="Categorie dei servizi">
       <a class="sv-scelta" href="#sv-ascensori"><strong>Ascensori</strong><span>Installazione, manutenzione e rinnovo</span></a>
