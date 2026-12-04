@@ -2,7 +2,7 @@
 const famiglie = {
   'Ascensori': [
     ['installazione-ascensori', 'Installazione ascensori', 'Dal sopralluogo al montaggio di un nuovo impianto.'],
-    ['ascensori-esterni', 'Ascensori esterni', 'Collegare i piani dalla facciata, dal progetto alla posa del vano e dell’impianto.'],
+    ['ascensori-esterni', 'Ascensori esterni', 'Struttura in facciata, accessi ai piani e opere di collegamento all’edificio.'],
     ['manutenzione-assistenza', 'Manutenzione ascensori', 'Visite programmate e assistenza alle verifiche periodiche.'],
     ['guasti-riparazioni', 'Guasti e riparazioni', 'Assistenza per ascensori fermi, porte bloccate e guasti ricorrenti.'],
     ['ammodernamento-ascensori', 'Ammodernamento ascensori', 'Rinnovo della cabina, delle porte e del quadro di manovra.']
@@ -61,13 +61,13 @@ function navigazione(attuale) {
 
 const guide = {
   'dove-installare-un-ascensore': {
-    titolo: 'Installare un ascensore in un edificio esistente',
+    titolo: 'Dove installare un ascensore in un edificio esistente',
     breve: 'Dove installare un ascensore in un edificio esistente',
-    intro: 'In un edificio esistente, il primo passo è verificare dove si può entrare in cabina e dove si apriranno le porte a ogni piano. Le due posizioni da valutare sono il vano scala e la facciata.',
+    intro: 'Prima di scegliere un ascensore, osserva il percorso dalla strada alla porta di casa. Gradini, spazi e posizione dei pianerottoli aiutano a chiarire quali collegamenti servono e cosa verificare al sopralluogo.',
     sezioni: [
-      ['Dentro l’edificio', 'Al sopralluogo osserviamo la scala, lo spazio disponibile tra le rampe e i pianerottoli. Verifichiamo dove si possono aprire le porte e quanto passaggio rimane a chi usa le scale.'],
-      ['Lungo la facciata', 'Quando lo spazio interno è ridotto, valutiamo anche un vano esterno. Contano la posizione degli accessi ai piani e lo spazio a terra. Durante il sopralluogo verifichiamo dove si potrebbero aprire le porte verso il pianerottolo.'],
-      ['Cosa portare al primo incontro', 'Indicaci il comune, i piani da collegare e gli eventuali gradini tra strada e portone. Se raccogli la richiesta per il condominio, annota anche quali fermate servono ai residenti. Una foto dell’androne e una del pianerottolo ci aiutano a preparare il sopralluogo.']
+      ['Quali piani e accessi deve collegare?', 'Annota i livelli da raggiungere e i gradini che rimarrebbero prima o dopo la corsa. In un condominio raccogli le esigenze dei residenti: il piano della fermata e quello dell’ingresso di casa non sempre coincidono.'],
+      ['Dove si può ricavare il vano?', 'Per un ascensore interno si esaminano lo spazio tra le rampe e il passaggio residuo sulle scale. Per un ascensore esterno si valutano facciata o cortile e collegamenti ai piani. Una foto aiuta a descrivere il luogo, ma non basta a stabilire la fattibilità.'],
+      ['Che cosa serve a chi userà l’impianto?', 'Chiarisci se l’impianto servirà una singola abitazione, un condominio o un’attività e quali esigenze di accessibilità deve soddisfare. Segnala anche l’eventuale uso con carrozzina e i punti del percorso oggi difficili da superare.']
     ],
     servizio: 'installazione-ascensori', azione: 'Installazione di un nuovo ascensore'
   },

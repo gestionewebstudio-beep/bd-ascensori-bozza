@@ -7,8 +7,8 @@ const approfondimenti = {
     domanda: 'La fermata è sul pianerottolo o a metà rampa?',
     risposta: 'Se la cabina si apre a metà rampa, resta una parte della scala da percorrere. Verifica anche il tragitto dalla strada al portone e quello dal pianerottolo alla porta di casa.',
     dettagli: [
-      'Non serve arrivare al primo incontro con una soluzione già definita. Foto della scala e dei pianerottoli aiutano a capire il contesto; misure, passaggi e caratteristiche del fabbricato si esaminano sul posto.',
-      'Un ascensore esterno è un’alternativa da esaminare insieme agli accessi ai piani, alla struttura del vano e alle opere necessarie. La disponibilità di spazio all’esterno, da sola, non definisce la fattibilità dell’intervento.',
+      'Osserva anche l’ingresso: un ascensore che raggiunge tutti i piani può lasciare irrisolti i gradini tra la strada e il portone. Al tecnico è utile conoscere l’intero tragitto da rendere accessibile.',
+      'Non occorre scegliere già la posizione. Durante il sopralluogo si rilevano misure, passaggi e caratteristiche dell’edificio, valutando anche le opere necessarie per accedere alla cabina.',
       'Per una casa privata può essere utile confrontare anche un miniascensore o una piattaforma elevatrice. L’impianto si sceglie in relazione agli spazi e all’uso, dopo aver chiarito chi lo utilizzerà e quali livelli deve raggiungere.'
     ],
     titoloElenco: 'Cosa preparare per il sopralluogo',
@@ -58,7 +58,7 @@ function paginaGuida(id) {
       </article>
     </div>
     <section class="ge-related"><div class="wrap"><h2>Per approfondire</h2><nav aria-label="Servizi e lavori collegati">${extra.collegati.map(([url, titolo]) => `<a href="${url}">${titolo}</a>`).join('')}<a href="/guide/">Tutte le guide</a></nav></div></section>
-    <section class="ef-contact"><div class="wrap"><div><h2>Contatti e zona di intervento</h2><p>B.D. Ascensori ha sede a Casoria e opera in Campania. Per richiedere un sopralluogo o un preventivo, indica l’indirizzo dell’edificio e il lavoro che ti occorre.</p></div><div class="ef-contact-actions"><a class="ef-button" href="/contatti/?servizio=${voce.servizio}">Scrivici per il tuo impianto</a><a class="ef-text-link" href="tel:+390817588070">Chiama 081 7588070</a></div></div></section>
+    <section class="ef-contact"><div class="wrap"><div><h2>Richiedi un sopralluogo o un preventivo</h2><p>Indicaci l’indirizzo dell’edificio e il lavoro che ti occorre. Se disponibili, puoi inviarci foto dell’impianto e la documentazione degli interventi precedenti.</p></div><div class="ef-contact-actions"><a class="ef-button" href="/contatti/?servizio=${voce.servizio}">Scrivici per il tuo impianto</a><a class="ef-text-link" href="tel:+390817588070">Chiama 081 7588070</a></div></div></section>
   </main>`;
 }
 

@@ -9,7 +9,7 @@ const { prospettoEsterno } = require('../anteprime/home-mobile/prospetto-esterno
 const { paginaInstallazione } = require('../anteprime/home-mobile/installazione-editoriale.cjs');
 const { pagineServizi } = require('../anteprime/home-mobile/servizi-completi.cjs');
 const { pagineAscensori } = require('../anteprime/home-mobile/ascensori-completi.cjs');
-const { pagineAzienda, descrizioniAzienda } = require('../anteprime/home-mobile/pagine-azienda.cjs');
+const { pagineAzienda } = require('../anteprime/home-mobile/pagine-azienda.cjs');
 const { paginaGuida, paginaIndiceGuide, approfondimenti } = require('../anteprime/home-mobile/guide-complete.cjs');
 const bozza = path.resolve(__dirname, '../bozza');
 const leggi = nome => fs.readFileSync(path.join(bozza, nome), 'utf8');
@@ -17,24 +17,48 @@ const percorsi = [...JSON.parse(leggi('pagine.json')).filter(r => r !== 'servizi
 const immagini = new Map();
 const nuoviServizi = { ...pagineServizi, ...pagineAscensori };
 const titoliPagina = {
-  'azienda/': 'L’azienda di ascensori a Casoria',
-  'contatti/': 'Contatti e sede di Casoria',
-  'guide/': 'Guide su installazione, manutenzione e ammodernamento ascensori',
-  'servizi/manutenzione-assistenza/': 'Manutenzione ascensori a Napoli e provincia',
-  'servizi/guasti-riparazioni/': 'Assistenza e riparazione ascensori a Napoli',
-  'servizi/ammodernamento-ascensori/': 'Ammodernamento ascensori a Napoli'
+  "": "Ascensori: installazione e manutenzione",
+  "servizi/": "Ascensori, automazioni e citofonia",
+  "azienda/": "Azienda di ascensori a Casoria",
+  "come-lavoriamo/": "Sopralluogo e interventi sugli impianti",
+  "contatti/": "Contatti e ufficio a Casoria",
+  "lavori/": "Ascensori realizzati: interni ed esterni",
+  "servizi/manutenzione-assistenza/": "Manutenzione e assistenza ascensori",
+  "servizi/installazione-ascensori/": "Installazione ascensori interni ed esterni",
+  "servizi/ammodernamento-ascensori/": "Ammodernamento ascensori",
+  "servizi/piattaforme-elevatrici/": "Piattaforme elevatrici e miniascensori",
+  "servizi/automatismi/": "Automazione e riparazione cancelli",
+  "servizi/citofoni-videocitofoni/": "Installazione citofoni e videocitofoni",
+  "servizi/ascensori-esterni/": "Ascensori esterni per edifici esistenti",
+  "servizi/montacarichi/": "Montacarichi: installazione e assistenza",
+  "servizi/guasti-riparazioni/": "Riparazione ascensori e assistenza 24h",
+  "lavori/ascensore-esterno-in-facciata/": "Ascensore esterno con vano vetrato",
+  "guide/": "Guide sugli ascensori",
+  "guide/dove-installare-un-ascensore/": "Dove installare un ascensore",
+  "guide/preventivo-manutenzione-condominio/": "Preventivi di manutenzione dell’ascensore",
+  "guide/rinnovare-cabina-ascensore/": "Rinnovare la cabina dell’ascensore"
 };
 const descrizioni = {
-  ...descrizioniAzienda,
-  '': 'Installazione, manutenzione e riparazione ascensori in Campania. B.D. Ascensori ha sede a Casoria e opera nelle aree di Napoli, Caserta e Avellino.',
-  'servizi/': 'Ascensori, piattaforme elevatrici, montacarichi, automazioni e citofonia: scopri i servizi di B.D. Ascensori in Campania.',
-  'servizi/installazione-ascensori/': 'Installazione di ascensori interni ed esterni per case, condomini e aziende a Napoli e provincia. Sopralluogo, progetto, opere e documentazione.',
-  'servizi/manutenzione-assistenza/': 'Manutenzione ascensori a Napoli e provincia per condomini, privati e aziende. Richiedi un preventivo per il tuo impianto elettrico o oleodinamico.',
-  'servizi/guasti-riparazioni/': 'Assistenza ascensori 24 ore su 24 per guasti ed emergenze. Dalla sede di Casoria interveniamo in Campania anche su impianti installati da altre aziende.',
-  'servizi/ammodernamento-ascensori/': 'Ammodernamento di ascensori a Napoli e in provincia. Rinnovo degli interni della cabina, sostituzione delle porte automatiche e del quadro di manovra.',
-  'servizi/ascensori-esterni/': 'Installazione di ascensori esterni per case e condomini a Napoli e in provincia. Dal sopralluogo al montaggio del vano e della cabina, fino alla documentazione dell’impianto.',
-  'guide/': 'Guide per chi deve installare un ascensore, confrontare due preventivi di manutenzione o rinnovare gli interni della cabina.',
-  [percorsoCantiere]: 'Un ascensore esterno realizzato da B.D. Ascensori. Le foto mostrano il vano vetrato lungo la facciata, l’ingresso dal cortile e l’illuminazione della cabina.'
+  "": "Installazione, manutenzione e riparazione di ascensori. Sede a Casoria, interventi a Napoli e nei comuni vicini. Assistenza 24h e sopralluoghi gratuiti.",
+  "servizi/": "Installazione, manutenzione e riparazione di ascensori, piattaforme elevatrici, montacarichi, cancelli automatici e impianti citofonici.",
+  "azienda/": "B.D. Ascensori S.r.l.: oltre 30 anni nel settore degli impianti elevatori. Sede a Casoria, servizi per ascensori, automazioni e citofonia.",
+  "come-lavoriamo/": "Dal primo contatto al sopralluogo: valutiamo spazi e condizioni dell’impianto, definiamo gli interventi e prepariamo il preventivo.",
+  "contatti/": "Contatta B.D. Ascensori per assistenza o un sopralluogo gratuito: telefono +39 081 758 8070, WhatsApp ed email. Ufficio in Via J. F. Kennedy 64, Casoria.",
+  "lavori/": "Fotografie degli ascensori interni ed esterni realizzati da B.D. Ascensori: vani vetrati, strutture in facciata e accessi ai pianerottoli.",
+  "servizi/manutenzione-assistenza/": "Manutenzione ordinaria e straordinaria di ascensori multimarca. Controlli programmati, assistenza alle verifiche periodiche e preventivi per condomini.",
+  "servizi/installazione-ascensori/": "Ascensori interni ed esterni per case, condomini e aziende. Dal sopralluogo gratuito al progetto, al montaggio e alla documentazione dell’impianto.",
+  "servizi/ammodernamento-ascensori/": "Rinnovo della cabina, sostituzione di porte automatiche e quadri di manovra. Valutiamo quali parti conservare e quali rinnovare nell’ascensore esistente.",
+  "servizi/piattaforme-elevatrici/": "Piattaforme elevatrici e miniascensori per superare dislivelli e collegare i piani di casa. Installazione, manutenzione e riparazione di impianti.",
+  "servizi/automatismi/": "Automazione di cancelli scorrevoli e a battente, porte da garage, serrande e barriere. Installazione, manutenzione e riparazione multimarca.",
+  "servizi/citofoni-videocitofoni/": "Installazione e riparazione di citofoni e videocitofoni per case e condomini. Sostituzione pulsantiere, sistemi a due fili, IP e Wi-Fi.",
+  "servizi/ascensori-esterni/": "Ascensori esterni in facciata o nel cortile: struttura, collegamenti ai piani e fattori del preventivo. Guarda un impianto realizzato da B.D. Ascensori.",
+  "servizi/montacarichi/": "Installazione, manutenzione e riparazione di montacarichi per merci. Valutiamo portata, dimensioni e accessi per negozi, magazzini e aziende.",
+  "servizi/guasti-riparazioni/": "Ricerca guasti e riparazione di ascensori multimarca. Assistenza 24 ore su 24, anche per emergenze, su impianti elettrici e oleodinamici.",
+  "lavori/ascensore-esterno-in-facciata/": "Un ascensore esterno realizzato da B.D. Ascensori: foto del vano vetrato lungo la facciata, dell’ingresso dal cortile e dell’interno della cabina.",
+  "guide/": "Guide per chi deve installare un ascensore, confrontare due preventivi di manutenzione o rinnovare gli interni della cabina.",
+  "guide/dove-installare-un-ascensore/": "Ascensore nel vano scala o all’esterno: spazi, accessi ai piani e percorso verso casa. Cosa osservare in un edificio prima del sopralluogo.",
+  "guide/preventivo-manutenzione-condominio/": "Come confrontare i preventivi di manutenzione dell’ascensore condominiale: canone, visite programmate, chiamate per guasto, manodopera e ricambi.",
+  "guide/rinnovare-cabina-ascensore/": "Pavimento, rivestimenti e illuminazione: cosa valutare per rinnovare la cabina dell’ascensore e distinguere le finiture dagli interventi tecnici."
 };
 const footer = `<footer class="footer"><div class="wrap"><div><strong>B.D. Ascensori S.r.l.</strong>Casoria · Napoli e provincia</div><nav class="footer-links" aria-label="Pagine del sito"><a href="/">Home</a><a href="/servizi/">Servizi</a><a href="/azienda/">L’azienda</a><a href="/come-lavoriamo/">Come lavoriamo</a><a href="/lavori/">Lavori realizzati</a><a href="/guide/">Guide</a><a href="/contatti/">Contatti</a></nav><a class="back-top" href="#inizio">Torna in alto</a></div><div class="wrap footer-meta"><p>Via Giulio Pastore, 17 · 80026 Casoria (NA) · <a href="tel:+390817588070">Ufficio 081 7588070</a> · P. IVA 08388421219</p></div></footer>`;
 
@@ -53,7 +77,7 @@ function pagina(percorso) {
   const modello = cantiere ? 'lavori/' : guida || id === 'guasti-riparazioni' ? 'servizi/manutenzione-assistenza/' : percorso === 'guide/' ? 'servizi/' : percorso;
   const sorgente = leggi(path.join(modello, 'index.html'));
   const [, classe, corpo] = sorgente.match(/<body id="inizio" class="([^"]*)">([\s\S]*?)<\/body>/);
-  const titoloSpeciale = cantiere ? titoloCantiere : guida ? guide[id].titolo : titoliPagina[percorso];
+  const titoloSpeciale = titoliPagina[percorso] || (cantiere ? titoloCantiere : guida ? guide[id].titolo : null);
   const titolo = titoloSpeciale ? titoloSpeciale + ' · B.D. Ascensori' : sorgente.match(/<title>(.*?)<\/title>/)[1];
   const descrizione = descrizioni[percorso] || (guida && approfondimenti[id].sommario) || sorgente.match(/<meta name="description" content="([^"]*)"/)[1];
   let contenuto = percorso ? corpo : personalizzaHome(corpo);
@@ -64,12 +88,8 @@ function pagina(percorso) {
       'alt="Ascensore con struttura vetrata all’interno di un edificio"'
     ).replace(
       'La nostra sede è a Casoria; operiamo a Napoli e in tutta la provincia, dal centro città ai comuni del territorio.',
-      'La nostra sede è a Casoria e operiamo in Campania.'
-    ).replace(
-      '<h2>Napoli e tutta la provincia</h2><p>Seguiamo richieste da Napoli centro e dai comuni della provincia. Per interventi in altre zone, indica il comune quando ci contatti: valuteremo la richiesta.</p>',
-      '<h2>La nostra area di intervento</h2><p>Dalla sede di Casoria seguiamo installazioni, manutenzioni e riparazioni in Campania, nelle aree di Napoli, Caserta e Avellino.</p>'
-    ).replace('miniascensori, montascale, montacarichi', 'miniascensori, montacarichi')
-      .replace('<a href="../servizi/servoscala-montascale/"><strong>Servoscala e montascale</strong><span>Vedi il servizio</span></a>', '');
+      'La nostra sede è a Casoria.'
+    );
   }
   if (percorso === 'come-lavoriamo/') {
     nuovoMain = corpo.match(/<main\b[\s\S]*?<\/main>/)[0].replace(

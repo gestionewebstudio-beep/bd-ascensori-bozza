@@ -18,7 +18,7 @@ const azienda = {
   email: 'brasiellodomenico@gmail.com',
   piva: '08388421219',
   esperienza: 'oltre 30 anni',
-  zona: 'Campania'
+  zona: 'Casoria e comuni vicini, Napoli, Caserta e Avellino'
 };
 
 // "In breve": la risposta diretta che compare subito sotto l'apertura della pagina.
@@ -46,27 +46,27 @@ const inBreve = {
   },
   'servizi/manutenzione-assistenza/': {
     titolo: 'Il servizio di manutenzione',
-    testo: 'Seguiamo la manutenzione di ascensori elettrici e oleodinamici di marche diverse, per condomini, privati e aziende. Facciamo le visite programmate e ti assistiamo durante le verifiche periodiche.',
+    testo: 'Seguiamo la manutenzione ordinaria e straordinaria di ascensori elettrici e oleodinamici di marche diverse. Programmiamo i controlli in base alle caratteristiche dell’impianto e forniamo assistenza tecnica durante le verifiche periodiche.',
     punti: [['Per chi', 'Condomini, privati, aziende'], ['Impianti', 'Elettrici e oleodinamici, multimarca'], ['Comprende', 'Controlli programmati, manutenzione ordinaria e straordinaria'], ['Preventivo', 'Indirizzo e numero di impianti']]
   },
   'servizi/guasti-riparazioni/': {
-    testo: 'Se l’ascensore è fermo, salta un piano o le porte si riaprono di continuo, chiama lo 081 7588070. Dicci comune, indirizzo e che cosa è successo. Interveniamo anche sugli ascensori installati da altre ditte.',
+    testo: 'Interveniamo su ascensori fermi, porte bloccate e altri malfunzionamenti. L’assistenza è disponibile 24 ore su 24, anche per le emergenze, su impianti di diverse marche.',
     punti: [['Chiama', '081 7588070'], ['Comunica', 'Comune, indirizzo, impianto, cosa è successo'], ['Impianti', 'Elettrici e oleodinamici, multimarca'], ['Zona', 'Campania']]
   },
   'servizi/installazione-ascensori/': {
     titolo: 'Dal sopralluogo al montaggio',
-    testo: 'Installiamo ascensori nuovi in case, condomini e aziende: nel vano scala quando c’è spazio, in facciata quando non c’è. Seguiamo noi progetto, pratiche, opere e montaggio.',
+    testo: 'Installiamo ascensori interni ed esterni per abitazioni, condomini e aziende. Il sopralluogo permette di valutare la posizione dell’impianto e gli accessi ai piani. Seguiamo progetto, pratiche, lavori e montaggio fino alla consegna.',
     punti: [['Dove', 'Nel vano scala o in facciata'], ['Per chi', 'Case, condomini, aziende'], ['Comprende', 'Progetto, pratiche, opere, montaggio'], ['Primo passo', 'Sopralluogo nell’edificio']]
   },
   'servizi/ascensori-esterni/': {
-    titolo: 'Cosa valutare per un ascensore esterno',
-    testo: 'Quando la scala interna non lascia posto, l’ascensore si può costruire fuori, lungo la facciata o nel cortile, con le porte sui pianerottoli. Ce ne occupiamo dal sopralluogo fino alla documentazione finale.',
-    punti: [['Quando serve', 'Vano scala stretto o assente'], ['Il costo dipende da', 'Fermate, struttura, finiture, opere'], ['Comprende', 'Progetto, pratiche, vano, impianto'], ['Primo passo', 'Sopralluogo e fattibilità']]
+    titolo: 'Il sopralluogo all’esterno',
+    testo: 'Un ascensore esterno collega i piani attraverso un vano lungo la facciata o nel cortile. Valutiamo posizione, ingombri, struttura e percorso tra le fermate e gli ingressi dell’edificio.',
+    punti: [['Spazi', 'Facciata, cortile e passaggi esistenti'], ['Accessi', 'Ingresso in cabina e collegamenti ai piani'], ['Struttura', 'Opere di sostegno e chiusure del vano'], ['Preventivo', 'Impianto e opere necessarie nell’edificio']]
   },
   'servizi/ammodernamento-ascensori/': {
     titolo: 'Gli interventi sull’impianto esistente',
-    testo: 'Un ascensore vecchio non va per forza sostituito. Guardiamo l’impianto e ti diciamo che cosa conviene rinnovare: interni della cabina, porte automatiche, quadro di manovra.',
-    punti: [['Cabina', 'Pavimento, pareti, illuminazione'], ['Funzionamento', 'Porte automatiche, quadro di manovra'], ['Approccio', 'Prima si valuta l’impianto'], ['Zona', 'Campania']]
+    testo: 'Rinnoviamo gli impianti esistenti intervenendo sulla cabina, sulle porte o sul quadro di manovra. La valutazione iniziale serve a individuare quali parti conservare e quali sostituire.',
+    punti: [['Cabina', 'Pavimento, pareti, illuminazione'], ['Componenti', 'Porte automatiche, quadro di manovra'], ['Approccio', 'Prima si valuta l’impianto'], ['Preventivo', 'Interventi definiti dopo il sopralluogo']]
   },
   'servizi/piattaforme-elevatrici/': {
     titolo: 'Piattaforme per l’accesso e per i piani',
@@ -96,7 +96,7 @@ const inBreve = {
     testo: 'Tre letture brevi per chi deve prendere una decisione: dove mettere un ascensore, come confrontare due preventivi di manutenzione, che cosa si può rinnovare in cabina.'
   },
   'guide/dove-installare-un-ascensore/': {
-    testo: 'In un palazzo esistente l’ascensore va nel vano scala, se tra le rampe c’è spazio, oppure in un vano esterno lungo la facciata. Decide dove si possono aprire le porte a ogni piano, e lo si verifica sul posto.'
+    testo: 'Prima di scegliere un ascensore in un edificio esistente, osserva i piani da raggiungere, i gradini lungo il percorso e gli spazi interni ed esterni. La guida aiuta a raccogliere le informazioni da verificare al sopralluogo.'
   },
   'guide/preventivo-manutenzione-condominio/': {
     testo: 'Due canoni diversi possono coprire lavori diversi. Confronta cosa comprendono le visite, come si paga una chiamata per guasto (uscita, manodopera, ricambi) e a quali recapiti e orari si risponde.'
@@ -111,10 +111,25 @@ const inBreve = {
 
 // Domande frequenti aggiuntive per pagine che non le avevano.
 const faqExtra = {
+  'servizi/installazione-ascensori/': [
+    ['Si può installare un ascensore in un condominio esistente?', 'Possiamo valutarlo con un sopralluogo. Esaminiamo gli spazi nel vano scala o all’esterno, i piani da collegare e gli accessi alle abitazioni prima di definire la soluzione.'],
+    ['Quanto spazio serve per un ascensore interno?', 'Occorre valutare le dimensioni del vano e della cabina, l’apertura delle porte e il passaggio che rimane sulle scale. Le misure si rilevano nell’edificio e si confrontano con le esigenze di utilizzo.'],
+    ['Devo scegliere prima il tipo di impianto?', 'No. Parti dai livelli da raggiungere e dalle esigenze di chi lo utilizzerà. Dopo il sopralluogo possiamo confrontare un ascensore con altre soluzioni, come una piattaforma elevatrice o un miniascensore.']
+  ],
+  'servizi/ascensori-esterni/': [
+    ['Basta avere spazio in cortile per installare un ascensore esterno?', 'Lo spazio a terra è uno degli elementi da verificare. Occorre esaminare anche la struttura, gli accessi ai piani e le opere di collegamento all’edificio. La fattibilità si definisce con il sopralluogo e il progetto.'],
+    ['Il vano dell’ascensore esterno può essere in vetro?', 'Le chiusure vetrate sono una possibilità da valutare nel progetto. Nella pagina trovi un lavoro realizzato da B.D. Ascensori con vano vetrato accanto alla scala esterna.'],
+    ['L’ascensore può arrivare direttamente al pianerottolo?', 'La posizione delle porte dipende dall’edificio e dai collegamenti realizzabili. Al sopralluogo verifichiamo se dalla fermata si raggiungono gli ingressi senza ulteriori gradini o se servono opere dedicate.']
+  ],
+  'servizi/manutenzione-assistenza/': [
+    ['Seguite anche ascensori installati da altre aziende?', 'Sì. Seguiamo la manutenzione di ascensori elettrici e oleodinamici di diverse marche, per condomini, abitazioni private e aziende.'],
+    ['Da cosa dipende il costo della manutenzione?', 'Il preventivo tiene conto delle caratteristiche e delle condizioni dell’impianto, delle attività previste e delle condizioni di assistenza. Per confrontare due canoni occorre verificare cosa comprendono visite, chiamate per guasto, manodopera e ricambi.'],
+    ['La riparazione di un guasto è compresa nel contratto?', 'Dipende dalle condizioni del contratto. Le chiamate, la manodopera e i ricambi possono essere inclusi oppure conteggiati separatamente: sono voci da chiarire nel preventivo.']
+  ],
   'servizi/guasti-riparazioni/': [
-    ['Cosa devo dire quando chiamo per un guasto?', 'Comune e indirizzo, quale ascensore è interessato se nel palazzo ce n’è più di uno, cosa è successo e se il problema si era già presentato.'],
+    ['Cosa devo dire quando chiamo per un guasto?', 'Comune e indirizzo, quale ascensore è interessato e se ci sono persone in cabina. Descrivi cosa è successo e se il problema si era già presentato.'],
     ['Riparate ascensori installati da altre aziende?', 'Sì. Effettuiamo ricerca guasti e riparazioni multimarca su ascensori elettrici e oleodinamici, anche installati da altre aziende.'],
-    ['In quale zona intervenite?', 'Dalla nostra sede di Casoria operiamo in Campania, nelle aree di Napoli, Caserta e Avellino.']
+    ['In quale zona intervenite?', 'La nostra sede è a Casoria. Seguiamo impianti a Napoli e nei comuni vicini, con interventi anche nelle aree di Caserta e Avellino.']
   ],
   'guide/dove-installare-un-ascensore/': [
     ['Si può installare un ascensore in un condominio senza spazio nel vano scala?', 'Spesso si valuta un vano esterno lungo la facciata. Conta dove possono aprirsi le porte ai piani e lo spazio disponibile a terra.'],
@@ -122,7 +137,7 @@ const faqExtra = {
   ],
   'guide/preventivo-manutenzione-condominio/': [
     ['Perché due canoni di manutenzione sono così diversi?', 'Perché possono coprire lavori diversi: controlli compresi, condizioni per le chiamate di guasto, manodopera e ricambi. Vanno confrontati voce per voce.'],
-    ['La verifica periodica è compresa nella manutenzione?', 'No: la verifica è svolta dall’organismo incaricato. Il manutentore presta assistenza durante la verifica; nel preventivo va indicato come.']
+    ['La verifica periodica è compresa nella manutenzione?', 'Verifica periodica e manutenzione sono attività distinte. Controlla se il preventivo comprende l’assistenza del manutentore durante la verifica e come viene addebitata.']
   ],
   'guide/rinnovare-cabina-ascensore/': [
     ['Si può rinnovare solo il pavimento della cabina?', 'Sì, anche un solo elemento può essere oggetto del preventivo. Il preventivo deve indicare cosa viene sostituito e cosa resta.'],

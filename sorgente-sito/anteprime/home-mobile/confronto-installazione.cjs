@@ -35,14 +35,14 @@ const confrontoInstallazione = `<section class="posizioni-vano confronto-vano" i
   <div class="wrap">
     <div class="vano-heading"><h2 id="titolo-vano">Dove installare l’ascensore?</h2><p class="introduzione-vano">Se la porta dell’ascensore si apre sullo stesso pianerottolo degli appartamenti, si può uscire dalla cabina e raggiungere la porta di casa senza salire altre scale. Una fermata a metà rampa lascia invece alcuni gradini da percorrere.</p></div>
     <div class="coppia-profili">
-      <article id="ascensori-interni"><h3>All’interno dell’edificio</h3><p class="vano-lead">Verifichiamo se tra le rampe c’è spazio per il vano e se le porte possono aprirsi sul pianerottolo.</p><div class="fondo-profilo">${schemaVano(false)}</div>${comandi('interno')}<dl class="vano-dettagli">
-        <div><dt>Spazi e passaggi</dt><dd>Dimensioni del vano e passaggio che rimane per chi utilizza le scale.</dd></div>
+      <article id="ascensori-interni"><h3>Ascensori interni</h3><p class="vano-lead">Il vano si inserisce nell’edificio, spesso tra le rampe della scala. Verifichiamo lo spazio disponibile e l’apertura delle porte sui pianerottoli.</p><div class="fondo-profilo">${schemaVano(false)}</div>${comandi('interno')}<dl class="vano-dettagli">
+        <div><dt>Dimensioni e passaggi</dt><dd>Misuriamo lo spazio per vano e cabina e il passaggio che rimane a chi utilizza le scale.</dd></div>
         <div><dt>Accessi ai piani</dt><dd>Posizione delle porte rispetto ai pianerottoli ed eventuali gradini lungo il percorso.</dd></div>
       </dl><a class="ef-text-link vano-link" href="/guide/dove-installare-un-ascensore/">Leggi la guida per gli edifici senza ascensore</a></article>
-      <article><h3>All’esterno, lungo la facciata</h3><p class="vano-lead">Quando la scala è stretta, valutiamo un ingresso dal cortile e il collegamento della cabina ai singoli piani.</p><div class="fondo-profilo">${schemaVano(true)}</div>${comandi('esterno')}<dl class="vano-dettagli">
+      <article><h3>Ascensori esterni</h3><p class="vano-lead">Il vano si trova lungo la facciata o nel cortile. Valutiamo questa soluzione insieme ai collegamenti tra le fermate e gli ingressi dell’edificio.</p><div class="fondo-profilo">${schemaVano(true)}</div>${comandi('esterno')}<dl class="vano-dettagli">
         <div><dt>Posizione e struttura</dt><dd>Spazio lungo la facciata o nel cortile, struttura portante e chiusure del vano.</dd></div>
         <div><dt>Collegamenti all’edificio</dt><dd>Fermate, accessi e opere necessarie per raggiungere le abitazioni dalla cabina.</dd></div>
-      </dl><a class="ef-text-link vano-link" href="/servizi/ascensori-esterni/">Scopri come installiamo un ascensore esterno</a></article>
+      </dl><a class="ef-text-link vano-link" href="/servizi/ascensori-esterni/">Ascensori esterni: struttura, accessi e preventivo</a></article>
     </div>
     <p class="vano-demo-note">Gli schemi mostrano due esempi di accesso ai piani.</p><span class="visually-hidden" data-vano-status aria-live="polite"></span>
   </div>

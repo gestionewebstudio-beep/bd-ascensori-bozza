@@ -131,7 +131,7 @@ const icone = {
 };
 const mappaUfficio = 'https://www.google.com/maps/search/?api=1&amp;query=Via%20John%20Fitzgerald%20Kennedy%2064%2C%2080026%20Casoria%20NA';
 
-const topline = `<div class="topline pro-topline"><div class="wrap"><span>Casoria · Campania</span><a class="pro-topline-call" href="tel:${azienda.telefono}"><span>Ascensore fermo?</span> <strong>Chiama ${azienda.telefonoLeggibile}</strong></a></div></div>`;
+const topline = `<div class="topline pro-topline"><div class="wrap"><span>Casoria (NA)</span><a class="pro-topline-call" href="tel:${azienda.telefono}"><span>Ascensore fermo?</span> <strong>Chiama ${azienda.telefonoLeggibile}</strong></a></div></div>`;
 
 const menuFooter = (titolo, radice, voci) => `<nav class="pro-footer-nav" aria-label="${titolo}">
   <h2 class="pro-footer-heading">${titolo}</h2>
@@ -139,7 +139,7 @@ const menuFooter = (titolo, radice, voci) => `<nav class="pro-footer-nav" aria-l
 </nav>`;
 
 const footer = R => `<footer id="piede-pagina" class="footer pro-footer"><div class="wrap pro-footer-grid">
-  <div class="pro-footer-brand"><h2 class="pro-footer-heading">${azienda.nome}</h2><p>Ascensori, automazioni e citofonia in Campania.</p>
+  <div class="pro-footer-brand"><h2 class="pro-footer-heading">${azienda.nome}</h2><p>Ascensori, automazioni e citofonia.</p>
     <address>
       <a class="pro-footer-contact" href="${mappaUfficio}">${icone.luogo}<span><span class="pro-footer-label">Ufficio · Apri la mappa</span><span>${azienda.viaUfficio}<br>${azienda.cap} ${azienda.comune} (${azienda.provincia})</span></span></a>
       <div class="pro-footer-contact">${icone.luogo}<span><span class="pro-footer-label">Sede legale</span><span>${azienda.via}<br>${azienda.cap} ${azienda.comune} (${azienda.provincia})</span></span></div>
@@ -193,10 +193,10 @@ const organizzazione = {
   '@type': ['LocalBusiness', 'HomeAndConstructionBusiness'], '@id': ID.org,
   name: azienda.nome, alternateName: azienda.alternativi, url: SITO + '/',
   logo: SITO + '/assets/img/logo.webp', image: SITO + '/assets/img/struttura-ascensore-esterno-napoli-intera.webp',
-  description: 'Installazione, manutenzione, riparazione e ammodernamento di ascensori in Campania. Piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.',
+  description: 'Installazione, manutenzione, riparazione e ammodernamento di ascensori. Piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.',
   telephone: '+39 081 7588070', email: azienda.email, vatID: 'IT' + azienda.piva,
   address: { '@type': 'PostalAddress', streetAddress: azienda.viaUfficio, postalCode: azienda.cap, addressLocality: azienda.comune, addressRegion: azienda.provincia, addressCountry: 'IT' },
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Campania' }],
+  areaServed: ['Casoria', 'Napoli', 'Caserta', 'Avellino'].map(name => ({ '@type': 'City', name })),
   contactPoint: [{ '@type': 'ContactPoint', telephone: '+39 081 7588070', contactType: 'customer service', areaServed: 'IT', availableLanguage: 'it' }],
   knowsAbout: ['Installazione ascensori', 'Ascensori esterni', 'Manutenzione ascensori', 'Riparazione ascensori', 'Ammodernamento ascensori', 'Piattaforme elevatrici', 'Montacarichi', 'Automazione cancelli', 'Videocitofoni'],
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Servizi', itemListElement: Object.entries(servizi).map(([id, n]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: n, url: urlAssoluto('servizi/' + id + '/') } })) }
@@ -219,7 +219,8 @@ function datiStrutturati(r, titolo, descrizione, html, faq) {
     pagina.mainEntity = { '@id': url + '#servizio' };
   }
   if (r.startsWith('guide/') && id) {
-    grafo.push({ '@type': 'Article', '@id': url + '#articolo', headline: titolo, description: descrizione, inLanguage: 'it-IT', author: { '@id': ID.org }, publisher: { '@id': ID.org }, mainEntityOfPage: { '@id': url + '#pagina' } });
+    const titoloArticolo = testo((html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/) || [null, titolo])[1]);
+    grafo.push({ '@type': 'Article', '@id': url + '#articolo', headline: titoloArticolo, description: descrizione, inLanguage: 'it-IT', author: { '@id': ID.org }, publisher: { '@id': ID.org }, mainEntityOfPage: { '@id': url + '#pagina' } });
   }
   if (faq) grafo.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   return JSON.stringify({ '@context': 'https://schema.org', '@graph': grafo }).replaceAll('<', '\\u003c');
@@ -294,7 +295,11 @@ function scrivi(r, p) {
   html = html.replace(/\b(href|src)="\/(?!\/)([^"]*)"/g, (_, attr, target) => `${attr}="${R}${target}"`);
   const titolo = p.titolo.replace(' — B.D. Ascensori', ' | B.D. Ascensori').replace(' · B.D. Ascensori', ' | B.D. Ascensori');
   const titoloBreve = titolo.replace(/ \| B\.D\. Ascensori$/, '');
-  const descr = p.descrizione;
+  const descr = formattaRecapiti(p.descrizione);
+  // Limiti editoriali concordati: verifica il testo finale, compresi marchio e recapiti.
+  if ([...titolo].length > 60 || [...descr].length > 155) {
+    throw new Error(`Metadati troppo lunghi per /${r}: title ${[...titolo].length}/60, description ${[...descr].length}/155`);
+  }
   const url = urlAssoluto(r);
   const head = `<!DOCTYPE html>
 <html lang="it">
@@ -356,7 +361,7 @@ fs.writeFileSync(path.join(OUT, 'robots.txt'), PUBBLICO
   : `# Bozza: non indicizzare. Impostare PUBBLICO = true in pro/genera-sito.cjs alla pubblicazione.\nUser-agent: *\nDisallow: /\n`);
 const llms = `# ${azienda.nome}
 
-> Impresa di ascensori con sede a Casoria (NA), attiva da ${azienda.esperienza}. Installazione, manutenzione, riparazione e ammodernamento di ascensori in Campania; anche piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.
+> Impresa di ascensori con sede a Casoria (NA), attiva da ${azienda.esperienza}. Installazione, manutenzione, riparazione e ammodernamento di ascensori; anche piattaforme elevatrici, montacarichi, automazione cancelli e citofonia.
 
 - Ufficio: ${azienda.viaUfficio}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})
 - Sede legale: ${azienda.via}, ${azienda.cap} ${azienda.comune} (${azienda.provincia})

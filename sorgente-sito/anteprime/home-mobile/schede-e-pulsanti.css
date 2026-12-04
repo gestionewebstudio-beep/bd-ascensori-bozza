@@ -88,8 +88,30 @@ main .ef-text-link:hover { color: #102b46; background: #e6edf1; border-color: #8
 .company-page .company-opening h1, .company-page .reading-section h2, .company-page .reading-section h3 { font-weight:650; }
 .company-page .reading-head { align-items:start; }
 .company-page .reading-head > p { margin-top:0; }
-.company-page .building-links { display:flex; flex-wrap:wrap; }
-.company-page .building-links > a { flex:1 1 calc((100% - 44px) / 3); }
+.company-page .building-heading { margin-bottom:clamp(24px,3vw,36px); }
+.company-page .building-heading h2 { margin:0; }
+.company-page .building-heading p { max-width:64ch; margin:12px 0 0; }
+.company-page .building-links {
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(12px,2vw,22px);
+}
+.company-page .building-links > a {
+  gap:8px;
+  padding:clamp(16px,2.1vw,26px);
+  text-decoration:none;
+}
+.company-page .building-links h3 { margin:0; text-decoration:underline; text-underline-offset:.18em; text-decoration-thickness:1px; }
+.company-page .building-links p { margin:0; }
+.company-page .building-links > a:is(:hover,:focus-visible) h3 { text-decoration-thickness:2px; }
+.company-page .territory-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px 22px; }
+@media (min-width: 641px) {
+  .company-page .building-links > a {
+    display:grid;
+    grid-row:span 2;
+    grid-template-rows:subgrid;
+    align-items:start;
+  }
+}
 .az-process-list .az-process-survey { align-items:start; }
 .az-process-survey .az-survey-figure { max-width:420px; }
 .pagina-servizio-completo .sc-section .sc-split { align-items:start; }
@@ -126,6 +148,7 @@ main .ef-text-link:hover { color: #102b46; background: #e6edf1; border-color: #8
   .impianti-indice { grid-template-columns:minmax(0,.75fr) minmax(0,1fr); gap:20px; }
 }
 @media (max-width: 640px) {
+  .company-page .building-links { grid-template-columns:minmax(0,1fr); }
   .percorsi-intro { display:block; }
   .home-editoriale .percorsi-intro > p { margin-top:12px; }
   .azienda-prospetto { height:250px; }
@@ -164,7 +187,6 @@ main .ef-text-link:hover { color: #102b46; background: #e6edf1; border-color: #8
 .recapiti-dettagli address { font-size:17px; line-height:1.5; font-style:normal; }
 .recapiti-dettagli a { display:inline-flex; align-items:center; min-height:44px; max-width:100%; color:#1e576e; font-weight:600; overflow-wrap:anywhere; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px; }
 @media (max-width:760px) {
-  .company-page .building-links > a { flex-basis:100%; }
   .company-page .reading-head > p { margin-top:18px; }
   .recapiti-principali, .recapiti-dettagli { grid-template-columns:minmax(0,1fr); gap:16px; }
   .scroll-top { left:12px; right:auto; bottom:calc(10px + env(safe-area-inset-bottom)); width:44px; height:44px; }

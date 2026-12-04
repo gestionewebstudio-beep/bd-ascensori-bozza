@@ -177,7 +177,7 @@ const pagineAzienda = {
   'contatti/': `<main id="contenuto" tabindex="-1" class="pagina-editoriale pagina-contatti">
     <div class="wrap contatti-scheda">
       <header class="contatti-intro">${percorso('Contatti')}<h1>Contatti</h1>
-        <p>Per un sopralluogo gratuito o un’informazione, chiamaci o scrivici su WhatsApp. La nostra sede è a Casoria e operiamo in Campania.</p>
+        <p>Per un sopralluogo gratuito o un’informazione, chiamaci o scrivici su WhatsApp. Puoi contattare anche il nostro ufficio di Casoria.</p>
         <div class="contact-context az-contact-context" hidden><span>La tua richiesta</span><strong class="selected-service"></strong><a class="ef-text-link" href="/servizi/">Cambia servizio</a></div>
       </header>
       <div class="recapiti-principali">

@@ -1,5 +1,5 @@
 // Home: sezioni chiare (un messaggio per blocco), foto vere, pulsanti pieni.
-// Niente icone e niente testi sottolineati: le azioni sono sempre pulsanti.
+// I collegamenti nei testi sono sottolineati; le azioni principali sono pulsanti.
 // @@ROOT@@ viene sostituito con il percorso relativo alla radice.
 'use strict';
 const { schemiCatalogo } = require('../anteprime/home-mobile/servizi-completi.cjs');
@@ -24,11 +24,11 @@ const serviziEdificio = [
 const elenco = voci => `<ul class="h-list">${voci.map(([id, t, d]) => `<li><a href="${R}servizi/${id}/"><strong>${t}</strong><span class="h-list-desc">${d}</span></a></li>`).join('')}</ul>`;
 
 const faqHome = [
-  ['In quale zona lavorate?', 'La nostra sede è a Casoria. Operiamo in Campania, nelle aree di Napoli, Caserta e Avellino.'],
+  ['In quale zona lavorate?', 'La nostra sede è a Casoria. Lavoriamo a Napoli e nei comuni vicini, con interventi anche nelle aree di Caserta e Avellino.'],
   ['Seguite anche ascensori installati da altre ditte?', 'Sì. Lavoriamo su ascensori elettrici e oleodinamici di marche diverse, compresi quelli che non abbiamo installato noi.'],
-  ['Nel mio palazzo non c’è l’ascensore: si può mettere?', 'Possiamo valutare un’installazione nel vano scala oppure all’esterno, in base agli spazi e agli accessi disponibili. La fattibilità si verifica durante il sopralluogo.'],
+  ['Si può installare un ascensore in un condominio esistente?', 'Possiamo valutare una soluzione interna o esterna. Il sopralluogo serve a esaminare gli spazi, gli accessi ai piani e le opere necessarie prima di definire il progetto.'],
   ['L’ascensore è fermo: che cosa devo fare?', 'Puoi chiamarci 24 ore su 24 al +39 081 758 8070. Indicaci l’indirizzo dell’impianto e dicci se ci sono persone in cabina.'],
-  ['Quanto costa un ascensore esterno?', 'Dipende da quante fermate servono, dal tipo di impianto, dalla struttura del vano, dalle finiture e dalle opere sull’edificio. Per questo il preventivo si fa dopo aver visto il posto.']
+  ['Quanto costa un ascensore esterno?', 'Il preventivo considera le fermate, le caratteristiche della cabina, la struttura e le chiusure del vano, oltre alle opere di collegamento all’edificio. Si definisce dopo il sopralluogo.']
 ];
 
 // Illustrazioni vettoriali nello stesso tratto leggero delle schede della home.
@@ -41,9 +41,8 @@ function homePro(cabina) {
     <div class="wrap">
       <div class="h-hero-grid">
         <div class="h-hero-text">
-          <p class="h-over">Impresa di ascensori · Casoria (NA)</p>
-          <h1 id="hero-title">Installazione e manutenzione ascensori a Napoli e provincia.</h1>
-          <p class="h-lead">Realizziamo ascensori interni ed esterni per abitazioni, condomini e aziende. Dalla sede di Casoria operiamo in Campania, occupandoci anche di manutenzione, riparazioni e ammodernamento.</p>
+          <h1 id="hero-title">Installazione e manutenzione di ascensori</h1>
+          <p class="h-lead">Realizziamo ascensori interni ed esterni per abitazioni, condomini e aziende. Ci occupiamo anche di riparazioni e ammodernamento degli impianti esistenti.</p>
           <div class="h-actions">
             <a class="pro-btn pro-btn-primary" href="tel:${TEL}">Chiama ${NUM}</a>
             <a class="pro-btn pro-btn-line" href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>
@@ -64,15 +63,15 @@ function homePro(cabina) {
 
   <section class="h-needs" id="esigenze" data-piano="Che cosa ti serve" aria-labelledby="titolo-esigenze">
     <div class="wrap">
-      <div class="h-head"><div><h2 id="titolo-esigenze" class="h-title">Servizi per ascensori</h2><p class="h-needs-subtitle">Di cosa hai bisogno?</p></div>
-        <p>Un nuovo ascensore, un impianto da rinnovare o un guasto da risolvere. Scegli il servizio che cerchi.</p></div>
+      <div class="h-head"><h2 id="titolo-esigenze" class="h-title">Servizi per ascensori</h2>
+        <p>Dalla scelta di un nuovo impianto ai controlli e alle riparazioni dell’ascensore che utilizzi ogni giorno.</p></div>
       <div class="h-needs-grid">
         <article class="h-need h-need-urgent">
           <div class="h-need-body">
             <h3 class="h-service-title">Manutenzione e riparazioni</h3>
             <p class="h-need-question">L’ascensore è fermo?</p>
-            <p>Se la cabina si blocca o le porte non si chiudono, chiamaci. Per i guasti rispondiamo 24 ore su 24.</p>
-            <p class="h-need-note">Indicaci dove si trova l’impianto e descrivi il problema.</p>
+            <p><a class="h-inline-link" href="${R}servizi/guasti-riparazioni/">Assistenza per guasti</a> attiva 24 ore su 24, anche per le emergenze.</p>
+            <p class="h-need-note">Per seguire l’impianto nel tempo eseguiamo controlli e manutenzione programmata.</p>
             <div class="h-need-actions">
               <a class="pro-btn pro-btn-primary" href="tel:${TEL}">Chiama per un guasto</a>
               <a class="pro-btn pro-btn-ghost" href="${R}servizi/manutenzione-assistenza/">Manutenzione programmata</a>
@@ -82,9 +81,9 @@ function homePro(cabina) {
         <article class="h-need">
           <div class="h-need-photo h-need-draw" aria-hidden="true">${leggiDisegno('home-installazione.svg')}</div>
           <div class="h-need-body">
-            <h3 class="h-service-title">Installazione ascensori</h3>
+            <h3 class="h-service-title">Installazione <span class="h-service-subject">ascensori</span></h3>
             <p class="h-need-question">Vuoi un nuovo ascensore?</p>
-            <p>Valutiamo lo spazio disponibile all’interno o all’esterno dell’edificio.</p>
+            <p>Dal sopralluogo al montaggio: valutiamo posizione, accessi ai piani e lavori necessari nell’edificio.</p>
             <div class="h-need-actions">
               <a class="pro-btn pro-btn-navy" href="${R}servizi/installazione-ascensori/">Ascensori interni ed esterni</a>
             </div>
@@ -93,9 +92,9 @@ function homePro(cabina) {
         <article class="h-need">
           <div class="h-need-photo h-need-draw" aria-hidden="true">${leggiDisegno('home-ammodernamento.svg')}</div>
           <div class="h-need-body">
-            <h3 class="h-service-title">Ammodernamento ascensori</h3>
+            <h3 class="h-service-title">Ammodernamento <span class="h-service-subject">ascensori</span></h3>
             <p class="h-need-question">Vuoi rinnovare il tuo impianto?</p>
-            <p>Dal rivestimento della cabina alle porte automatiche, valutiamo quali parti conservare e quali sostituire.</p>
+            <p>Rinnoviamo cabina, porte e quadro di manovra, valutando quali parti conservare e quali sostituire.</p>
             <div class="h-need-actions">
               <a class="pro-btn pro-btn-navy" href="${R}servizi/ammodernamento-ascensori/">Rinnovare l’impianto</a>
             </div>
@@ -121,15 +120,15 @@ function homePro(cabina) {
   <section class="h-where" id="dentro-o-fuori" data-piano="Dentro o fuori" aria-labelledby="titolo-dove">
     <div class="wrap">
       <div class="h-head"><h2 id="titolo-dove" class="h-title">Ascensori interni ed esterni</h2>
-        <p>Durante il sopralluogo valutiamo lo spazio nel vano scala, la facciata e gli accessi ai piani per individuare la posizione dell’ascensore.</p></div>
+        <p>Valutiamo dove collocare il vano e come collegare ogni fermata agli ingressi dell’edificio. Il sopralluogo serve a confrontare le soluzioni possibili.</p></div>
       <div class="h-figs">
         <figure class="h-fig h-fig-dentro">
           <div class="h-fig-visual">${leggiDisegno('home-interno.svg')}</div>
-          <figcaption><h3>Nel vano scala</h3><p>Il vano dell’ascensore si inserisce all’interno dell’edificio, con accesso dai pianerottoli.</p></figcaption>
+          <figcaption><h3><a href="${R}servizi/installazione-ascensori/#ascensori-interni">Ascensore interno</a></h3><p>Nel vano scala, quando gli spazi e i passaggi permettono di collegare la cabina ai pianerottoli.</p></figcaption>
         </figure>
         <figure class="h-fig h-fig-fuori">
           <div class="h-fig-visual">${leggiDisegno('home-esterno.svg')}</div>
-          <figcaption><h3>Lungo la facciata</h3><p>Una struttura esterna ospita la cabina e collega l’ascensore agli accessi dei diversi piani.</p></figcaption>
+          <figcaption><h3><a href="${R}servizi/ascensori-esterni/">Ascensore esterno</a></h3><p>In un vano lungo la facciata o nel cortile, con collegamenti agli ingressi dei diversi piani.</p></figcaption>
         </figure>
       </div>
       <div class="h-actions">
@@ -149,19 +148,19 @@ function homePro(cabina) {
         <li><span class="pro-tasto h-n" aria-hidden="true">3</span><h3>Progetto e preventivo</h3><p>Definiamo la soluzione, le opere necessarie e le pratiche con i tecnici coinvolti.</p></li>
         <li><span class="pro-tasto h-n" aria-hidden="true">4</span><h3>Installazione e consegna</h3><p>Coordiniamo i lavori e il montaggio, fino alle verifiche e alla documentazione dell’impianto.</p></li>
       </ol>
-      <div class="h-actions"><a class="pro-btn pro-btn-navy" href="${R}come-lavoriamo/">Il metodo, passo per passo</a></div>
+      <div class="h-actions"><a class="pro-btn pro-btn-navy" href="${R}come-lavoriamo/">Come lavoriamo</a></div>
     </div>
   </section>
 
 
   <section class="h-guides" id="letture" data-piano="Guide" aria-labelledby="titolo-guide">
     <div class="wrap">
-      <div class="h-head"><h2 id="titolo-guide" class="h-title">Prima di decidere</h2>
-        <p>Tre letture brevi, scritte per proprietari e amministratori di condominio.</p></div>
+      <div class="h-head"><h2 id="titolo-guide" class="h-title">Guide sugli ascensori</h2>
+        <p>Spazi da valutare, voci del preventivo e interventi sulla cabina: indicazioni per proprietari e amministratori di condominio.</p></div>
       <ul class="h-guide-list">
-        <li><a href="${R}guide/dove-installare-un-ascensore/"><span class="h-card-tag">Installazione</span><strong>Dove si può installare un ascensore in un edificio esistente</strong><span class="h-guide-desc">Vano scala o facciata: che cosa si guarda al sopralluogo.</span><span class="h-guide-go">Leggi la guida</span></a></li>
-        <li><a href="${R}guide/preventivo-manutenzione-condominio/"><span class="h-card-tag">Condominio</span><strong>Come confrontare due preventivi di manutenzione</strong><span class="h-guide-desc">Perché due canoni diversi possono coprire lavori diversi.</span><span class="h-guide-go">Leggi la guida</span></a></li>
-        <li><a href="${R}guide/rinnovare-cabina-ascensore/"><span class="h-card-tag">Cabina</span><strong>Rinnovare gli interni della cabina</strong><span class="h-guide-desc">Pavimento, pareti, luci: che cosa si può cambiare.</span><span class="h-guide-go">Leggi la guida</span></a></li>
+        <li><a href="${R}guide/dove-installare-un-ascensore/"><span class="h-card-tag">Installazione</span><h3>Dove installare un ascensore in un edificio esistente</h3><span class="h-guide-desc">Piani da raggiungere, gradini e spazi da verificare prima del sopralluogo.</span><span class="h-guide-go">Leggi la guida</span></a></li>
+        <li><a href="${R}guide/preventivo-manutenzione-condominio/"><span class="h-card-tag">Manutenzione</span><h3>Come confrontare i preventivi di manutenzione</h3><span class="h-guide-desc">Canone, chiamate per guasto e ricambi: le voci da confrontare.</span><span class="h-guide-go">Leggi la guida</span></a></li>
+        <li><a href="${R}guide/rinnovare-cabina-ascensore/"><span class="h-card-tag">Ammodernamento</span><h3>Rinnovare gli interni della cabina</h3><span class="h-guide-desc">Pavimento, pareti e illuminazione: quali finiture rinnovare.</span><span class="h-guide-go">Leggi la guida</span></a></li>
       </ul>
     </div>
   </section>
@@ -177,7 +176,7 @@ function homePro(cabina) {
     <div class="wrap h-contact-grid">
       <div class="h-contact-intro">
         <h2 id="titolo-contatto" class="h-title">Parliamone.</h2>
-        <p>Per informazioni, assistenza o un sopralluogo gratuito, chiamaci o scrivici.</p>
+        <p>Chiamaci o scrivici per informazioni, assistenza o un sopralluogo gratuito.</p>
         <div class="h-actions">
           <a class="pro-btn pro-btn-primary" href="tel:${TEL}">Chiama ${NUM}</a>
           <a class="pro-btn pro-btn-line" href="https://wa.me/393389017297" target="_blank" rel="noopener noreferrer">Scrivici su WhatsApp</a>

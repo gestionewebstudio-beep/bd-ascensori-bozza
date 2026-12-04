@@ -36,6 +36,8 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro :is(strong, b) { font-weight: 650; }
 .pro p { text-wrap: pretty; }
 .pro a { text-underline-offset: 4px; }
+.pro main a.editorial-inline-link { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; }
+.pro .ge-index li a { vertical-align: top; }
 .pro :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 .pro ::selection { background: var(--brand); color: #fff; }
 .pro .wrap { width: min(1200px, calc(100% - 80px)); }
@@ -82,9 +84,9 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro-btn-ghost, .pro main :is(.ef-company, .az-territory) .ef-text-link { background: transparent; color: #fff; border-color: rgb(255 255 255 / .55); }
 .pro-btn-ghost:hover, .pro main :is(.ef-company, .az-territory) .ef-text-link:hover { background: rgb(255 255 255 / .1); border-color: #fff; color: #fff; }
 /* Collegamenti di testo ereditati dalla bozza: grassetto nel blu del logo, sottolineati solo al passaggio */
-.pro main :is(.text-link, .building-links a span, .contact-email, .recapito-mappa) { color: var(--brand); font-weight: 650; text-decoration: none; }
+.pro main :is(.text-link, .contact-email, .recapito-mappa) { color: var(--brand); font-weight: 650; text-decoration: none; }
 .pro .breadcrumb a { text-decoration: none; }
-.pro main :is(.text-link, .contact-email, .recapito-mappa):hover, .pro main .building-links a:hover span, .pro .breadcrumb a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.pro main :is(.text-link, .contact-email, .recapito-mappa):hover, .pro .breadcrumb a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .pro main .work-card-dark .text-link { color: #fff; }
 .pro main .ac-dial, .pro-faq a[href^="tel:"] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .pro main .ac-dial:hover { text-decoration: underline; text-decoration-thickness: 2px; }
@@ -156,6 +158,7 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .h-need-actions { display: grid; gap: 10px; margin-top: auto; padding-top: 24px; }
 .h .h-need-urgent { background: var(--brand); border-color: var(--brand); }
 .h .h-need-urgent :is(h3, p) { color: #fff; }
+.h .h-need-urgent .h-inline-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
 .h .h-need-urgent .h-card-tag { color: #b9cbe6; }
 .h-need-say { list-style: none; margin: 16px 0 0; padding: 0; border-top: 1px solid rgb(255 255 255 / .28); }
 .h-need-say li { padding: 11px 0; border-bottom: 1px solid rgb(255 255 255 / .22); color: #e4ecf7; font-weight: 400; line-height: 1.4; }
@@ -183,6 +186,8 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .h-plan { position: absolute; left: 18px; bottom: 18px; width: 152px; height: 190px; background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgb(11 29 58 / .2); }
 .h-fig figcaption { margin: 0; padding: 24px; }
 .h-fig figcaption h3 { font-size: clamp(1.25rem, 2vw, 1.55rem); line-height: 1.2; }
+.h-fig figcaption h3 a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.h-fig figcaption h3 a:hover { text-decoration-thickness: 2px; }
 .h-fig figcaption p { margin-top: 9px; max-width: 46ch; }
 .pl-wall { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: square; }
 .pl-tread { fill: none; stroke: #a9b5c6; stroke-width: 1; }
@@ -249,11 +254,13 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 /* Guide */
 .h-guide-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .h .h-guides { background: var(--mist); }
+.h .h-guides .h-head { grid-template-columns: minmax(0, 1fr); gap: 16px; margin-bottom: clamp(32px, 3.5vw, 44px); }
+.h .h-guides .h-head p { max-width: 65ch; }
 .h .h-contact { background: #f7f4ee; padding-block: clamp(48px, 5vw, 72px); }
 .h-guide-list a { display: flex; flex-direction: column; height: 100%; padding: 28px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-lg); color: inherit; text-decoration: none; transition: background-color .18s; }
 .h-guide-list a:hover { border-color: var(--ring); }
 .h-tag { margin-bottom: 14px; }
-.h-guide-list strong { font-size: 1.25rem; line-height: 1.25; color: var(--ink); letter-spacing: -.01em; }
+.h .h-guide-list h3 { margin: 0; font-size: 1.25rem; line-height: 1.25; color: var(--ink); letter-spacing: -.01em; }
 .h-guide-desc { margin-top: 10px; padding-bottom: 22px; }
 /* "Leggi la guida" è un pulsante a contorno, in fondo alla scheda (anche nell'indice delle guide) */
 .h-guide-go { display: inline-flex; align-items: center; justify-content: center; align-self: flex-start; min-height: 46px; margin-top: auto; padding: 10px 20px; background: #fff; border: 1.5px solid var(--ring); border-radius: var(--r); color: var(--ink); font-weight: 650; font-size: 1rem; line-height: 1.2; transition: border-color .18s; }
@@ -304,6 +311,18 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro .sv-tavola-intervento .sv-metallo { fill: #3f6699; stroke: #eef3f8; stroke-width: 1.4; }
 .pro .sv-tavola-intervento .sv-ombra { fill: #082a52; stroke: #9db4d1; }
 .pro .sv-tavola-intervento .sv-confronto-label { fill: #fff; font: 600 14px/1 var(--font); }
+
+/* Le quattro tavole del catalogo Servizi riprendono la palette tecnica originale. */
+.pro .servizi-illustrati .sv-tavola-intervento { --sv-evidenza: #8de3d4; background: #16364a; }
+.pro .servizi-illustrati .sv-tavola-intervento[data-intervento="guasti-riparazioni"] { --sv-evidenza: #ffc184; }
+.pro .servizi-illustrati .sv-contesto { stroke: #a3b8c1; stroke-width: 1.15; }
+.pro .servizi-illustrati .sv-struttura { fill: #21475a; stroke: #c1d4dc; stroke-width: 1.3; }
+.pro .servizi-illustrati .sv-tratto { stroke: #b5c9d1; stroke-width: 1.1; }
+.pro .servizi-illustrati .sv-accento { stroke-width: 1.8; }
+.pro .servizi-illustrati .sv-scuro { stroke: #16364a; }
+.pro .servizi-illustrati .sv-metallo { fill: #527180; stroke: #c2d0d6; stroke-width: 1.2; }
+.pro .servizi-illustrati .sv-ombra { fill: #0c2330; stroke: #70909f; }
+.pro .servizi-illustrati .sv-confronto-label { fill: #e1edef; font: 500 14px/1 var(--font); }
 .pro main svg:not(.lift-demo *) text { font-family: var(--font); }
 .pro :is(.sv-tavola, .sc-disegno) { background: var(--mist) !important; }
 
@@ -312,6 +331,7 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro main :is(.sv-tavola-intervento, .sv-tavola, .azienda-prospetto, .work-card, .building-links a, .territory-mark, .recapito-telefono, .recapito-chat, .portfolio-principale, .portfolio-scheda, .lavoro-apri-foto, .ge-question, .ac-maintenance-panel, .fondo-profilo, .prospetto-esterno, .tavola-cabina, .sc-disegno, .sc-brands) { border-radius: var(--r-lg) !important; }
 .pro main :is(.sv-tavola-intervento, .sv-tavola, .lavoro-apri-foto, .tavola-cabina, .sc-disegno, .fondo-profilo, .prospetto-esterno) { overflow: hidden; }
 .pro main :is(.ef-service-media img, .az-survey-drawing) { border-radius: var(--r-lg); }
+.pro .ac-external .ef-installation-work h2 + p { margin-top: 20px; }
 .pro main :is(.territory-mark, .ge-question) { border-left: 0 !important; }
 .pro main .az-contact-context:not([hidden]) { border: 0 !important; border-radius: var(--r-lg) !important; background: var(--mist) !important; }
 .pro main :is(.portfolio-principale, .recapito-telefono, .work-card-dark, .ac-urgent-strip, .ac-repair-opening) { background: var(--brand) !important; }
@@ -326,7 +346,7 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .pro main:not(.h) > :is(.reading-section, .az-existing-method, .ac-section, .componenti-rinnovo, .prepara-intervento, .sc-section, .sc-band, .sv-ascensori, .sv-sollevamento, .sv-accessi, .sv-contatti, .ef-contact, .ef-method, .ef-case-link, .posizioni-vano, .ge-related, .pro-faq) h2:not(.sc-brands h2) { font-size: clamp(1.9rem, 3.2vw, 2.7rem) !important; line-height: 1.12 !important; }
 .pro main:not(.h) h3 { font-size: clamp(1.3rem, 1.9vw, 1.55rem) !important; line-height: 1.25 !important; }
 .pro :is(.ac-maintenance, .ac-repairs) h3, .pro main .ac-call-notes dt, .pro main .ac-esempio strong { color: var(--ink) !important; }
-.pro main :is(.card-label, .territory-mark span) { color: var(--brand) !important; font-size: .8125rem !important; font-weight: 700 !important; letter-spacing: .09em !important; }
+.pro main .card-label { color: var(--brand) !important; font-size: .8125rem !important; font-weight: 700 !important; letter-spacing: .09em !important; }
 .pro main .work-card-dark .card-label, .pro .pagina-lavori .portfolio-principale .ef-kicker { color: #b9cbe6 !important; }
 .pro main .process-card:nth-child(2) .card-label { color: #ffbd9f !important; }
 .pro main .process-section { padding-top: 0 !important; }
@@ -547,21 +567,41 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 }
 .h .h-need .h-need-draw { border-radius: 0 !important; }
 
-/* Pagina azienda: il riquadro della sede riprende la versione approvata. */
+.pro .territory-grid { gap: clamp(26px, 5vw, 72px); }
+@media (min-width: 761px) {
+  .pro .territory-grid { grid-template-columns: minmax(280px, .6fr) minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .pro .territory-grid .territory-mark { max-width: 420px; }
+}
 .pro main .territory-section .territory-mark {
   background: #f8f0e5;
   border-left: 4px solid #cd5b39 !important;
   border-radius: 0 22px 22px 0 !important;
+  padding: clamp(22px, 2.5vw, 32px);
 }
-.pro main .territory-section .territory-mark span { color: #945037 !important; }
-.pro .territory-section .eyebrow { color: var(--ink); gap: 10px; align-items: center; }
-.pro .territory-section .eyebrow::before {
-  content: "" !important;
-  display: block;
-  width: 27px;
-  height: 2px;
-  flex: 0 0 27px;
-  background: #e85c41;
+.pro .territory-mark strong {
+  margin: 0 0 12px;
+  font-size: clamp(1.5rem, 2.2vw, 1.875rem);
+  letter-spacing: -.02em;
+}
+.pro .territory-mark .recapito-mappa {
+  position: relative;
+  display: inline-block;
+  padding-inline-start: 1.65em;
+}
+.pro .territory-mark .recapito-mappa svg {
+  position: absolute;
+  inset: .23em auto auto 0;
+  width: 1.15em;
+  height: 1.15em;
+}
+.pro .territory-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: .18em;
 }
 .pro main:not(.h) > .territory-section h2 {
   font-size: clamp(1.9rem, 3vw, 2.4rem) !important;
@@ -594,6 +634,10 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
 .h .h-needs .h-need-actions { padding-top: 18px; }
 .h .h-needs .h-need-note { margin-top: 18px; }
 .h :is(.h-need, .h-more-card) .h-service-title { margin: 0; color: #174b84; font-size: 20px; line-height: 1.2; letter-spacing: .01em; text-transform: uppercase; }
+/* Quando le due schede sono affiancate, i titoli occupano entrambe due righe. */
+@media (min-width: 721px) {
+  .h .h-needs .h-service-title .h-service-subject { display: block; }
+}
 .h .h-need-urgent h3.h-service-title { color: #ffb69e; }
 .h :is(.h-need, .h-more-card) .h-service-title + .h-need-question { margin: 12px 0 10px; color: var(--ink); font-size: 18px; font-weight: 650; line-height: 1.35; }
 .h .h-needs .h-service-title + .h-need-question { margin-top: 18px; }
@@ -708,4 +752,82 @@ body.pro { font-family: var(--font); color: var(--ink); background: #fff; font-s
   .h .h-hero-photo { grid-template-columns: minmax(0, 1fr); }
   .h .h-hero-photo .h-lift { min-width: 0; grid-template-columns: minmax(0, 1fr); }
   .h .h-hero-photo .lift-demo { width: 100%; min-width: 0; max-width: 300px; }
+}
+
+/* Le schede affiancate condividono le righe di titolo e descrizione.
+   L'altezza segue il contenuto più lungo; sulle liste mobili torna naturale. */
+@media (min-width: 761px) {
+  .pro .sc-three { row-gap: 0; }
+  .pro .sc-three > article {
+    display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0;
+  }
+  .pro .sc-three > article > h3 { margin-bottom: 0; }
+}
+@media (min-width: 1001px) {
+  .h-guide-list, .h-steps-list { row-gap: 0; }
+  .h-guide-list > li, .h .h-guide-list > li > a {
+    display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0;
+  }
+  .h .h-guide-list .h-guide-go { justify-self: start; }
+  .h-steps-list > li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+  .h-steps-list .h-n { align-self: start; }
+}
+@media (min-width: 1001px) and (max-width: 1150px) {
+  .h .h-need:not(.h-need-urgent) .h-need-question { min-height: 2.7em; }
+  .h .h-need:not(.h-need-urgent) .h-need-actions .pro-btn { min-height: 70px; }
+}
+@media (min-width: 721px) {
+  .h-more-list { row-gap: 0; }
+  .h-more-list > li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+  .h-more-list > li:nth-last-child(n+3) { margin-bottom: 20px; }
+  .h .h-more-link { grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+  .h-more-copy { display: grid; grid-column: 1; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+  .h-more-link::after { grid-column: 2; grid-row: 2 / span 2; }
+}
+@media (max-width: 1100px) {
+  .pro .ge-guide-list { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 1101px) {
+  .pro .ge-guide-list { row-gap: 0; }
+  .pro .ge-guide-list > article, .pro .ge-guide-list > article > div {
+    display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0;
+  }
+  .pro .ge-guide-list .h-guide-go { justify-self: start; }
+}
+@media (min-width: 601px) {
+  .pro .servizi-illustrati .sv-interventi { row-gap: 0; }
+  .pro .sv-intervento { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+  .pro .sv-intervento > .sv-destinazione { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; }
+  .pro .sv-intervento .sv-posizioni { align-self: start; }
+}
+@media (min-width: 601px) and (max-width: 1099px) {
+  .pro .sv-intervento:nth-child(-n+2) { margin-bottom: 32px; }
+}
+@media (min-width: 701px) {
+  .pro .servizi-illustrati .sv-griglia { row-gap: 0; }
+  .pro .sv-sollevamento .sv-griglia { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pro .sv-sollevamento .sv-griglia > li, .pro .sv-sollevamento .sv-impianto {
+    display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0;
+  }
+  .pro .sv-sollevamento .sv-scheda-testo {
+    display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0;
+  }
+  .pro .sv-accessi .sv-griglia > li { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
+  .pro .sv-accessi .sv-impianto { grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; align-items: stretch; }
+  .pro .sv-accessi .sv-tavola { grid-column: 1; grid-row: span 2; }
+  .pro .sv-accessi .sv-scheda-testo {
+    display: grid; grid-column: 2; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0;
+  }
+}
+@media (min-width: 701px) and (max-width: 960px) {
+  .pro .sv-accessi .sv-griglia > li, .pro .sv-accessi .sv-impianto { grid-row: span 3; }
+  .pro .sv-accessi .sv-tavola { grid-row: span 1; }
+  .pro .sv-accessi .sv-scheda-testo { grid-column: 1; }
+}
+@media (min-width: 851px) {
+  .pro .portfolio-coppia { row-gap: 0; }
+  .pro .portfolio-coppia > .portfolio-scheda { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
+  .pro .portfolio-coppia .lavoro-apri-foto { align-self: start; }
+  .pro .portfolio-coppia .portfolio-testo { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+  .pro .portfolio-coppia .portfolio-testo > .ef-text-link { justify-self: start; align-self: end; }
 }

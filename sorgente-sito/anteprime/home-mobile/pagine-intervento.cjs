@@ -45,8 +45,8 @@ function breadcrumb(parent, url, corrente) {
 const paginaRinnovo = `<main id="contenuto" tabindex="-1" class="pagina-rinnovo">
   <section class="apertura-rinnovo"><div class="wrap">${breadcrumb('Servizi','/servizi/','Ammodernamento ascensori')}
     <div class="griglia-rinnovo">
-      <div><h1>Ammodernamento dell’ascensore</h1>
-        <p>L’ammodernamento può riguardare gli interni della cabina, le porte automatiche o il quadro di manovra. Durante il sopralluogo verifichiamo lo stato dell’ascensore e quali componenti si possono conservare.</p>
+      <div><h1>Ammodernamento ascensori</h1>
+        <p>Rinnoviamo gli impianti esistenti intervenendo sulla cabina, sulle porte o sul quadro di manovra. La valutazione iniziale serve a individuare quali parti conservare e quali sostituire.</p>
         <p>In base alle condizioni dell’ascensore valutiamo anche gli interventi di adeguamento alle norme applicabili.</p>
         <a class="ef-button" href="${contattoRinnovo}">Richiedi un sopralluogo</a>
       </div>
@@ -54,13 +54,13 @@ const paginaRinnovo = `<main id="contenuto" tabindex="-1" class="pagina-rinnovo"
     </div></div></section>
   <section class="componenti-rinnovo"><div class="wrap"><h2>Quali parti dell’ascensore si possono rinnovare?</h2>
     <div class="elenco-componenti">
-      <article id="cabina"><h3>Interni della cabina</h3><p>Possiamo rinnovare il pavimento, i rivestimenti delle pareti e l’illuminazione. Al sopralluogo esaminiamo le finiture usurate e concordiamo con te quali conservare.</p><a class="ef-text-link" href="${guidaCabina}">Guida al rinnovo della cabina</a></article>
-      <article id="porte"><h3>Porte automatiche</h3><p>Se una porta fatica a chiudersi, controlliamo le ante e il meccanismo che le muove, chiamato operatore. In base a ciò che troviamo, proponiamo di riparare o sostituire il componente.</p><a class="ef-text-link" href="/servizi/guasti-riparazioni/">Segnala un guasto alle porte</a></article>
-      <article id="quadro"><h3>Quadro di manovra</h3><p>Il quadro di manovra riceve le chiamate dai piani e controlla il movimento della cabina. Prima di proporne la sostituzione verifichiamo la causa dei malfunzionamenti e la compatibilità del nuovo quadro con l’ascensore.</p></article>
+      <article id="cabina"><h3>Rinnovo della cabina dell’ascensore</h3><p>Possiamo rinnovare il pavimento, i rivestimenti delle pareti e l’illuminazione. Al sopralluogo esaminiamo le finiture usurate e concordiamo con te quali conservare.</p><a class="ef-text-link" href="${guidaCabina}">Guida al rinnovo della cabina</a></article>
+      <article id="porte"><h3>Sostituzione delle porte automatiche</h3><p>Valutiamo la sostituzione delle porte e del meccanismo che muove le ante, chiamato operatore. Se una porta si blocca, prima cerchiamo la causa del guasto per stabilire se basta una riparazione.</p><a class="ef-text-link" href="/servizi/guasti-riparazioni/">Segnala un guasto alle porte</a></article>
+      <article id="quadro"><h3>Sostituzione del quadro di manovra</h3><p>Il quadro di manovra riceve le chiamate dai piani e controlla il movimento della cabina. Ne valutiamo la sostituzione in base alle condizioni dell’impianto e alla compatibilità con i componenti che rimangono.</p></article>
     </div></div></section>
-  <section class="prepara-intervento"><div class="wrap"><h2>Un preventivo da discutere in assemblea</h2>
-    <div><p>Se amministri un condominio, raccogli le segnalazioni dei residenti e gli ultimi rapporti di intervento. Per un rinnovo degli interni sono utili anche le foto della cabina. Partiamo da questi elementi per il sopralluogo.</p>
-      <a class="ef-button" href="${contattoRinnovo}">Richiedi un preventivo per il condominio</a></div></div></section>
+  <section class="prepara-intervento"><div class="wrap"><h2>Il preventivo di ammodernamento</h2>
+    <div><p>Il costo dipende dalle parti da rinnovare e dagli interventi necessari per integrarle nell’impianto. Distinguiamo il rinnovo delle finiture dai lavori su porte e quadro, così il proprietario o l’amministratore può valutare le singole voci.</p><p>Per preparare il sopralluogo sono utili le foto della cabina, le segnalazioni dei residenti e i rapporti degli ultimi interventi.</p>
+      <a class="ef-button" href="${contattoRinnovo}">Richiedi un preventivo di ammodernamento</a></div></div></section>
 </main>`;
 
 const fotoCantiere = [
